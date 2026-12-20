@@ -425,7 +425,7 @@ export function LegalView({ kind, locale, t }: { kind: "privacy" | "terms" | "re
         )}
         {kind === "refund" && (
           <>
-            <p>Digital Excel workbook purchases ($19 one-time) and featured listing submissions ($34 one-time) are processed through Dodo Payments.</p>
+            <p>Digital Excel workbook purchases ($12 one-time) and featured listing submissions ($29 one-time) are processed through Dodo Payments.</p>
             <p>If a downloaded workbook fails to open or a billing error occurs, contact us through the feedback form within 14 days for prompt review and refund assistance.</p>
           </>
         )}
