@@ -1,0 +1,186 @@
+{
+  "title": "Booking-Volume Tiers & Hidden Over-Cap Cliffs (2026 Procurement Guide)",
+  "summary": "A practical budgeting guide comparing active upcoming-booking caps (SuperSaaS, $9 to $70/mo for 100 to 6,000 upcoming bookings with unlimited staff), dual monthly-volume and staff caps (Bookwhen, $0 to $59/mo across 50 to 1,800 monthly bookings and 1 to 10 staff), and unlimited-booking calendar or seat alternatives verified on 2026-12-20.",
+  "published": "2026-12-20",
+  "readMinutes": 8,
+  "sections": [
+    {
+      "heading": "Quick Answer: When Volume Tiers Beat Seat Plans — and When They Trigger Surprise Bills",
+      "paragraphs": [
+        "Booking-volume schedulers often deliver the lowest unit cost for high-staff, appointment-heavy businesses because you do not pay per employee login. Based on live vendor pricing checked on 2026-12-20, SuperSaaS supports unlimited staff, locations, and calendars from $9/mo (up to 100 active upcoming bookings) to $70/mo (up to 6,000 active upcoming bookings). Bookwhen combines monthly booking caps with staff ceilings from $0/mo (50 bookings, 1 staff) to $59/mo (1,800 bookings, 10 staff), with 2 months free on annual billing.",
+        "However, volume pricing hides two abrupt cost cliffs that do not show up on a headline pricing page: lead-time expansion on concurrent upcoming caps, and dual-limit step-ups where adding one extra part-time instructor forces a full monthly tier jump even when total bookings stay flat. Once a team approaches 800 monthly bookings or needs 4 to 6 weeks of forward reservation depth, flat calendar bundles such as Acuity Scheduling Standard ($27/mo annual for up to 6 calendars, unlimited bookings) or low-cost unlimited-booking seat tools often cost less per year.",
+        "Important budgeting disclaimer: every rate, tier cap, and worked example in this guide is compiled solely for internal software budgeting and procurement comparison as verified on 2026-12-20. Nothing here constitutes clinical, medical, HIPAA compliance, legal, or tax advice. Always confirm live vendor invoices, regional taxes, and payment-processor charges directly before signing a contract."
+      ],
+      "bullets": [
+        "SuperSaaS meters concurrent upcoming active bookings (not monthly completed throughput) with unlimited staff and calendars: $9 (≤100), $18 (≤300), $28 (≤600), $38 (≤1,500), $48 (≤3,000), and $70 (≤6,000).",
+        "Bookwhen enforces both monthly bookings and staff count simultaneously: Free $0 (≤50, 1 staff), Lite $16/mo (≤300, 2 staff), Standard $29/mo (≤800, 5 staff), and Plus $59/mo (≤1,800, 10 staff); yearly billing gives 2 months free (16.7% savings).",
+        "Acuity Scheduling Standard ($27/mo billed annually, up to 6 calendars) removes booking caps completely, beating SuperSaaS $48/mo and Bookwhen Plus $59/mo during long-horizon or high-throughput quarters.",
+        "Not every directory listing exposes a live USD rate: during our 2026-12-20 capture, SimplyBook.me returned regional currency (BRL) while Doodle and TimeTap pricing URLs returned HTTP 404, so operations teams should request direct written quotes instead of assuming USD estimates."
+      ]
+    },
+    {
+      "heading": "Two Completely Different Ways Vendors Count 'Bookings'",
+      "paragraphs": [
+        "Procurement spreadsheets frequently treat 'booking limit' as a single number across vendors. That mistake breaks budgets within the first quarter. In our verified 2026-12-20 dataset of 27 priced commercial scheduling tools, volume-capped platforms rely on two mathematically distinct counters—plus a third hybrid pattern used in free-to-paid funnels.",
+        "The first counter is active upcoming capacity, exemplified by SuperSaaS. Your quota measures how many future reservations sit on the calendar right now, regardless of how many appointments happened last week. Once a scheduled appointment passes, its slot frees up immediately. That favors walk-in or same-week services with short booking windows, because fast turnover keeps active reservations low even at high monthly throughput. Conversely, workshops, seasonal tax prep, and multi-month coaching programs accumulate future reservations weeks in advance and climb tiers much faster than monthly sales growth would suggest.",
+        "The second counter is monthly booking volume paired with a staff ceiling, exemplified by Bookwhen. Every reservation made in the billing cycle counts against the monthly allowance, whether the appointment occurs tomorrow or three months later. At the same time, the plan caps how many team members can manage schedules. Whichever ceiling you hit first—bookings OR staff—forces an upgrade to the next tier.",
+        "A third variation appears on free entry tiers of seat-based platforms. For example, YouCanBookMe gives away 1 calendar with a hard cap of 30 bookings per month on its Free tier; crossing booking number 31 pushes you into paid plans (2-year discounted rates displayed at $7.20/mo Individual, $10.40/mo Pro, and $14.40/member/mo Team, versus derived monthly list rates of $9, $13, and $18). Unlike SuperSaaS or Bookwhen, upgrading unlocks unlimited bookings on paid tiers."
+      ]
+    },
+    {
+      "heading": "Lead-Time Math: Why Concurrent Caps Multiply During Peak Seasons",
+      "paragraphs": [
+        "To budget an upcoming-booking cap accurately, operations leads can borrow a basic queueing relationship (Little's Law): Active Upcoming Bookings ≈ Monthly Completed Bookings × (Average Lead Time in Weeks ÷ 4.333). If clients book 1 week ahead on average, a business running 1,000 appointments per month carries roughly 231 active upcoming records at any moment. If clients suddenly shift to booking 8 weeks ahead for a seasonal rush, that exact same 1,000 appointments per month turns into 1,846 active upcoming bookings—an eightfold rise in quota consumption with zero increase in completed sessions.",
+        "Booking horizon elasticity matters enormously for recurring classes, multi-session packages, and holiday rushes. Suppose a studio lets members reserve four weekly sessions a month in advance while maintaining a 2-week rolling tail of drop-ins. A single repeat client can simultaneously hold five active slots on SuperSaaS even though they only attend once per week. Without checking repeat-booking habits in your historical CRM or export logs, initial tier sizing almost always lands one or two brackets too low.",
+        "Another hidden multiplier comes from abandoned holds, unconfirmed group-class seats, and multi-resource reservations. When configuring a volume-capped tool during procurement testing, ask vendors three specific written questions: Do canceled or no-show future slots release quota immediately? Does one booking linking a room plus a technician count as one reservation or two? And if you cross a tier cap mid-month, does the system automatically bill an upgrade, block new client bookings, or queue requests until the next cycle?"
+      ],
+      "bullets": [
+        "Same-week turnover (1-week lead time): 3,000 monthly bookings equals roughly 692 active upcoming slots, fitting inside SuperSaaS ≤1,500 ($38/mo).",
+        "Standard advance booking (4-week lead time): those same 3,000 monthly bookings equal roughly 2,769 active upcoming slots, pushing up to SuperSaaS ≤3,000 ($48/mo).",
+        "Long advance window (6-to-8-week lead time): 3,000 monthly bookings hits 4,154 to 5,539 upcoming slots ($70/mo tier), and 5,000 monthly bookings hits 6,923 to 9,231—above SuperSaaS's published 6,000-booking ceiling, requiring a custom quote.",
+        "Test policy hygiene: trimming the maximum advance booking window from 90 days to 30 days can cut active upcoming quota consumption by more than half without turning away short-notice revenue."
+      ]
+    },
+    {
+      "heading": "Worked Calculation Case: Peak-Quarter Spike for a 5-Staff Service Studio",
+      "paragraphs": [
+        "Let us run the exact numbers for a realistic 5-staff workshop and consultation business over a 12-month operating year. During 9 normal months, the studio completes 600 appointments per month with clients booking 2 weeks ahead (0.46 months). During a 3-month peak season, demand rises 66.7% to 1,000 completed appointments per month, and eager clients book 8 weeks ahead (1.85 months) to lock in spots. On top of that, assume the owner wants to add a 6th part-time contractor during peak months.",
+        "Step 1 — SuperSaaS (active upcoming cap, unlimited staff): Normal-month active bookings = 600 × (2 ÷ 4.333) ≈ 277 upcoming, fitting the ≤300 tier at $18/mo. Peak-month active bookings = 1,000 × (8 ÷ 4.333) ≈ 1,846 upcoming, jumping past ≤600 ($28) and ≤1,500 ($38) straight into the ≤3,000 tier at $48/mo—a 166.7% monthly bill surge caused by combined volume and lead-time growth. Adding the 6th contractor costs $0 extra. If you step up only during peak (9 × $18 + 3 × $48), your annual total is $162 + $144 = $306/yr. If you conservatively stay on the peak tier all year (12 × $48), you spend $576/yr—paying $270/yr extra (46.9% waste).",
+        "Step 2 — Bookwhen (monthly cap + staff ceiling): Normal months hit 600 bookings with 5 staff, fitting Standard at $29/mo (≤800 bookings, ≤5 staff). Peak months trigger both ceilings simultaneously: 1,000 bookings exceeds 800, and 6 staff exceeds 5. Either breach forces Plus at $59/mo (≤1,800 bookings, ≤10 staff), a 103.4% monthly jump. Monthly step-up spending (9 × $29 + 3 × $59) equals $438/yr; paying Plus monthly all year equals $708/yr; committing to Plus annually (2 months free = 10 × $59) costs $590/yr ($49.17/mo effective).",
+        "Step 3 — Unlimited-booking alternatives for the exact same 5-to-6-staff studio: Acuity Scheduling Standard runs a flat $27/mo billed annually ($324/yr, 20% off the derived $33.75/mo list) for up to 6 calendars and unlimited bookings—handling the 6th contractor and every peak spike with zero tier changes. Setmore stays $0 for up to 4 staff and bills $5/user/mo annually for paid teams ($25/mo = $300/yr at 5 staff; $30/mo = $360/yr at 6 staff). NeetoCal allows unlimited free team members with Neeto branding, or $2.50/user/mo annually ($30/user/yr = $150/yr for 5 staff, $180/yr for 6 staff) to remove branding and unlock custom CSS. By contrast, seat-heavy sales schedulers cost significantly more: Calendly Teams (3+ host threshold) is $16/seat/mo annual ($80/mo = $960/yr for 5 staff; $1,152/yr for 6 staff), and Cal.com Cloud Teams is $12/user/mo annual ($60/mo = $720/yr for 5 staff; $864/yr for 6 staff)."
+      ]
+    },
+    {
+      "heading": "High-Volume Stress Test: 5,000 Monthly Bookings Across 5 Staff",
+      "paragraphs": [
+        "When monthly throughput reaches 5,000 appointments across a lean 5-person team—common in busy test centers, equipment depots, salon desks, or high-velocity intake teams—unit economics flip completely. Look at how sensitive each model is to throughput and advance booking horizon.",
+        "Bookwhen drops out of published self-serve pricing entirely because 5,000 bookings exceeds Plus (≤1,800/mo) by 2.8×, pushing procurement into custom enterprise negotiation. SuperSaaS stays published only if advance booking windows stay short: at a 1-week lead time (≈1,154 upcoming), SuperSaaS sits at $38/mo ($456/yr); at a 2-week lead time (≈2,308 upcoming), it moves to $48/mo ($576/yr); at a 3-week lead time (≈3,462 upcoming), it climbs to $70/mo ($840/yr); and by 6 weeks (≈6,923 upcoming), it crosses the published 6,000-slot ceiling into custom pricing.",
+        "Meanwhile, flat calendar and seat-based products absorb 5,000 bookings per month with zero volume surcharge. Acuity Scheduling Standard remains $27/mo annual ($324/yr) for up to 6 calendars. Setmore Pro stays $25/mo annual ($300/yr) for 5 users. Zoho Bookings stays $30/mo annual on Basic ($6/user) or $45/mo on Premium ($9/user, multi-location). Square Appointments Plus covers 1 physical location (up to 8 modeled staff calendars) for $49/mo ($588/yr), though card-processing fees apply separately whenever you take deposits or checkout payments. For engineering-capable teams wanting full ownership, Easy!Appointments (GPL-3.0, 4,557 GitHub stars) and LibreBooking (GPL-3.0, 867 stars) carry $0 software license fees, while Cal.com's open-source codebase carries an MIT license (50,969 GitHub stars)—leaving only hosting, backup, and internal maintenance labor to budget."
+      ]
+    },
+    {
+      "heading": "Unit-Cost Traps & Checklist Before You Commit to a Volume Tier",
+      "paragraphs": [
+        "Notice how sharply marginal cost drops inside volume ladders: on SuperSaaS, the entry ≤100 tier costs $9.00 per 100 upcoming slots, whereas the ≤6,000 tier drops to $1.17 per 100 upcoming slots—a 7.7× efficiency improvement. On Bookwhen, monthly list cost moves from $5.33 per 100 bookings on Lite (≤300) down to $3.28 per 100 on Plus (≤1,800), or $2.73 per 100 effective with the 2-months-free annual discount. Those numbers look attractive until you operate in the awkward 'dead zone' just 5% above a cap, where crossing from 300 to 315 bookings doubles your bill per usable slot.",
+        "Before approving any volume-tiered contract, walk through the five operational safeguards below. Also flag vendor transparency gaps early: during our 2026-12-20 audit, SimplyBook.me returned regional currency (BRL) rather than USD, while Doodle and TimeTap pricing URLs returned HTTP 404. Never plug placeholder USD figures into an executive budget packet for unverified or quote-only tools—including platforms such as SimplyBook.me, Doodle, TimeTap, Appointlet, or Paperbell—without a dated vendor quote attached."
+      ],
+      "bullets": [
+        "Audit peak 90-day concurrent load, not annual average: pull active future reservation counts from your existing calendar on the busiest Monday of the past 12 months, then add a 25% headroom buffer.",
+        "Check both axes of dual-cap plans: verify how part-time contractors, seasonal assistants, and view-only receptionists count against Bookwhen's 1 / 2 / 5 / 10 staff limits before locking in an annual term.",
+        "Shorten public booking horizons intentionally: capping advance self-scheduling at 21 to 30 days (with waitlist overflow) prevents distant bookings from crowding out near-term revenue and bumping SuperSaaS tiers.",
+        "Separate payment-processing fees from software license budgets: Square Appointments ($0 free first location, $49 Plus, $149 Premium per location) and Acuity integrations (Stripe, Square, PayPal) carry per-transaction card fees outside the subscription line item.",
+        "Compare annual lock-in flexibility: if peak demand lasts only 2 to 3 months a year, paying monthly and stepping down off-season often beats prepaying the peak tier for 12 months—even after giving up a 16.7% annual discount."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1: Complete SuperSaaS & Bookwhen Volume-Tier Ladders (Verified 2026-12-20)",
+      "headers": ["Vendor & Tier", "Quota Metric", "Booking Cap", "Staff / Calendar Limit", "Published Monthly (USD)", "Annual Billing Total", "Cost per 100 Cap"],
+      "rows": [
+        ["SuperSaaS Free", "Active upcoming", "≤10 (non-commercial)", "Unlimited", "$0", "$0", "$0.00"],
+        ["SuperSaaS Tier 1", "Active upcoming", "≤100 upcoming", "Unlimited", "$9", "$108/yr", "$9.00"],
+        ["SuperSaaS Tier 2", "Active upcoming", "≤300 upcoming", "Unlimited", "$18", "$216/yr", "$6.00"],
+        ["SuperSaaS Tier 3", "Active upcoming", "≤600 upcoming", "Unlimited", "$28", "$336/yr", "$4.67"],
+        ["SuperSaaS Tier 4", "Active upcoming", "≤1,500 upcoming", "Unlimited", "$38", "$456/yr", "$2.53"],
+        ["SuperSaaS Tier 5", "Active upcoming", "≤3,000 upcoming", "Unlimited", "$48", "$576/yr", "$1.60"],
+        ["SuperSaaS Tier 6", "Active upcoming", "≤6,000 upcoming", "Unlimited", "$70", "$840/yr", "$1.17"],
+        ["Bookwhen Free", "Monthly + staff", "≤50 / mo", "1 staff", "$0", "$0", "$0.00"],
+        ["Bookwhen Lite", "Monthly + staff", "≤300 / mo", "2 staff", "$16", "$160/yr ($13.33/mo eff.)", "$5.33 mo / $4.44 eff."],
+        ["Bookwhen Standard", "Monthly + staff", "≤800 / mo", "5 staff", "$29", "$290/yr ($24.17/mo eff.)", "$3.62 mo / $3.02 eff."],
+        ["Bookwhen Plus", "Monthly + staff", "≤1,800 / mo", "10 staff", "$59", "$590/yr ($49.17/mo eff.)", "$3.28 mo / $2.73 eff."]
+      ]
+    },
+    {
+      "title": "Table 2: Annualized Cost Matrix Across 4 Real-World Scenarios (2-Week Avg Lead Time)",
+      "headers": ["Tool (Billing Model)", "Solo / 100 mo (~46 up)", "3 Staff / 300 mo (~138 up)", "5 Staff / 800 mo (~369 up)", "5 Staff / 5,000 mo (~2,308 up)"],
+      "rows": [
+        ["SuperSaaS (upcoming cap)", "$108/yr ($9/mo)", "$216/yr ($18/mo)", "$336/yr ($28/mo)", "$576/yr ($48/mo)"],
+        ["Bookwhen (annual, 2 mo free)", "$160/yr (Lite)*", "$290/yr (Standard)", "$290/yr (Standard)", "Custom (>1,800/mo cap)"],
+        ["Acuity Scheduling (annual)", "$192/yr ($16, 1 cal)", "$324/yr ($27, ≤6 cal)", "$324/yr ($27, ≤6 cal)", "$324/yr ($27, ≤6 cal)"],
+        ["Setmore (annual seat)", "$0 (≤4 free)", "$0 (≤4 free)", "$300/yr (5 × $5/mo)", "$300/yr (5 × $5/mo)"],
+        ["NeetoCal Pro (annual seat)", "$0 Free / $30 Pro", "$0 Free / $90 Pro", "$0 Free / $150 Pro", "$0 Free / $150 Pro"],
+        ["Zoho Bookings Basic (annual)", "$0 solo free", "$216/yr (3 × $6/mo)", "$360/yr (5 × $6/mo)", "$360/yr (5 × $6/mo)"],
+        ["Square Appts (1 loc modeled)", "$0 (1st loc free)", "$588/yr (Plus $49/mo)", "$588/yr (Plus $49/mo)", "$588/yr (Plus $49/mo) + fees"],
+        ["Cal.com Cloud Teams (annual)", "$0 solo free", "$432/yr (3 × $12/mo)", "$720/yr (5 × $12/mo)", "$720/yr (5 × $12/mo)"],
+        ["Calendly Teams (annual)", "$0 solo free", "$576/yr (3 × $16/mo)", "$960/yr (5 × $16/mo)", "$960/yr (5 × $16/mo)"]
+      ]
+    },
+    {
+      "title": "Table 3: Lead-Time × Monthly-Volume Tier Matrix for SuperSaaS Active Upcoming Caps",
+      "headers": ["Monthly Bookings", "1-Week Lead Time", "2-Week Lead Time", "4-Week Lead Time", "6-Week Lead Time", "8-Week Lead Time"],
+      "rows": [
+        ["300 bookings/mo", "69 upcoming ($9)", "138 upcoming ($18)", "277 upcoming ($18)", "415 upcoming ($28)", "554 upcoming ($28)"],
+        ["600 bookings/mo", "138 upcoming ($18)", "277 upcoming ($18)", "554 upcoming ($28)", "831 upcoming ($38)", "1,108 upcoming ($38)"],
+        ["1,000 bookings/mo", "231 upcoming ($18)", "462 upcoming ($28)", "923 upcoming ($38)", "1,385 upcoming ($38)", "1,846 upcoming ($48)"],
+        ["1,800 bookings/mo", "415 upcoming ($28)", "831 upcoming ($38)", "1,662 upcoming ($48)", "2,492 upcoming ($48)", "3,323 upcoming ($70)"],
+        ["3,000 bookings/mo", "692 upcoming ($38)", "1,385 upcoming ($38)", "2,769 upcoming ($48)", "4,154 upcoming ($70)", "5,539 upcoming ($70)"],
+        ["5,000 bookings/mo", "1,154 upcoming ($38)", "2,308 upcoming ($48)", "4,615 upcoming ($70)", "6,923 (Custom quote)", "9,231 (Custom quote)"]
+      ]
+    },
+    {
+      "title": "Table 4: Billing-Trap & Transparency Audit of Volume & Flat Alternatives (2026-12-20)",
+      "headers": ["Vendor", "Billing Type", "Free Tier Cap", "Verified Rate (USD)", "Over-Cap / Growth Trigger", "Key Procurement Caveat"],
+      "rows": [
+        ["SuperSaaS", "Upcoming volume", "10 upcoming (non-comm.)", "$9–$70/mo (unlimited staff)", "Crosses 6,000 upcoming → custom", "Long booking windows jump tiers rapidly"],
+        ["Bookwhen", "Monthly + staff", "50/mo, 1 staff", "$16 / $29 / $59 mo (yr: 2 mo free)", ">1,800/mo or >10 staff → custom", "Adding 1 part-time host triggers upgrade"],
+        ["YouCanBookMe", "Seat (capped free)", "1 cal, 30 bookings/mo", "2-yr: $7.20–$14.40; mo list: $9–$18", "31st monthly booking requires paid", "2-year display rate hides 20% lock-in"],
+        ["Acuity Scheduling", "Calendar bundle", "7-day trial only", "$16 (1) / $27 (≤6) / $55 (≤36) yr", "7th cal jumps $27→$55 (+103.7%)", "Unlimited bookings; 20% off annual"],
+        ["Square Appts", "Per location", "1st loc, unlim. staff free", "$49 Plus / $149 Premium / loc", "Extra storefront adds $49–$149/mo", "Card processing fees billed separately"],
+        ["Skedda", "Space bundle", "No free tier", "$249 (≤35) / $349 (≤45) mo yr", "36th space jumps $249→$349/mo", "Built for floor plans & unlimited users"],
+        ["TidyCal", "Lifetime / Pro", "Forever free tier", "$29 solo / $79 agency once; $8.25 Pro", ">10 cal shifts to recurring Pro", "Low capex; verify team SSO/API needs"],
+        ["DaySchedule", "Seat", "Free 1:1 bookings", "$8 Pro / $15 Business /user/mo", "Group/service rules push to $15", "Flat monthly; no annual discount listed"],
+        ["Cal.com", "Seat / OSS MIT", "1 user free; MIT $0", "$12 Teams / $28 Orgs (20+) yr", "20th Cloud seat jumps $12→$28", "MIT license (50,969 stars), NOT AGPLv3"],
+        ["Easy!Appointments", "Self-host OSS", "Unlimited ($0 license)", "$0 license (GPL-3.0, 4,557 stars)", "Server/PHP upkeep scales manually", "Budget VPS, backups, and patching"],
+        ["SimplyBook.me", "Unverified regional", "Check vendor", "No USD rate (returned BRL)", "Verify local currency & add-ons", "2026-12-20 capture returned BRL only"],
+        ["Doodle / TimeTap", "Unverified URL", "Check vendor", "No USD rate (pricing HTTP 404)", "Direct written quote required", "Never estimate USD without live quote"]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does SuperSaaS charge extra when I add more staff members or office locations?",
+      "answer": "No. Based on live pricing verified on 2026-12-20, SuperSaaS includes unlimited staff, locations, and calendars on every paid plan. You pay solely for active upcoming booking capacity: $9/mo (≤100), $18/mo (≤300), $28/mo (≤600), $38/mo (≤1,500), $48/mo (≤3,000), and $70/mo (≤6,000). A free plan allows 10 upcoming bookings for non-commercial use."
+    },
+    {
+      "question": "What happens if a 5-person Bookwhen team stays under 800 monthly bookings but hires a 6th instructor?",
+      "answer": "Because Bookwhen enforces dual ceilings (monthly bookings AND staff count), adding a 6th team member breaks Standard's 5-staff limit even if total bookings stay at 400 or 600. You must upgrade to Plus at $59/mo monthly ($590/yr billed annually with 2 months free, up to 1,800 bookings and 10 staff)."
+    },
+    {
+      "question": "Why did Bookwhen's annual equivalent prices appear as $13.33, $24.17, and $49.17 per month in Table 1?",
+      "answer": "Bookwhen publishes monthly rates of $16 (Lite), $29 (Standard), and $59 (Plus), and states that yearly billing gives 2 months free (10 months charged for 12 months of access, a 16.7% savings). Dividing $160, $290, and $590 by 12 gives effective monthly equivalents of $13.33, $24.17, and $49.17."
+    },
+    {
+      "question": "When is Acuity Scheduling cheaper than SuperSaaS or Bookwhen?",
+      "answer": "For teams of 2 to 6 calendars running more than roughly 400 concurrent upcoming bookings (or exceeding 800 monthly bookings on Bookwhen), Acuity Standard at $27/mo billed annually ($324/yr, unlimited bookings) beats SuperSaaS's $38–$70/mo tiers and Bookwhen Plus ($59/mo monthly / $49.17/mo effective annual). Note that adding a 7th calendar jumps Acuity to Premium at $55/mo annual (up to 36 calendars)."
+    },
+    {
+      "question": "How does Cal.com's open-source license compare if we want zero booking caps by self-hosting?",
+      "answer": "Cal.com's open-source repository is released under the permissive MIT license (50,969 GitHub stars as checked on 2026-12-20)—not AGPLv3. Teams with internal engineering resources can self-host at $0 license cost, though you must budget servers, database backups, email/SMS relays, and ongoing maintenance separately. Compare that against Easy!Appointments (GPL-3.0, 4,557 stars) and LibreBooking (GPL-3.0, 867 stars) if copyleft obligations affect your legal review."
+    },
+    {
+      "question": "Why are SimplyBook.me, Doodle, TimeTap, Appointlet, and Paperbell missing USD rates in this guide?",
+      "answer": "SlotWigeon only publishes USD figures directly verified from live vendor pricing pages on 2026-12-20. During capture, SimplyBook.me returned regional Brazilian Real (BRL) pricing while Doodle and TimeTap pricing URLs returned HTTP 404, and Appointlet and Paperbell were not priced in our verified dataset. Request current written quotes before including any of them in an approved budget."
+    },
+    {
+      "question": "Can I rely on these pricing tables for HIPAA compliance, clinical scheduling, or tax accounting?",
+      "answer": "No. Every figure and comparison in this guide is strictly for internal software budgeting and procurement screening. It does not constitute clinical, medical, HIPAA compliance, legal, or tax advice. Regulated practices must verify signed Business Associate Agreements, regional data residency rules, and statutory retention duties directly with qualified legal counsel and each vendor."
+    }
+  ],
+  "sources": [
+    { "label": "SuperSaaS Official Pricing (Active Upcoming Tiers)", "url": "https://www.supersaas.com/info/pricing" },
+    { "label": "Bookwhen Official Pricing (Monthly & Staff Caps)", "url": "https://bookwhen.com/pricing" },
+    { "label": "Acuity Scheduling Signup & Calendar Bundle Pricing", "url": "https://acuityscheduling.com/signup.php" },
+    { "label": "YouCanBookMe Pricing (Free 30-Booking Cap & 2-Yr Plans)", "url": "https://youcanbook.me/pricing" },
+    { "label": "Square Appointments Pricing (Per-Location Plans)", "url": "https://squareup.com/us/en/appointments/pricing" },
+    { "label": "Skedda Pricing (Space-Based Annual Tiers)", "url": "https://www.skedda.com/pricing" },
+    { "label": "Setmore Pricing (4 Free Staff & Pro Seat)", "url": "https://www.setmore.com/pricing" },
+    { "label": "NeetoCal Pricing (Unlimited Free Team & Pro)", "url": "https://www.neeto.com/neetocal/pricing" },
+    { "label": "Zoho Bookings Pricing (Basic & Premium)", "url": "https://www.zoho.com/bookings/pricing.html" },
+    { "label": "Calendly Official Pricing (Standard & Teams)", "url": "https://calendly.com/pricing" },
+    { "label": "Cal.com Official Pricing (Cloud & MIT Open Source)", "url": "https://cal.com/pricing" },
+    { "label": "TidyCal Pricing (Lifetime & Pro Tiers)", "url": "https://tidycal.com/pricing" },
+    { "label": "Easy!Appointments Open-Source Repository (GPL-3.0)", "url": "https://github.com/alextselegidis/easyappointments" },
+    { "label": "LibreBooking Open-Source Repository (GPL-3.0)", "url": "https://github.com/LibreBooking/librebooking" }
+  ]
+}

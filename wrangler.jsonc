@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "slot-wigeon-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-11-17",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "binding": "ASSETS" },
+  "observability": { "enabled": true },
+  "workers_dev": false,
+  "env": {
+    "dev": {
+      "name": "slot-wigeon-dir-dev",
+      "routes": [{ "pattern": "slotwigeon-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+        "INDEXNOW_KEY": "5c9a883bc7a7c9ffd32c1c5beff4551f"
+      },
+      "d1_databases": [{ "binding": "DB", "database_name": "slot-wigeon-dir-db-dev", "database_id": "ee799760-2c0f-444e-9593-c4a06b5a3bdc" }],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app-dev" }]
+    },
+    "prod": {
+      "name": "slot-wigeon-dir",
+      "routes": [{ "pattern": "slotwigeon.windseed.app/*", "zone_name": "windseed.app" }],
+      "triggers": { "crons": ["45 7 * * *"] },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "5c9a883bc7a7c9ffd32c1c5beff4551f"
+      },
+      "d1_databases": [{ "binding": "DB", "database_name": "slot-wigeon-dir-db", "database_id": "87f4a3f4-7e5b-4f73-9ddb-f26f62619fb6" }],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app" }]
+    }
+  }
+}

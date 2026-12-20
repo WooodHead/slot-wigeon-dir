@@ -1,0 +1,1808 @@
+[
+  {
+    "slug": "calendly",
+    "name": "Calendly",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://calendly.com/",
+    "summary": "Self-serve meeting links, round-robin team routing, and automated reminders for sales, ops, and consulting teams.",
+    "pricingUrl": "https://calendly.com/pricing",
+    "priced": true,
+    "priceLabel": "$10–$16 /seat/mo",
+    "planName": "Standard / Teams",
+    "freeTierSummary": "1 seat free forever",
+    "note": "Free for 1 seat. Standard $10/seat/mo annual (17% off monthly), Teams $16/seat/mo annual (20% off monthly, used from 3+ hosts). Enterprise starts at $15k/yr (50 seats).",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$10–$16 /seat/mo",
+      "planName": "Standard / Teams",
+      "pricingUrl": "https://calendly.com/pricing",
+      "annualDiscountPct": 20,
+      "hasPublishedMonthly": false,
+      "note": "Free for 1 seat. Standard $10/seat/mo annual (17% off monthly), Teams $16/seat/mo annual (20% off monthly, used from 3+ hosts). Enterprise starts at $15k/yr (50 seats).",
+      "freeTierSummary": "1 seat free forever",
+      "sourceChecked": "2026-12-20",
+      "seatRules": {
+        "soloFree": true,
+        "standardPerSeat": 10,
+        "standardMonthlyPerSeat": 12.05,
+        "teamThreshold": 3,
+        "teamPerSeat": 16,
+        "teamMonthlyPerSeat": 20
+      }
+    }
+  },
+  {
+    "slug": "cal-com",
+    "name": "Cal.com",
+    "categoryKey": "open-source",
+    "website": "https://cal.com/",
+    "summary": "Open-source scheduling infrastructure (MIT) with managed Cloud team plans, webhooks, and custom booking workflows.",
+    "pricingUrl": "https://cal.com/pricing",
+    "priced": true,
+    "priceLabel": "$0 solo / $12–$28 /seat",
+    "planName": "Cloud Teams / Orgs",
+    "freeTierSummary": "1 user free; MIT self-host $0",
+    "note": "Free forever for 1 user. Cloud Teams $12/user/mo annual (25% off); Orgs $28/user/mo annual (20+ hosts). Self-hosted MIT codebase is $0 license (50,969 GitHub stars).",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$0 solo / $12–$28 /seat",
+      "planName": "Cloud Teams / Orgs",
+      "pricingUrl": "https://cal.com/pricing",
+      "annualDiscountPct": 25,
+      "hasPublishedMonthly": false,
+      "note": "Free forever for 1 user. Cloud Teams $12/user/mo annual (25% off); Orgs $28/user/mo annual (20+ hosts). Self-hosted MIT codebase is $0 license (50,969 GitHub stars).",
+      "freeTierSummary": "1 user free; MIT self-host $0",
+      "sourceChecked": "2026-12-20",
+      "ossLicense": "MIT",
+      "githubStars": 50969,
+      "seatRules": {
+        "soloFree": true,
+        "standardPerSeat": 12,
+        "standardMonthlyPerSeat": 16,
+        "teamThreshold": 20,
+        "teamPerSeat": 28,
+        "teamMonthlyPerSeat": 37.33
+      }
+    },
+    "ossLicense": "MIT",
+    "githubStars": 50969
+  },
+  {
+    "slug": "acuity",
+    "name": "Acuity Scheduling",
+    "categoryKey": "service-booking",
+    "website": "https://acuityscheduling.com/",
+    "summary": "Calendar-bundle scheduling with intake forms, memberships, waitlists, and payment collection via Stripe, Square, or PayPal.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://acuityscheduling.com/signup.php",
+    "priced": true,
+    "priceLabel": "$16–$55 /mo flat",
+    "planName": "Starter / Standard / Premium",
+    "freeTierSummary": "7-day free trial",
+    "note": "Flat calendar bundles billed annually (Save 20% vs monthly): Starter $16/mo (1 calendar), Standard $27/mo (≤6 calendars), Premium $55/mo (≤36 calendars). USD.",
+    "pricing": {
+      "billingModel": "calendar-tier",
+      "priceLabel": "$16–$55 /mo flat",
+      "planName": "Starter / Standard / Premium",
+      "pricingUrl": "https://acuityscheduling.com/signup.php",
+      "annualDiscountPct": 20,
+      "hasPublishedMonthly": false,
+      "note": "Flat calendar bundles billed annually (Save 20% vs monthly): Starter $16/mo (1 calendar), Standard $27/mo (≤6 calendars), Premium $55/mo (≤36 calendars). USD.",
+      "freeTierSummary": "7-day free trial",
+      "sourceChecked": "2026-12-20",
+      "calendarTiers": [
+        {
+          "maxCalendars": 1,
+          "monthly": 16,
+          "monthlyList": 20
+        },
+        {
+          "maxCalendars": 6,
+          "monthly": 27,
+          "monthlyList": 33.75
+        },
+        {
+          "maxCalendars": 36,
+          "monthly": 55,
+          "monthlyList": 68.75
+        }
+      ]
+    }
+  },
+  {
+    "slug": "savvycal",
+    "name": "SavvyCal",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://savvycal.com/",
+    "summary": "Overlay-first scheduling links where invitees can view their own calendar alongside yours, built for busy operators and founders.",
+    "pricingUrl": "https://savvycal.com/pricing",
+    "priced": true,
+    "priceLabel": "$10–$17 /user/mo",
+    "planName": "Basic / Premium",
+    "freeTierSummary": "Free link creation; pay to share",
+    "note": "Exact published rates: Basic $10/user/mo billed annually ($120/yr) or $12/mo; Premium $17/user/mo annual ($200/yr) or $20/mo.",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$10–$17 /user/mo",
+      "planName": "Basic / Premium",
+      "pricingUrl": "https://savvycal.com/pricing",
+      "annualDiscountPct": 17,
+      "hasPublishedMonthly": true,
+      "note": "Exact published rates: Basic $10/user/mo billed annually ($120/yr) or $12/mo; Premium $17/user/mo annual ($200/yr) or $20/mo.",
+      "freeTierSummary": "Free link creation; pay to share",
+      "sourceChecked": "2026-12-20",
+      "seatRules": {
+        "soloFree": false,
+        "standardPerSeat": 10,
+        "standardMonthlyPerSeat": 12,
+        "teamThreshold": 5,
+        "teamPerSeat": 17,
+        "teamMonthlyPerSeat": 20
+      }
+    }
+  },
+  {
+    "slug": "youcanbookme",
+    "name": "YouCanBookMe",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://youcanbook.me/",
+    "summary": "Customizable team booking pages backed by Google, Microsoft, and Apple calendars with SMS and payment options.",
+    "pricingUrl": "https://youcanbook.me/pricing",
+    "priced": true,
+    "priceLabel": "$7.20–$14.40 /mo",
+    "planName": "Individual / Team",
+    "freeTierSummary": "1 cal, 30 bookings/mo free",
+    "note": "Free for 1 calendar and 30 bookings/mo. Displayed 2-year rates (20% off): Individual $7.20/mo, Pro $10.40/mo, Team $14.40/member/mo. Derived monthly list: $9 / $13 / $18.",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$7.20–$14.40 /mo",
+      "planName": "Individual / Team",
+      "pricingUrl": "https://youcanbook.me/pricing",
+      "annualDiscountPct": 10,
+      "hasPublishedMonthly": true,
+      "note": "Free for 1 calendar and 30 bookings/mo. Displayed 2-year rates (20% off): Individual $7.20/mo, Pro $10.40/mo, Team $14.40/member/mo. Derived monthly list: $9 / $13 / $18.",
+      "freeTierSummary": "1 cal, 30 bookings/mo free",
+      "sourceChecked": "2026-12-20",
+      "seatRules": {
+        "soloFree": false,
+        "freeBookingsCap": 30,
+        "standardPerSeat": 8.1,
+        "standardMonthlyPerSeat": 9,
+        "teamThreshold": 2,
+        "teamPerSeat": 16.2,
+        "teamMonthlyPerSeat": 18
+      }
+    }
+  },
+  {
+    "slug": "tidycal",
+    "name": "TidyCal",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://tidycal.com/",
+    "summary": "Simple booking links offering one-time lifetime plans for solo and agency teams plus an optional white-label Pro plan.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://tidycal.com/pricing",
+    "priced": true,
+    "priceLabel": "$29–$79 one-time / $8.25 mo",
+    "planName": "Lifetime / Pro",
+    "freeTierSummary": "Forever free tier available",
+    "note": "Exact published prices: Free $0 forever; Individual Lifetime $29 one-time (10 calendars); Agency Lifetime $79 one-time (team round-robin, 10 calendars); Pro $8.25/mo annual ($99/yr) or $12/mo monthly. TCO shows year-1 amortized lifetime cost for 1–10 hosts.",
+    "pricing": {
+      "billingModel": "calendar-tier",
+      "priceLabel": "$29–$79 one-time / $8.25 mo",
+      "planName": "Lifetime / Pro",
+      "pricingUrl": "https://tidycal.com/pricing",
+      "annualDiscountPct": 31,
+      "hasPublishedMonthly": true,
+      "note": "Exact published prices: Free $0 forever; Individual Lifetime $29 one-time (10 calendars); Agency Lifetime $79 one-time (team round-robin, 10 calendars); Pro $8.25/mo annual ($99/yr) or $12/mo monthly. TCO shows year-1 amortized lifetime cost for 1–10 hosts.",
+      "freeTierSummary": "Forever free tier available",
+      "sourceChecked": "2026-12-20",
+      "lifetimeRules": {
+        "soloOneTimeUsd": 29,
+        "teamOneTimeUsd": 79,
+        "calendarsIncluded": 10,
+        "proAnnualMonthly": 8.25,
+        "proMonthlyList": 12
+      }
+    }
+  },
+  {
+    "slug": "neetocal",
+    "name": "NeetoCal",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://www.neeto.com/neetocal",
+    "summary": "Scheduling tool with unlimited free team members and low flat per-user Pro pricing for growing service teams.",
+    "pricingUrl": "https://www.neeto.com/neetocal/pricing",
+    "priced": true,
+    "priceLabel": "$0–$2.50 /user/mo",
+    "planName": "Free / Pro",
+    "freeTierSummary": "Unlimited team members free",
+    "note": "Free plan allows unlimited bookings, links, and team members. Pro removes Neeto branding and adds custom CSS at $30/user/yr ($2.50/user/mo) or $5/user/mo monthly.",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$0–$2.50 /user/mo",
+      "planName": "Free / Pro",
+      "pricingUrl": "https://www.neeto.com/neetocal/pricing",
+      "annualDiscountPct": 50,
+      "hasPublishedMonthly": true,
+      "note": "Free plan allows unlimited bookings, links, and team members. Pro removes Neeto branding and adds custom CSS at $30/user/yr ($2.50/user/mo) or $5/user/mo monthly.",
+      "freeTierSummary": "Unlimited team members free",
+      "sourceChecked": "2026-12-20",
+      "seatRules": {
+        "soloFree": false,
+        "standardPerSeat": 2.5,
+        "standardMonthlyPerSeat": 5,
+        "teamThreshold": 999,
+        "teamPerSeat": 2.5,
+        "teamMonthlyPerSeat": 5
+      }
+    }
+  },
+  {
+    "slug": "chili-piper",
+    "name": "Chili Piper",
+    "categoryKey": "sales-routing",
+    "website": "https://www.chilipiper.com/",
+    "summary": "Enterprise inbound lead routing, instant qualification, and CRM-synced meeting handoff for GTM teams.",
+    "pricingUrl": "https://www.chilipiper.com/pricing",
+    "priced": true,
+    "priceLabel": "$1,250 base (15 seats) + $45",
+    "planName": "Growth",
+    "freeTierSummary": "No free tier (demo required)",
+    "note": "Exact published formula: Growth starts at $1,250/mo including 15 seats, then $45/seat/mo extra. Larger tier is $3,500/mo incl. 30 seats + $50/extra.",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$1,250 base (15 seats) + $45",
+      "planName": "Growth",
+      "pricingUrl": "https://www.chilipiper.com/pricing",
+      "annualDiscountPct": 0,
+      "hasPublishedMonthly": false,
+      "note": "Exact published formula: Growth starts at $1,250/mo including 15 seats, then $45/seat/mo extra. Larger tier is $3,500/mo incl. 30 seats + $50/extra.",
+      "freeTierSummary": "No free tier (demo required)",
+      "sourceChecked": "2026-12-20",
+      "basePlusSeat": {
+        "baseMonthly": 1250,
+        "includedSeats": 15,
+        "extraSeatMonthly": 45
+      }
+    }
+  },
+  {
+    "slug": "revenuehero",
+    "name": "RevenueHero",
+    "categoryKey": "sales-routing",
+    "website": "https://www.revenuehero.io/",
+    "summary": "Inbound demo router and round-robin scheduler with published base-plus-seat pricing and free admin seats.",
+    "pricingUrl": "https://www.revenuehero.io/pricing",
+    "priced": true,
+    "priceLabel": "$79 base + $25 /seat/mo",
+    "planName": "Essentials",
+    "freeTierSummary": "Admin seats free; no free tier",
+    "note": "Exact published formula: $79/mo base + $25/seat/mo billed yearly (admin seats free; verified 10 seats = $329/mo or $3,948/yr). Next tier $159 + $35/seat.",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$79 base + $25 /seat/mo",
+      "planName": "Essentials",
+      "pricingUrl": "https://www.revenuehero.io/pricing",
+      "annualDiscountPct": 0,
+      "hasPublishedMonthly": false,
+      "note": "Exact published formula: $79/mo base + $25/seat/mo billed yearly (admin seats free; verified 10 seats = $329/mo or $3,948/yr). Next tier $159 + $35/seat.",
+      "freeTierSummary": "Admin seats free; no free tier",
+      "sourceChecked": "2026-12-20",
+      "basePlusSeat": {
+        "baseMonthly": 79,
+        "includedSeats": 0,
+        "extraSeatMonthly": 25
+      }
+    }
+  },
+  {
+    "slug": "supersaas",
+    "name": "SuperSaaS",
+    "categoryKey": "resource-booking",
+    "website": "https://www.supersaas.com/",
+    "summary": "Flexible resource and appointment scheduler billed by upcoming booking capacity with unlimited staff and calendars.",
+    "billingModel": "volume-tier",
+    "pricingUrl": "https://www.supersaas.com/info/pricing",
+    "priced": true,
+    "priceLabel": "$9–$70 /mo by volume",
+    "planName": "Small to 6k Bookings",
+    "freeTierSummary": "10 upcoming (non-commercial) free",
+    "note": "Unlimited staff, locations, and calendars on every plan. Upcoming active booking tiers: $9 (≤100), $18 (≤300), $28 (≤600), $38 (≤1,500), $48 (≤3,000), $70 (≤6,000). USD.",
+    "pricing": {
+      "billingModel": "volume-tier",
+      "priceLabel": "$9–$70 /mo by volume",
+      "planName": "Small to 6k Bookings",
+      "pricingUrl": "https://www.supersaas.com/info/pricing",
+      "annualDiscountPct": 0,
+      "hasPublishedMonthly": true,
+      "note": "Unlimited staff, locations, and calendars on every plan. Upcoming active booking tiers: $9 (≤100), $18 (≤300), $28 (≤600), $38 (≤1,500), $48 (≤3,000), $70 (≤6,000). USD.",
+      "freeTierSummary": "10 upcoming (non-commercial) free",
+      "sourceChecked": "2026-12-20",
+      "volumeTiers": [
+        {
+          "maxBookings": 100,
+          "monthly": 9
+        },
+        {
+          "maxBookings": 300,
+          "monthly": 18
+        },
+        {
+          "maxBookings": 600,
+          "monthly": 28
+        },
+        {
+          "maxBookings": 1500,
+          "monthly": 38
+        },
+        {
+          "maxBookings": 3000,
+          "monthly": 48
+        },
+        {
+          "maxBookings": 6000,
+          "monthly": 70
+        }
+      ]
+    }
+  },
+  {
+    "slug": "bookwhen",
+    "name": "Bookwhen",
+    "categoryKey": "class-event-booking",
+    "website": "https://bookwhen.com/",
+    "summary": "Class, course, and session booking platform billed by monthly booking volume and team-member caps.",
+    "billingModel": "volume-tier",
+    "pricingUrl": "https://bookwhen.com/pricing",
+    "priced": true,
+    "priceLabel": "$0–$59 /mo by volume",
+    "planName": "Free / Lite / Standard / Plus",
+    "freeTierSummary": "50 free bookings/mo, 1 staff",
+    "note": "Class and event booking tiers (yearly gives 2 months free): Free $0 (≤50 bookings, 1 staff), Lite $16/mo (≤300 bookings, 2 staff), Standard $29/mo (≤800 bookings, 5 staff), Plus $59/mo (≤1,800 bookings, 10 staff).",
+    "pricing": {
+      "billingModel": "volume-tier",
+      "priceLabel": "$0–$59 /mo by volume",
+      "planName": "Free / Lite / Standard / Plus",
+      "pricingUrl": "https://bookwhen.com/pricing",
+      "annualDiscountPct": 16.7,
+      "hasPublishedMonthly": true,
+      "note": "Class and event booking tiers (yearly gives 2 months free): Free $0 (≤50 bookings, 1 staff), Lite $16/mo (≤300 bookings, 2 staff), Standard $29/mo (≤800 bookings, 5 staff), Plus $59/mo (≤1,800 bookings, 10 staff).",
+      "freeTierSummary": "50 free bookings/mo, 1 staff",
+      "sourceChecked": "2026-12-20",
+      "volumeHostTiers": [
+        {
+          "maxBookings": 50,
+          "maxHosts": 1,
+          "monthly": 0
+        },
+        {
+          "maxBookings": 300,
+          "maxHosts": 2,
+          "monthly": 16
+        },
+        {
+          "maxBookings": 800,
+          "maxHosts": 5,
+          "monthly": 29
+        },
+        {
+          "maxBookings": 1800,
+          "maxHosts": 10,
+          "monthly": 59
+        }
+      ]
+    }
+  },
+  {
+    "slug": "square-appt",
+    "name": "Square Appointments",
+    "categoryKey": "service-booking",
+    "website": "https://squareup.com/us/en/appointments",
+    "summary": "Per-location appointment booking with unlimited staff calendars and tight Square POS and deposit integration.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://squareup.com/us/en/appointments/pricing",
+    "priced": true,
+    "priceLabel": "$0–$149 /location/mo",
+    "planName": "Free / Plus / Premium",
+    "freeTierSummary": "1 location, unlimited staff free",
+    "note": "Flat per-location pricing with unlimited staff calendars: Free $0/mo (1 location), Plus $49/mo/location, Premium $149/mo/location. Card processing fees apply separately.",
+    "pricing": {
+      "billingModel": "calendar-tier",
+      "priceLabel": "$0–$149 /location/mo",
+      "planName": "Free / Plus / Premium",
+      "pricingUrl": "https://squareup.com/us/en/appointments/pricing",
+      "annualDiscountPct": 0,
+      "hasPublishedMonthly": true,
+      "note": "Flat per-location pricing with unlimited staff calendars: Free $0/mo (1 location), Plus $49/mo/location, Premium $149/mo/location. Card processing fees apply separately.",
+      "freeTierSummary": "1 location, unlimited staff free",
+      "sourceChecked": "2026-12-20",
+      "locationRules": {
+        "freeFirstLoc": true,
+        "hostsPerLocation": 8,
+        "plusPerLocation": 49,
+        "premiumPerLocation": 149
+      }
+    }
+  },
+  {
+    "slug": "skedda",
+    "name": "Skedda",
+    "categoryKey": "resource-booking",
+    "website": "https://www.skedda.com/",
+    "summary": "Interactive floor plans and space-based booking platform with unlimited users and automated rules engines.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.skedda.com/pricing",
+    "priced": true,
+    "priceLabel": "$249–$349 /mo flat",
+    "planName": "Plus / Premier",
+    "freeTierSummary": "No free tier",
+    "note": "Space-based annual pricing with unlimited users and bookings: Plus $249/mo (≤35 spaces), Premier $349/mo (≤45 spaces).",
+    "pricing": {
+      "billingModel": "calendar-tier",
+      "priceLabel": "$249–$349 /mo flat",
+      "planName": "Plus / Premier",
+      "pricingUrl": "https://www.skedda.com/pricing",
+      "annualDiscountPct": 0,
+      "hasPublishedMonthly": false,
+      "note": "Space-based annual pricing with unlimited users and bookings: Plus $249/mo (≤35 spaces), Premier $349/mo (≤45 spaces).",
+      "freeTierSummary": "No free tier",
+      "sourceChecked": "2026-12-20",
+      "calendarTiers": [
+        {
+          "maxCalendars": 35,
+          "monthly": 249,
+          "monthlyList": 249
+        },
+        {
+          "maxCalendars": 45,
+          "monthly": 349,
+          "monthlyList": 349
+        }
+      ]
+    }
+  },
+  {
+    "slug": "setmore",
+    "name": "Setmore",
+    "categoryKey": "service-booking",
+    "website": "https://www.setmore.com/",
+    "summary": "Free appointment booking for up to 4 staff members with straightforward annual Pro upgrades and payment links.",
+    "pricingUrl": "https://www.setmore.com/pricing",
+    "priced": true,
+    "priceLabel": "$0 (≤4) / $5 /user",
+    "planName": "Free / Pro",
+    "freeTierSummary": "Up to 4 users free",
+    "note": "Free for up to 4 users with unlimited appointments. Pro costs $5/user/mo billed annually (monthly rate not separately published on pricing summary).",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$0 (≤4) / $5 /user",
+      "planName": "Free / Pro",
+      "pricingUrl": "https://www.setmore.com/pricing",
+      "annualDiscountPct": 0,
+      "hasPublishedMonthly": false,
+      "note": "Free for up to 4 users with unlimited appointments. Pro costs $5/user/mo billed annually (monthly rate not separately published on pricing summary).",
+      "freeTierSummary": "Up to 4 users free",
+      "sourceChecked": "2026-12-20",
+      "seatRules": {
+        "freeUpToHosts": 4,
+        "standardPerSeat": 5,
+        "standardMonthlyPerSeat": 5,
+        "teamThreshold": 999,
+        "teamPerSeat": 5,
+        "teamMonthlyPerSeat": 5
+      }
+    }
+  },
+  {
+    "slug": "zoho-bookings",
+    "name": "Zoho Bookings",
+    "categoryKey": "service-booking",
+    "website": "https://www.zoho.com/bookings/",
+    "summary": "Calendar scheduling tied into the Zoho ecosystem with multi-location calendars, buffers, and team assignment.",
+    "pricingUrl": "https://www.zoho.com/bookings/pricing.html",
+    "priced": true,
+    "priceLabel": "$6–$9 /user/mo",
+    "planName": "Basic / Premium",
+    "freeTierSummary": "Solo free plan available",
+    "note": "Annual billing saves over 25%. Basic $6/user/mo, Premium $9/user/mo (multi-location and advanced reminders). Solo free plan available.",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$6–$9 /user/mo",
+      "planName": "Basic / Premium",
+      "pricingUrl": "https://www.zoho.com/bookings/pricing.html",
+      "annualDiscountPct": 25,
+      "hasPublishedMonthly": false,
+      "note": "Annual billing saves over 25%. Basic $6/user/mo, Premium $9/user/mo (multi-location and advanced reminders). Solo free plan available.",
+      "freeTierSummary": "Solo free plan available",
+      "sourceChecked": "2026-12-20",
+      "seatRules": {
+        "soloFree": true,
+        "standardPerSeat": 6,
+        "standardMonthlyPerSeat": 8,
+        "teamThreshold": 5,
+        "teamPerSeat": 9,
+        "teamMonthlyPerSeat": 12
+      }
+    }
+  },
+  {
+    "slug": "koalendar",
+    "name": "Koalendar",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://koalendar.com/",
+    "summary": "Lightweight scheduling links with generous free personal bookings, group sessions, and straightforward paid seat tiers.",
+    "pricingUrl": "https://koalendar.com/pricing",
+    "priced": true,
+    "priceLabel": "$6.99–$12.99 /seat/mo",
+    "planName": "Pro / Teams",
+    "freeTierSummary": "Personal unlimited bookings free",
+    "note": "Free forever for personal unlimited bookings. Annual billing (up to 30% off): Pro $6.99/seat/mo, Teams $12.99/seat/mo (waitlist and multi-host routing).",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$6.99–$12.99 /seat/mo",
+      "planName": "Pro / Teams",
+      "pricingUrl": "https://koalendar.com/pricing",
+      "annualDiscountPct": 30,
+      "hasPublishedMonthly": false,
+      "note": "Free forever for personal unlimited bookings. Annual billing (up to 30% off): Pro $6.99/seat/mo, Teams $12.99/seat/mo (waitlist and multi-host routing).",
+      "freeTierSummary": "Personal unlimited bookings free",
+      "sourceChecked": "2026-12-20",
+      "seatRules": {
+        "soloFree": false,
+        "standardPerSeat": 6.99,
+        "standardMonthlyPerSeat": 9.99,
+        "teamThreshold": 3,
+        "teamPerSeat": 12.99,
+        "teamMonthlyPerSeat": 18.56
+      }
+    }
+  },
+  {
+    "slug": "oncehub",
+    "name": "OnceHub",
+    "categoryKey": "sales-routing",
+    "website": "https://www.oncehub.com/",
+    "summary": "Scheduled routing, instant call handoffs, and multi-host booking queues aimed at revenue and qualification teams.",
+    "pricingUrl": "https://www.oncehub.com/pricing",
+    "priced": true,
+    "priceLabel": "$10–$39 /seat/mo",
+    "planName": "Schedule / Route / Engage",
+    "freeTierSummary": "1 user, 1 calendar free",
+    "note": "Basic free for 1 user & 1 booking page. Schedule $10/seat/mo, Route $19/seat/mo (routing queues from 3+ hosts), Engage $39/seat/mo. Annual saves up to 18%.",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$10–$39 /seat/mo",
+      "planName": "Schedule / Route / Engage",
+      "pricingUrl": "https://www.oncehub.com/pricing",
+      "annualDiscountPct": 18,
+      "hasPublishedMonthly": false,
+      "note": "Basic free for 1 user & 1 booking page. Schedule $10/seat/mo, Route $19/seat/mo (routing queues from 3+ hosts), Engage $39/seat/mo. Annual saves up to 18%.",
+      "freeTierSummary": "1 user, 1 calendar free",
+      "sourceChecked": "2026-12-20",
+      "seatRules": {
+        "soloFree": true,
+        "standardPerSeat": 10,
+        "standardMonthlyPerSeat": 12.2,
+        "teamThreshold": 3,
+        "teamPerSeat": 19,
+        "teamMonthlyPerSeat": 23.17
+      }
+    }
+  },
+  {
+    "slug": "reclaim",
+    "name": "Reclaim.ai",
+    "categoryKey": "ai-calendar",
+    "website": "https://reclaim.ai/",
+    "summary": "AI calendar assistant that defends focus blocks, syncs habits, and optimizes smart meeting links across teams.",
+    "pricingUrl": "https://reclaim.ai/pricing",
+    "priced": true,
+    "priceLabel": "$10–$22 /seat/mo",
+    "planName": "Starter / Business",
+    "freeTierSummary": "Lite free forever",
+    "note": "Lite is free forever. Annual billing saves 20%: Starter $10/seat/mo, Business $15/seat/mo (5+ hosts), Enterprise $22/seat/mo.",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$10–$22 /seat/mo",
+      "planName": "Starter / Business",
+      "pricingUrl": "https://reclaim.ai/pricing",
+      "annualDiscountPct": 20,
+      "hasPublishedMonthly": false,
+      "note": "Lite is free forever. Annual billing saves 20%: Starter $10/seat/mo, Business $15/seat/mo (5+ hosts), Enterprise $22/seat/mo.",
+      "freeTierSummary": "Lite free forever",
+      "sourceChecked": "2026-12-20",
+      "seatRules": {
+        "soloFree": true,
+        "standardPerSeat": 10,
+        "standardMonthlyPerSeat": 12.5,
+        "teamThreshold": 5,
+        "teamPerSeat": 15,
+        "teamMonthlyPerSeat": 18.75
+      }
+    }
+  },
+  {
+    "slug": "motion",
+    "name": "Motion",
+    "categoryKey": "ai-calendar",
+    "website": "https://www.usemotion.com/",
+    "summary": "AI-scheduled tasks, project timelines, and meeting link coordination in one workspace for small teams.",
+    "pricingUrl": "https://www.usemotion.com/pricing",
+    "priced": true,
+    "priceLabel": "$19–$29 /seat/mo",
+    "planName": "Pro AI / Business AI",
+    "freeTierSummary": "Free trial only",
+    "note": "Annual billing saves 33%: Pro AI $19/seat/mo, Business AI $29/seat/mo (10+ hosts). Includes AI calendar, tasks, and meeting links.",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$19–$29 /seat/mo",
+      "planName": "Pro AI / Business AI",
+      "pricingUrl": "https://www.usemotion.com/pricing",
+      "annualDiscountPct": 33,
+      "hasPublishedMonthly": false,
+      "note": "Annual billing saves 33%: Pro AI $19/seat/mo, Business AI $29/seat/mo (10+ hosts). Includes AI calendar, tasks, and meeting links.",
+      "freeTierSummary": "Free trial only",
+      "sourceChecked": "2026-12-20",
+      "seatRules": {
+        "soloFree": false,
+        "standardPerSeat": 19,
+        "standardMonthlyPerSeat": 28.36,
+        "teamThreshold": 10,
+        "teamPerSeat": 29,
+        "teamMonthlyPerSeat": 43.28
+      }
+    }
+  },
+  {
+    "slug": "morgen",
+    "name": "Morgen",
+    "categoryKey": "ai-calendar",
+    "website": "https://www.morgen.so/",
+    "summary": "Cross-platform desktop calendar with unified time blocking, multi-account sync, and built-in booking links.",
+    "pricingUrl": "https://www.morgen.so/pricing",
+    "priced": true,
+    "priceLabel": "$15/mo annual ($30 mo)",
+    "planName": "Morgen Pro",
+    "freeTierSummary": "14-day free trial",
+    "note": "Exact published rates: $15/user/mo billed annually (50% savings vs $30/mo billed monthly). 14-day free trial.",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$15/mo annual ($30 mo)",
+      "planName": "Morgen Pro",
+      "pricingUrl": "https://www.morgen.so/pricing",
+      "annualDiscountPct": 50,
+      "hasPublishedMonthly": true,
+      "note": "Exact published rates: $15/user/mo billed annually (50% savings vs $30/mo billed monthly). 14-day free trial.",
+      "freeTierSummary": "14-day free trial",
+      "sourceChecked": "2026-12-20",
+      "seatRules": {
+        "soloFree": false,
+        "standardPerSeat": 15,
+        "standardMonthlyPerSeat": 30,
+        "teamThreshold": 999,
+        "teamPerSeat": 15,
+        "teamMonthlyPerSeat": 30
+      }
+    }
+  },
+  {
+    "slug": "dayschedule",
+    "name": "DaySchedule",
+    "categoryKey": "service-booking",
+    "website": "https://dayschedule.com/",
+    "summary": "Multi-channel appointment scheduling with round-robin routing, group sessions, and webhook automation.",
+    "pricingUrl": "https://dayschedule.com/pricing",
+    "priced": true,
+    "priceLabel": "$8–$15 /user/mo",
+    "planName": "Professional / Business",
+    "freeTierSummary": "Free 1:1 appointments",
+    "note": "Free for 1:1 appointments. Professional $8/user/mo (round-robin & payments), Business $15/user/mo (group & service types).",
+    "pricing": {
+      "billingModel": "seat",
+      "priceLabel": "$8–$15 /user/mo",
+      "planName": "Professional / Business",
+      "pricingUrl": "https://dayschedule.com/pricing",
+      "annualDiscountPct": 0,
+      "hasPublishedMonthly": true,
+      "note": "Free for 1:1 appointments. Professional $8/user/mo (round-robin & payments), Business $15/user/mo (group & service types).",
+      "freeTierSummary": "Free 1:1 appointments",
+      "sourceChecked": "2026-12-20",
+      "seatRules": {
+        "soloFree": true,
+        "standardPerSeat": 8,
+        "standardMonthlyPerSeat": 8,
+        "teamThreshold": 5,
+        "teamPerSeat": 15,
+        "teamMonthlyPerSeat": 15
+      }
+    }
+  },
+  {
+    "slug": "cronofy",
+    "name": "Cronofy",
+    "categoryKey": "scheduling-api",
+    "website": "https://www.cronofy.com/",
+    "summary": "Real-time calendar sync and scheduling API infrastructure billed on monthly platform bases and connected calendars.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.cronofy.com/pricing/",
+    "priced": true,
+    "priceLabel": "$819+ /mo API base",
+    "planName": "Growth API",
+    "freeTierSummary": "Free developer trial",
+    "note": "Annual API base (Save 10% vs monthly): $819/mo Growth base, plus metered calendar sync ($1.39/user/mo) and smart invites ($0.06 each). High-volume tier $2,399/mo.",
+    "pricing": {
+      "billingModel": "calendar-tier",
+      "priceLabel": "$819+ /mo API base",
+      "planName": "Growth API",
+      "pricingUrl": "https://www.cronofy.com/pricing/",
+      "annualDiscountPct": 10,
+      "hasPublishedMonthly": false,
+      "note": "Annual API base (Save 10% vs monthly): $819/mo Growth base, plus metered calendar sync ($1.39/user/mo) and smart invites ($0.06 each). High-volume tier $2,399/mo.",
+      "freeTierSummary": "Free developer trial",
+      "sourceChecked": "2026-12-20",
+      "basePlusSeat": {
+        "baseMonthly": 819,
+        "includedSeats": 0,
+        "extraSeatMonthly": 1.39,
+        "annualDiscountPct": 10
+      }
+    }
+  },
+  {
+    "slug": "easy-appointments",
+    "name": "Easy!Appointments",
+    "categoryKey": "open-source",
+    "website": "https://easyappointments.org/",
+    "summary": "Self-hosted PHP open-source appointment scheduler (GPL-3.0) with Google Calendar sync and zero license fees.",
+    "billingModel": "free-oss",
+    "pricingUrl": "https://github.com/alextselegidis/easyappointments",
+    "priced": true,
+    "priceLabel": "$0 self-hosted",
+    "planName": "GPL-3.0 Self-Hosted",
+    "freeTierSummary": "Unlimited self-hosted ($0 license)",
+    "note": "Free open-source PHP appointment scheduler (4,557 GitHub stars, GPL-3.0). Hosting, domain, and backups budgeted separately.",
+    "pricing": {
+      "billingModel": "free-oss",
+      "priceLabel": "$0 self-hosted",
+      "planName": "GPL-3.0 Self-Hosted",
+      "pricingUrl": "https://github.com/alextselegidis/easyappointments",
+      "annualDiscountPct": 0,
+      "hasPublishedMonthly": true,
+      "ossLicense": "GPL-3.0",
+      "githubStars": 4557,
+      "note": "Free open-source PHP appointment scheduler (4,557 GitHub stars, GPL-3.0). Hosting, domain, and backups budgeted separately.",
+      "freeTierSummary": "Unlimited self-hosted ($0 license)",
+      "sourceChecked": "2026-12-20"
+    },
+    "ossLicense": "GPL-3.0",
+    "githubStars": 4557
+  },
+  {
+    "slug": "rallly",
+    "name": "Rallly",
+    "categoryKey": "open-source",
+    "website": "https://rallly.co/",
+    "summary": "Open-source group meeting poll and scheduling app (AGPL-3.0) with free self-hosting and optional paid Cloud seats.",
+    "billingModel": "free-oss",
+    "pricingUrl": "https://rallly.co/pricing",
+    "priced": true,
+    "priceLabel": "$0 self-host ($6 Cloud)",
+    "planName": "AGPL-3.0 / Cloud Pro",
+    "freeTierSummary": "Self-hosted $0; Cloud hobby free",
+    "note": "Self-hosted open-source group polling tool (5,411 GitHub stars, AGPL-3.0) is $0 license. Optional managed Cloud Pro is $6/seat/mo billed yearly (up to 40% off).",
+    "pricing": {
+      "billingModel": "free-oss",
+      "priceLabel": "$0 self-host ($6 Cloud)",
+      "planName": "AGPL-3.0 / Cloud Pro",
+      "pricingUrl": "https://rallly.co/pricing",
+      "annualDiscountPct": 40,
+      "hasPublishedMonthly": false,
+      "ossLicense": "AGPL-3.0",
+      "githubStars": 5411,
+      "note": "Self-hosted open-source group polling tool (5,411 GitHub stars, AGPL-3.0) is $0 license. Optional managed Cloud Pro is $6/seat/mo billed yearly (up to 40% off).",
+      "freeTierSummary": "Self-hosted $0; Cloud hobby free",
+      "sourceChecked": "2026-12-20"
+    },
+    "ossLicense": "AGPL-3.0",
+    "githubStars": 5411
+  },
+  {
+    "slug": "booked-scheduler",
+    "name": "LibreBooking",
+    "categoryKey": "open-source",
+    "website": "https://github.com/LibreBooking/librebooking",
+    "summary": "LibreBooking open-source resource and room scheduling software (GPL-3.0) for self-hosted teams and facilities.",
+    "billingModel": "free-oss",
+    "priced": true,
+    "priceLabel": "$0 self-hosted",
+    "planName": "GPL-3.0 LibreBooking",
+    "freeTierSummary": "Unlimited self-hosted ($0 license)",
+    "note": "Open-source fork for room, lab, and equipment scheduling (867 GitHub stars, GPL-3.0). Hosting cost excluded from license total.",
+    "pricing": {
+      "billingModel": "free-oss",
+      "priceLabel": "$0 self-hosted",
+      "planName": "GPL-3.0 LibreBooking",
+      "pricingUrl": "https://github.com/LibreBooking/librebooking",
+      "annualDiscountPct": 0,
+      "hasPublishedMonthly": true,
+      "ossLicense": "GPL-3.0",
+      "githubStars": 867,
+      "note": "Open-source fork for room, lab, and equipment scheduling (867 GitHub stars, GPL-3.0). Hosting cost excluded from license total.",
+      "freeTierSummary": "Unlimited self-hosted ($0 license)",
+      "sourceChecked": "2026-12-20"
+    },
+    "ossLicense": "GPL-3.0",
+    "githubStars": 867
+  },
+  {
+    "slug": "indico",
+    "name": "Indico",
+    "categoryKey": "open-source",
+    "website": "https://getindico.io/",
+    "summary": "MIT-licensed open-source event and room scheduling platform originally developed for high-volume conferences and teams.",
+    "billingModel": "free-oss",
+    "pricingUrl": "https://github.com/indico/indico",
+    "priced": true,
+    "priceLabel": "$0 self-hosted",
+    "planName": "MIT Self-Hosted",
+    "freeTierSummary": "Unlimited self-hosted ($0 license)",
+    "note": "MIT-licensed open-source event and room scheduling suite (2,141 GitHub stars). Ideal for internal campuses, events, and conferences.",
+    "pricing": {
+      "billingModel": "free-oss",
+      "priceLabel": "$0 self-hosted",
+      "planName": "MIT Self-Hosted",
+      "pricingUrl": "https://github.com/indico/indico",
+      "annualDiscountPct": 0,
+      "hasPublishedMonthly": true,
+      "ossLicense": "MIT",
+      "githubStars": 2141,
+      "note": "MIT-licensed open-source event and room scheduling suite (2,141 GitHub stars). Ideal for internal campuses, events, and conferences.",
+      "freeTierSummary": "Unlimited self-hosted ($0 license)",
+      "sourceChecked": "2026-12-20"
+    },
+    "ossLicense": "MIT",
+    "githubStars": 2141
+  },
+  {
+    "slug": "framadate",
+    "name": "Framadate",
+    "categoryKey": "open-source",
+    "website": "https://framadate.org/abc/",
+    "summary": "Self-hosted open-source availability polling tool maintained by Framasoft for simple group scheduling without vendor lock-in.",
+    "billingModel": "free-oss",
+    "pricingUrl": "https://framadate.org/",
+    "priced": true,
+    "priceLabel": "$0 self-hosted",
+    "planName": "Framasoft Self-Hosted",
+    "freeTierSummary": "Free public & self-hosted",
+    "note": "Free open-source date-polling scheduler maintained by Framasoft (hosted instance free; self-host PHP stack has $0 license fee).",
+    "pricing": {
+      "billingModel": "free-oss",
+      "priceLabel": "$0 self-hosted",
+      "planName": "Framasoft Self-Hosted",
+      "pricingUrl": "https://framadate.org/",
+      "annualDiscountPct": 0,
+      "hasPublishedMonthly": true,
+      "ossLicense": "Open source",
+      "githubStars": 103,
+      "note": "Free open-source date-polling scheduler maintained by Framasoft (hosted instance free; self-host PHP stack has $0 license fee).",
+      "freeTierSummary": "Free public & self-hosted",
+      "sourceChecked": "2026-12-20"
+    },
+    "ossLicense": "Open source",
+    "githubStars": 103
+  },
+  {
+    "slug": "10to8",
+    "name": "10to8",
+    "categoryKey": "service-booking",
+    "website": "https://signinapp.com/signinscheduling",
+    "summary": "Sign In Scheduling (formerly 10to8) is now Sign In App. Listed under Service booking for commercial team evaluation.",
+    "pricingUrl": "https://10to8.com/pricing/"
+  },
+  {
+    "slug": "agendize",
+    "name": "Agendize",
+    "categoryKey": "service-booking",
+    "website": "https://www.agendize.com/",
+    "summary": "Plateforme de prise de rendez-vous pour réseaux. Listed under Service booking for commercial team evaluation.",
+    "pricingUrl": "https://www.agendize.com/pricing/"
+  },
+  {
+    "slug": "akiflow",
+    "name": "Akiflow",
+    "categoryKey": "ai-calendar",
+    "website": "https://akiflow.com/",
+    "summary": "Akiflow provides ai calendar & focus capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://akiflow.com/pricing"
+  },
+  {
+    "slug": "amelia",
+    "name": "Amelia",
+    "categoryKey": "wordpress-booking",
+    "website": "https://wpamelia.com/",
+    "summary": "WordPress Booking Plugin for Appointments and Events. Listed under WordPress booking for commercial team evaluation.",
+    "pricingUrl": "https://wpamelia.com/pricing/"
+  },
+  {
+    "slug": "mayday",
+    "name": "Amie",
+    "categoryKey": "ai-calendar",
+    "website": "https://amie.so/",
+    "summary": "Amie provides ai calendar & focus capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://amie.so/pricing"
+  },
+  {
+    "slug": "appointo",
+    "name": "Appointo",
+    "categoryKey": "service-booking",
+    "website": "https://www.appointo.me/",
+    "summary": "Appointo provides service booking capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.appointo.me/pricing"
+  },
+  {
+    "slug": "arketa",
+    "name": "Arketa",
+    "categoryKey": "studio-booking",
+    "website": "https://www.arketa.com/",
+    "summary": "Fitness + wellness studio management software. Listed under Studio & salon for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.arketa.com/pricing"
+  },
+  {
+    "slug": "gem-sched",
+    "name": "Ashby Scheduling",
+    "categoryKey": "sales-routing",
+    "website": "https://www.ashbyhq.com/",
+    "summary": "All-in-one Recruiting Software for Ambitious Teams. Listed under Sales routing for commercial team evaluation.",
+    "pricingUrl": "https://www.ashbyhq.com/pricing"
+  },
+  {
+    "slug": "aurinko",
+    "name": "Aurinko",
+    "categoryKey": "scheduling-api",
+    "website": "https://www.aurinko.io/",
+    "summary": "Stop Inbox Integration Headaches. Listed under Scheduling API for commercial team evaluation.",
+    "pricingUrl": "https://www.aurinko.io/pricing/"
+  },
+  {
+    "slug": "bokun",
+    "name": "Bokun",
+    "categoryKey": "class-event-booking",
+    "website": "https://www.bokun.io/",
+    "summary": "Bókun: Booking Management Software for Tour & Activity Providers. Listed under Class & event booking for commercial team evaluation.",
+    "billingModel": "volume-tier",
+    "pricingUrl": "https://www.bokun.io/pricing"
+  },
+  {
+    "slug": "bonsai-sched",
+    "name": "Bonsai",
+    "categoryKey": "coaching-consulting",
+    "website": "https://www.hellobonsai.com/",
+    "summary": "Bonsai provides coaching & consulting capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.hellobonsai.com/pricing"
+  },
+  {
+    "slug": "bookedin",
+    "name": "Bookedin",
+    "categoryKey": "service-booking",
+    "website": "https://bookedin.com/",
+    "summary": "Bookedin provides service booking capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://bookedin.com/pricing/"
+  },
+  {
+    "slug": "tidy-cal-alt",
+    "name": "Booker",
+    "categoryKey": "studio-booking",
+    "website": "https://www.booker.com/",
+    "summary": "Powerful Spa & Salon Management Software. Listed under Studio & salon for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.mindbodyonline.com/booker/pricing"
+  },
+  {
+    "slug": "bookingkoala",
+    "name": "BookingKoala",
+    "categoryKey": "service-booking",
+    "website": "https://www.bookingkoala.com/",
+    "summary": "BookingKoala. Boring Wins. The Service Business Platform.. Listed under Service booking for commercial team evaluation.",
+    "pricingUrl": "https://www.bookingkoala.com/pricing"
+  },
+  {
+    "slug": "bookly",
+    "name": "Bookly",
+    "categoryKey": "wordpress-booking",
+    "website": "https://www.booking-wp-plugin.com/",
+    "summary": "Bookly: WordPress Appointment Booking Plugin (60K+ Sites). Listed under WordPress booking for commercial team evaluation.",
+    "pricingUrl": "https://www.booking-wp-plugin.com/pricing/"
+  },
+  {
+    "slug": "booksteam",
+    "name": "BookSteam",
+    "categoryKey": "service-booking",
+    "website": "https://booksteam.com/default.aspx",
+    "summary": "BookSteam Online Appointment Scheduling Software. Listed under Service booking for commercial team evaluation.",
+    "pricingUrl": "https://www.booksteam.com/pricing/"
+  },
+  {
+    "slug": "booksy",
+    "name": "Booksy",
+    "categoryKey": "studio-booking",
+    "website": "https://biz.booksy.com/",
+    "summary": "All-in-One Booking & Scheduling Software. Try Booksy Biz Free!. Listed under Studio & salon for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://booksy.com/biz/en-us/pricing"
+  },
+  {
+    "slug": "booqable",
+    "name": "Booqable",
+    "categoryKey": "resource-booking",
+    "website": "https://booqable.com/",
+    "summary": "Rental Software for Inventory and Bookings. Listed under Resource booking for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://booqable.com/pricing/"
+  },
+  {
+    "slug": "booxi",
+    "name": "Booxi",
+    "categoryKey": "service-booking",
+    "website": "https://www.booxi.com/",
+    "summary": "Enterprise Retail Customer Interaction Platform. Listed under Service booking for commercial team evaluation.",
+    "pricingUrl": "https://www.booxi.com/pricing"
+  },
+  {
+    "slug": "cal-tidy",
+    "name": "Calendar.com",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://www.calendar.com/",
+    "summary": "Calendar.com provides meeting scheduling capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.calendar.com/pricing/"
+  },
+  {
+    "slug": "calendesk",
+    "name": "Calendesk",
+    "categoryKey": "service-booking",
+    "website": "https://calendesk.com/",
+    "summary": "Appointment Scheduling Software for Business. Listed under Service booking for commercial team evaluation.",
+    "pricingUrl": "https://calendesk.com/pricing/"
+  },
+  {
+    "slug": "calget",
+    "name": "Calget",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://calget.com/",
+    "summary": "Add to Calendar Links, RSVP Forms & Event Tools. Listed under Meeting scheduling for commercial team evaluation.",
+    "pricingUrl": "https://www.calget.com/pricing"
+  },
+  {
+    "slug": "checkfront",
+    "name": "Checkfront",
+    "categoryKey": "class-event-booking",
+    "website": "https://www.checkfront.com/",
+    "summary": "Checkfront: Official Site. Listed under Class & event booking for commercial team evaluation.",
+    "billingModel": "volume-tier",
+    "pricingUrl": "https://www.checkfront.com/pricing"
+  },
+  {
+    "slug": "cal-ai",
+    "name": "Clara",
+    "categoryKey": "ai-calendar",
+    "website": "https://www.claralabs.com/",
+    "summary": "Clara provides ai calendar & focus capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://claralabs.com/"
+  },
+  {
+    "slug": "coachaccountable",
+    "name": "CoachAccountable",
+    "categoryKey": "coaching-consulting",
+    "website": "https://www.coachaccountable.com/",
+    "summary": "CoachAccountable - Coaching Platform that makes your coaching better. Listed under Coaching & consulting for commercial team evaluation.",
+    "pricingUrl": "https://www.coachaccountable.com/pricing"
+  },
+  {
+    "slug": "cobot",
+    "name": "Cobot",
+    "categoryKey": "resource-booking",
+    "website": "https://www.cobot.me/en/br/",
+    "summary": "The Most Intuitive Coworking Management Software. Listed under Resource booking for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.cobot.me/en/pricing"
+  },
+  {
+    "slug": "crabfit",
+    "name": "Crab Fit",
+    "categoryKey": "open-source",
+    "website": "https://crab.fit/",
+    "summary": "Crab Fit provides open source capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "billingModel": "free-oss",
+    "ossLicense": "Open source"
+  },
+  {
+    "slug": "default",
+    "name": "Default",
+    "categoryKey": "sales-routing",
+    "website": "https://www.default.com/",
+    "summary": "Default | Modern foundations for go-to. Listed under Sales routing for commercial team evaluation.",
+    "pricingUrl": "https://www.default.com/pricing"
+  },
+  {
+    "slug": "doodle",
+    "name": "Doodle",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://doodle.com/en/",
+    "summary": "Free online meeting scheduling tool. Listed under Meeting scheduling for commercial team evaluation.",
+    "pricingUrl": "https://doodle.com/en/pricing/",
+    "note": "Pricing page returned HTTP 404 during 2026-12-20 automated capture; verify current rates directly."
+  },
+  {
+    "slug": "calendly-routing",
+    "name": "Drift Meetings",
+    "categoryKey": "sales-routing",
+    "website": "https://www.salesloft.com/platform/chat-agents",
+    "summary": "AI Chat Agent for B2B Sales. Listed under Sales routing for commercial team evaluation.",
+    "pricingUrl": "https://www.salesloft.com/pricing"
+  },
+  {
+    "slug": "dubsado",
+    "name": "Dubsado",
+    "categoryKey": "coaching-consulting",
+    "website": "https://www.dubsado.com/",
+    "summary": "Dubsado provides coaching & consulting capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.dubsado.com/pricing"
+  },
+  {
+    "slug": "eat-app",
+    "name": "Eat App",
+    "categoryKey": "resource-booking",
+    "website": "https://restaurant.eatapp.co/",
+    "summary": "Restaurant Reservation Software and Booking System. Listed under Resource booking for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://restaurant.eatapp.co/pricing"
+  },
+  {
+    "slug": "envoy",
+    "name": "Envoy",
+    "categoryKey": "resource-booking",
+    "website": "https://envoy.com/",
+    "summary": "Envoy provides resource booking capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://envoy.com/pricing"
+  },
+  {
+    "slug": "eventbrite",
+    "name": "Eventbrite",
+    "categoryKey": "class-event-booking",
+    "website": "https://www.eventbrite.com/",
+    "summary": "Eventbrite - Discover the Best Local Events & Things to Do. Listed under Class & event booking for commercial team evaluation.",
+    "billingModel": "volume-tier",
+    "pricingUrl": "https://www.eventbrite.com/organizer/pricing/"
+  },
+  {
+    "slug": "fareharbor",
+    "name": "FareHarbor",
+    "categoryKey": "class-event-booking",
+    "website": "https://fareharbor.com/",
+    "summary": "FareHarbor | Online Booking Software for Tours and Activities. Listed under Class & event booking for commercial team evaluation.",
+    "billingModel": "volume-tier",
+    "pricingUrl": "https://fareharbor.com/pricing/"
+  },
+  {
+    "slug": "fieldpulse",
+    "name": "FieldPulse",
+    "categoryKey": "field-scheduling",
+    "website": "https://www.fieldpulse.com/",
+    "summary": "FieldPulse provides field scheduling capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.fieldpulse.com/pricing/"
+  },
+  {
+    "slug": "fluentbooking",
+    "name": "FluentBooking",
+    "categoryKey": "wordpress-booking",
+    "website": "https://fluentbooking.com/",
+    "summary": "Appointment Booking Calendar Plugin for WordPress. Listed under WordPress booking for commercial team evaluation.",
+    "pricingUrl": "https://fluentbooking.com/pricing/"
+  },
+  {
+    "slug": "glossgenius",
+    "name": "GlossGenius",
+    "categoryKey": "studio-booking",
+    "website": "https://glossgenius.com/",
+    "summary": "Appointment booking, calendar management, and point-of-sale tools for service studios and appointment-based businesses.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://glossgenius.com/pricing"
+  },
+  {
+    "slug": "klimb",
+    "name": "Goodtime",
+    "categoryKey": "sales-routing",
+    "website": "https://goodtime.io/",
+    "summary": "GoodTime | Smarter Interview Scheduling, Better Experiences. Listed under Sales routing for commercial team evaluation.",
+    "pricingUrl": "https://www.goodtime.io/pricing"
+  },
+  {
+    "slug": "google-cal-sched",
+    "name": "Google Appointment Schedules",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://workspace.google.com/resources/appointment-scheduling/",
+    "summary": "Online Appointment Scheduling with Google Calendar. Listed under Meeting scheduling for commercial team evaluation.",
+    "pricingUrl": "https://workspace.google.com/pricing.html"
+  },
+  {
+    "slug": "gorilladesk",
+    "name": "GorillaDesk",
+    "categoryKey": "field-scheduling",
+    "website": "https://gorilladesk.com/",
+    "summary": "Pest control software with AI at the core. Listed under Field scheduling for commercial team evaluation.",
+    "pricingUrl": "https://gorilladesk.com/pricing/"
+  },
+  {
+    "slug": "honeybook",
+    "name": "HoneyBook",
+    "categoryKey": "coaching-consulting",
+    "website": "https://www.honeybook.com/",
+    "summary": "HoneyBook provides coaching & consulting capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.honeybook.com/pricing"
+  },
+  {
+    "slug": "housecall",
+    "name": "Housecall Pro",
+    "categoryKey": "field-scheduling",
+    "website": "https://www.housecallpro.com/",
+    "summary": "Home Services Business Management Software. Listed under Field scheduling for commercial team evaluation.",
+    "pricingUrl": "https://www.housecallpro.com/pricing/"
+  },
+  {
+    "slug": "outreach",
+    "name": "HubSpot Meetings",
+    "categoryKey": "sales-routing",
+    "website": "https://www.hubspot.com/products/sales/schedule-meeting",
+    "summary": "HubSpot Meetings provides sales routing capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.hubspot.com/pricing/sales"
+  },
+  {
+    "slug": "humanitix",
+    "name": "Humanitix",
+    "categoryKey": "class-event-booking",
+    "website": "https://humanitix.com/us",
+    "summary": "Humanitix provides class & event booking capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "billingModel": "volume-tier",
+    "pricingUrl": "https://humanitix.com/pricing"
+  },
+  {
+    "slug": "intro-co",
+    "name": "Intro",
+    "categoryKey": "coaching-consulting",
+    "website": "https://intro.co/",
+    "summary": "Intro provides coaching & consulting capabilities for teams comparing appointment links, calendars, and booking workflows."
+  },
+  {
+    "slug": "kadence",
+    "name": "Kadence",
+    "categoryKey": "resource-booking",
+    "website": "https://kadence.co/",
+    "summary": "AI Workplace Management for Corporate Real Estate. Listed under Resource booking for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://kadence.co/pricing"
+  },
+  {
+    "slug": "kickserv",
+    "name": "Kickserv",
+    "categoryKey": "field-scheduling",
+    "website": "https://www.kickserv.com/",
+    "summary": "Kickserv provides field scheduling capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.kickserv.com/pricing/"
+  },
+  {
+    "slug": "latepoint",
+    "name": "LatePoint",
+    "categoryKey": "wordpress-booking",
+    "website": "https://latepoint.com/",
+    "summary": "LatePoint | Appointment Scheduling Plugin for WordPress. Listed under WordPress booking for commercial team evaluation.",
+    "pricingUrl": "https://latepoint.com/pricing/"
+  },
+  {
+    "slug": "launch27",
+    "name": "Launch27",
+    "categoryKey": "field-scheduling",
+    "website": "https://www.launch27.com/",
+    "summary": "Maid Service Software | Grow Your Cleaning Business. Listed under Field scheduling for commercial team evaluation.",
+    "pricingUrl": "https://www.launch27.com/pricing/"
+  },
+  {
+    "slug": "lean-data",
+    "name": "LeanData",
+    "categoryKey": "sales-routing",
+    "website": "https://www.leandata.com/",
+    "summary": "LeanData AI GTM Orchestration for B2B Teams. Listed under Sales routing for commercial team evaluation."
+  },
+  {
+    "slug": "lemcal",
+    "name": "lemcal",
+    "categoryKey": "sales-routing",
+    "website": "https://www.lemcal.com/",
+    "summary": "lemcal: the 1 tool you need to book more meetings. Listed under Sales routing for commercial team evaluation.",
+    "pricingUrl": "https://www.lemcal.com/pricing"
+  },
+  {
+    "slug": "lettucemeet",
+    "name": "LettuceMeet",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://lettucemeet.com/",
+    "summary": "LettuceMeet provides meeting scheduling capabilities for teams comparing appointment links, calendars, and booking workflows."
+  },
+  {
+    "slug": "luma",
+    "name": "Luma",
+    "categoryKey": "class-event-booking",
+    "website": "https://luma.com/",
+    "summary": "Luma provides class & event booking capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "billingModel": "volume-tier",
+    "pricingUrl": "https://lu.ma/pricing"
+  },
+  {
+    "slug": "lunacal",
+    "name": "Lunacal",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://lunacal.ai/",
+    "summary": "Online appointment booking and scheduling system. Listed under Meeting scheduling for commercial team evaluation.",
+    "pricingUrl": "https://lunacal.ai/pricing"
+  },
+  {
+    "slug": "mangomint",
+    "name": "Mangomint",
+    "categoryKey": "studio-booking",
+    "website": "https://www.mangomint.com/",
+    "summary": "Mangomint | AI Salon & Spa Software. Listed under Studio & salon for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.mangomint.com/pricing/"
+  },
+  {
+    "slug": "meetingbird",
+    "name": "Meetergo",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://meetergo.com/",
+    "summary": "Dein ganzes Business auf einer Plattform. Listed under Meeting scheduling for commercial team evaluation.",
+    "pricingUrl": "https://meetergo.com/pricing/"
+  },
+  {
+    "slug": "meety",
+    "name": "Meety",
+    "categoryKey": "service-booking",
+    "website": "https://getmeety.com/",
+    "summary": "Meety provides service booking capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.getmeety.com/"
+  },
+  {
+    "slug": "ms-bookings",
+    "name": "Microsoft Bookings",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app",
+    "summary": "Your request has been blocked. This could be due to several reasons.. Listed under Meeting scheduling for commercial team evaluation.",
+    "pricingUrl": "https://www.microsoft.com/en-us/microsoft-365/business/compare-all-microsoft-365-business-products"
+  },
+  {
+    "slug": "mindbody",
+    "name": "Mindbody",
+    "categoryKey": "studio-booking",
+    "website": "https://www.mindbodyonline.com/",
+    "summary": "Fitness & Wellness Software for Businesses of Every Size. Listed under Studio & salon for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.mindbodyonline.com/business/pricing"
+  },
+  {
+    "slug": "mixmax",
+    "name": "Mixmax",
+    "categoryKey": "sales-routing",
+    "website": "https://www.mixmax.com/",
+    "summary": "Mixmax provides sales routing capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.mixmax.com/pricing"
+  },
+  {
+    "slug": "modernloop",
+    "name": "ModernLoop",
+    "categoryKey": "sales-routing",
+    "website": "https://www.modernloop.com/",
+    "summary": "ModernLoop provides sales routing capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://modernloop.io/pricing"
+  },
+  {
+    "slug": "momence",
+    "name": "Momence",
+    "categoryKey": "studio-booking",
+    "website": "https://www.momence.com/",
+    "summary": "Momence provides studio & salon capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://momence.com/pricing"
+  },
+  {
+    "slug": "moxie",
+    "name": "Moxie",
+    "categoryKey": "coaching-consulting",
+    "website": "https://www.withmoxie.com/",
+    "summary": "All-in-One Freelance Business Management Software. Listed under Coaching & consulting for commercial team evaluation.",
+    "pricingUrl": "https://www.withmoxie.com/pricing"
+  },
+  {
+    "slug": "nexudus",
+    "name": "Nexudus",
+    "categoryKey": "resource-booking",
+    "website": "https://nexudus.com/",
+    "summary": "Coworking Software For Bookings, Payments & Members. Listed under Resource booking for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.nexudus.com/pricing"
+  },
+  {
+    "slug": "cron-cal",
+    "name": "Notion Calendar",
+    "categoryKey": "ai-calendar",
+    "website": "https://www.notion.com/product/calendar",
+    "summary": "Notion Calendar provides ai calendar & focus capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.notion.com/pricing"
+  },
+  {
+    "slug": "nylas",
+    "name": "Nylas",
+    "categoryKey": "scheduling-api",
+    "website": "https://www.nylas.com/",
+    "summary": "Nylas: Email, Calendar, Meeting Intelligence API & AI Agent Accounts. Listed under Scheduling API for commercial team evaluation.",
+    "pricingUrl": "https://www.nylas.com/pricing/"
+  },
+  {
+    "slug": "offeringtree",
+    "name": "OfferingTree",
+    "categoryKey": "studio-booking",
+    "website": "https://www.offeringtree.com/",
+    "summary": "All-in-One Software for Fitness Businesses. Listed under Studio & salon for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.offeringtree.com/pricing"
+  },
+  {
+    "slug": "officernd",
+    "name": "OfficeRnD",
+    "categoryKey": "resource-booking",
+    "website": "https://www.officernd.com/",
+    "summary": "OfficeRnD provides resource booking capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.officernd.com/pricing/"
+  },
+  {
+    "slug": "optix",
+    "name": "Optix",
+    "categoryKey": "resource-booking",
+    "website": "https://www.optixapp.com/",
+    "summary": "Optix | Coworking Software & Automation for Flexible Spaces. Listed under Resource booking for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.optixapp.com/pricing"
+  },
+  {
+    "slug": "partiful",
+    "name": "Partiful",
+    "categoryKey": "class-event-booking",
+    "website": "https://partiful.com/",
+    "summary": "Partiful - Free Online Invitations with RSVP Tracking. Listed under Class & event booking for commercial team evaluation.",
+    "billingModel": "volume-tier"
+  },
+  {
+    "slug": "peek-pro",
+    "name": "Peek Pro",
+    "categoryKey": "class-event-booking",
+    "website": "https://www.peekpro.com/",
+    "summary": "Online Booking Software - Rental & Tour Operators. Listed under Class & event booking for commercial team evaluation.",
+    "billingModel": "volume-tier",
+    "pricingUrl": "https://www.peekpro.com/pricing"
+  },
+  {
+    "slug": "phorest",
+    "name": "Phorest",
+    "categoryKey": "studio-booking",
+    "website": "https://www.phorest.com/",
+    "summary": "Multi-staff appointment book, client retention reminders, and checkout software for service studios and salons.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.phorest.com/pricing/"
+  },
+  {
+    "slug": "pike13",
+    "name": "Pike13",
+    "categoryKey": "studio-booking",
+    "website": "https://www.pike13.com/",
+    "summary": "Pike13 Business Management Software. Listed under Studio & salon for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.pike13.com/pricing"
+  },
+  {
+    "slug": "plutio",
+    "name": "Plutio",
+    "categoryKey": "coaching-consulting",
+    "website": "https://www.plutio.com/",
+    "summary": "Plutio - One app to run, grow, and automate your business. Listed under Coaching & consulting for commercial team evaluation.",
+    "pricingUrl": "https://www.plutio.com/pricing"
+  },
+  {
+    "slug": "pretix",
+    "name": "pretix",
+    "categoryKey": "open-source",
+    "website": "https://pretix.eu/about/en/",
+    "summary": "pretix – Reinventing ticket sales for conferences, exhibitions, museums, .... Listed under Open source for commercial team evaluation.",
+    "billingModel": "free-oss",
+    "pricingUrl": "https://pretix.eu/about/en/pricing",
+    "ossLicense": "Open source"
+  },
+  {
+    "slug": "qliq",
+    "name": "Qmatic",
+    "categoryKey": "service-booking",
+    "website": "https://www.qmatic.com/",
+    "summary": "Qmatic — Queue Management Systems & Customer Journey Solutions. Listed under Service booking for commercial team evaluation."
+  },
+  {
+    "slug": "knock2",
+    "name": "Qualified",
+    "categoryKey": "sales-routing",
+    "website": "https://www.qualified.com/",
+    "summary": "Welcome to the era of agentic marketing. Listed under Sales routing for commercial team evaluation.",
+    "pricingUrl": "https://www.qualified.com/pricing"
+  },
+  {
+    "slug": "resdiary",
+    "name": "ResDiary",
+    "categoryKey": "resource-booking",
+    "website": "https://resdiary.com/",
+    "summary": "ResDiary provides resource booking capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.resdiary.com/pricing/"
+  },
+  {
+    "slug": "rezdy",
+    "name": "Rezdy",
+    "categoryKey": "class-event-booking",
+    "website": "https://rezdy.com/",
+    "summary": "Online Booking System for Tour & Experience Providers. Listed under Class & event booking for commercial team evaluation.",
+    "billingModel": "volume-tier",
+    "pricingUrl": "https://rezdy.com/pricing/"
+  },
+  {
+    "slug": "robin",
+    "name": "Robin",
+    "categoryKey": "resource-booking",
+    "website": "https://robinpowered.com/",
+    "summary": "Workplace Operations Platform for Hybrid Offices. Listed under Resource booking for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://robinpowered.com/pricing"
+  },
+  {
+    "slug": "routine",
+    "name": "Routine",
+    "categoryKey": "ai-calendar",
+    "website": "https://www.routine.co/",
+    "summary": "One App for Tasks, Calendar & Notes, Powered by AI · Routine. Listed under AI calendar & focus for commercial team evaluation.",
+    "pricingUrl": "https://www.routine.co/pricing"
+  },
+  {
+    "slug": "satori",
+    "name": "Satori",
+    "categoryKey": "coaching-consulting",
+    "website": "https://satoriapp.com/",
+    "summary": "Stop struggling to explain your worth as a coach. Listed under Coaching & consulting for commercial team evaluation.",
+    "pricingUrl": "https://www.satoriapp.com/pricing/"
+  },
+  {
+    "slug": "scheduler-ai",
+    "name": "Scheduler AI",
+    "categoryKey": "sales-routing",
+    "website": "https://www.scheduler.ai/",
+    "summary": "Scheduler AI provides sales routing capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.scheduler.ai/pricing"
+  },
+  {
+    "slug": "schej",
+    "name": "Schej",
+    "categoryKey": "open-source",
+    "website": "https://timeful.app/",
+    "summary": "Schej provides open source capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "billingModel": "free-oss",
+    "pricingUrl": "https://schej.it/",
+    "ossLicense": "Open source"
+  },
+  {
+    "slug": "service-fusion",
+    "name": "Service Fusion",
+    "categoryKey": "field-scheduling",
+    "website": "https://www.servicefusion.com/",
+    "summary": "Field Service Management Made Easy. Listed under Field scheduling for commercial team evaluation.",
+    "pricingUrl": "https://www.servicefusion.com/pricing/"
+  },
+  {
+    "slug": "servicetitan",
+    "name": "ServiceTitan",
+    "categoryKey": "field-scheduling",
+    "website": "https://www.servicetitan.com/",
+    "summary": "ServiceTitan - Home and Commercial Software for the Trades. Listed under Field scheduling for commercial team evaluation."
+  },
+  {
+    "slug": "sesami",
+    "name": "Sesami",
+    "categoryKey": "service-booking",
+    "website": "https://sesami.co/",
+    "summary": "Sesami provides service booking capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.sesami.co/pricing"
+  },
+  {
+    "slug": "sevenrooms",
+    "name": "SevenRooms",
+    "categoryKey": "resource-booking",
+    "website": "https://sevenrooms.com/",
+    "summary": "Hospitality & Restaurant Marketing & Operations Software. Listed under Resource booking for commercial team evaluation.",
+    "billingModel": "calendar-tier"
+  },
+  {
+    "slug": "simply-schedule",
+    "name": "Simply Schedule Appointments",
+    "categoryKey": "wordpress-booking",
+    "website": "https://simplyscheduleappointments.com/",
+    "summary": "Simply Schedule Appointments. Listed under WordPress booking for commercial team evaluation.",
+    "pricingUrl": "https://simplyscheduleappointments.com/pricing/"
+  },
+  {
+    "slug": "simplybook",
+    "name": "SimplyBook.me",
+    "categoryKey": "service-booking",
+    "website": "https://simplybook.me/en/",
+    "summary": "Service booking suite with regional currency tiers; check SimplyBook.me for local USD or regional quotes.",
+    "pricingUrl": "https://simplybook.me/en/pricing",
+    "note": "Published pricing returned regional currency (BRL) during 2026-12-20 capture; verify local USD quote on vendor pricing page."
+  },
+  {
+    "slug": "gravity-bookings",
+    "name": "Sugar Calendar",
+    "categoryKey": "wordpress-booking",
+    "website": "https://sugarcalendar.com/",
+    "summary": "Sugar Calendar: WordPress Events Calendar & Bookings Plugin. Listed under WordPress booking for commercial team evaluation.",
+    "pricingUrl": "https://sugarcalendar.com/pricing/"
+  },
+  {
+    "slug": "sunsama",
+    "name": "Sunsama",
+    "categoryKey": "ai-calendar",
+    "website": "https://www.sunsama.com/",
+    "summary": "Sunsama — Orchestrate your entire day from a single app. Listed under AI calendar & focus for commercial team evaluation.",
+    "pricingUrl": "https://www.sunsama.com/pricing"
+  },
+  {
+    "slug": "events-calendar",
+    "name": "The Events Calendar",
+    "categoryKey": "wordpress-booking",
+    "website": "https://www.liquidweb.com/software/the-events-calendar/",
+    "summary": "The Events Calendar provides wordpress booking capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://theeventscalendar.com/pricing/"
+  },
+  {
+    "slug": "caldav-timekit",
+    "name": "Timekit",
+    "categoryKey": "scheduling-api",
+    "website": "https://www.timekit.io/",
+    "summary": "Scheduling is easy with Timekit. Listed under Scheduling API for commercial team evaluation.",
+    "pricingUrl": "https://www.timekit.io/pricing"
+  },
+  {
+    "slug": "timely",
+    "name": "Timely",
+    "categoryKey": "studio-booking",
+    "website": "https://www.gettimely.com/",
+    "summary": "Timely provides studio & salon capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.gettimely.com/pricing/"
+  },
+  {
+    "slug": "timetap",
+    "name": "TimeTap",
+    "categoryKey": "service-booking",
+    "website": "https://www.timetap.com/",
+    "summary": "TimeTap provides service booking capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.timetap.com/pricing/",
+    "note": "Pricing page returned HTTP 404 during 2026-12-20 automated capture; verify current rates directly."
+  },
+  {
+    "slug": "timify",
+    "name": "TIMIFY",
+    "categoryKey": "service-booking",
+    "website": "https://www.timify.com/en/",
+    "summary": "Online Appointment Scheduling Software. Listed under Service booking for commercial team evaluation.",
+    "pricingUrl": "https://www.timify.com/en/pricing/"
+  },
+  {
+    "slug": "unipile",
+    "name": "Unipile",
+    "categoryKey": "scheduling-api",
+    "website": "https://www.unipile.com/",
+    "summary": "Unipile provides scheduling api capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.unipile.com/pricing/"
+  },
+  {
+    "slug": "vagaro",
+    "name": "Vagaro",
+    "categoryKey": "studio-booking",
+    "website": "https://www.vagaro.com/",
+    "summary": "Book Your Next Salon, Spa, Or Fitness Appointment. Listed under Studio & salon for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.vagaro.com/pro/pricing"
+  },
+  {
+    "slug": "vimcal",
+    "name": "Vimcal",
+    "categoryKey": "ai-calendar",
+    "website": "https://www.vimcal.com/",
+    "summary": "Vimcal | Fastest AI Calendar for People with Too Many Meetings. Listed under AI calendar & focus for commercial team evaluation.",
+    "pricingUrl": "https://www.vimcal.com/pricing"
+  },
+  {
+    "slug": "waitwhile",
+    "name": "Waitwhile",
+    "categoryKey": "service-booking",
+    "website": "https://waitwhile.com/",
+    "summary": "Waitwhile: Queue Management, Appointments, & Waitlist App. Listed under Service booking for commercial team evaluation.",
+    "pricingUrl": "https://waitwhile.com/pricing/"
+  },
+  {
+    "slug": "kronologic",
+    "name": "Warmly",
+    "categoryKey": "sales-routing",
+    "website": "https://www.warmly.ai/",
+    "summary": "Warmly provides sales routing capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.warmly.ai/pricing"
+  },
+  {
+    "slug": "when2meet",
+    "name": "When2meet",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://www.when2meet.com/",
+    "summary": "When2meet provides meeting scheduling capabilities for teams comparing appointment links, calendars, and booking workflows."
+  },
+  {
+    "slug": "woo-bookings",
+    "name": "WooCommerce Bookings",
+    "categoryKey": "wordpress-booking",
+    "website": "https://woocommerce.com/products/woocommerce-bookings/",
+    "summary": "WooCommerce Bookings & Reservations WordPress Plugin. Listed under WordPress booking for commercial team evaluation."
+  },
+  {
+    "slug": "workever",
+    "name": "Workever",
+    "categoryKey": "field-scheduling",
+    "website": "https://workever.com/",
+    "summary": "Field Service Management Software for UK Teams. Listed under Field scheduling for commercial team evaluation.",
+    "pricingUrl": "https://workever.com/pricing/"
+  },
+  {
+    "slug": "workiz",
+    "name": "Workiz",
+    "categoryKey": "field-scheduling",
+    "website": "https://www.workiz.com/",
+    "summary": "Workiz provides field scheduling capabilities for teams comparing appointment links, calendars, and booking workflows.",
+    "pricingUrl": "https://www.workiz.com/pricing/"
+  },
+  {
+    "slug": "zcal",
+    "name": "zcal",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://zcal.co/",
+    "summary": "zcal – Beautiful scheduling pages your clients will love. Listed under Meeting scheduling for commercial team evaluation.",
+    "pricingUrl": "https://zcal.co/pricing"
+  },
+  {
+    "slug": "zeeg",
+    "name": "Zeeg",
+    "categoryKey": "meeting-scheduling",
+    "website": "https://zeeg.me/en",
+    "summary": "Zeeg: AI phone agent and scheduling in one solution. Listed under Meeting scheduling for commercial team evaluation.",
+    "pricingUrl": "https://zeeg.me/pricing"
+  },
+  {
+    "slug": "zenoti",
+    "name": "Zenoti",
+    "categoryKey": "studio-booking",
+    "website": "https://www.zenoti.com/",
+    "summary": "Zenoti | All-in-One Platform for Beauty, Fitness & Wellness. Listed under Studio & salon for commercial team evaluation.",
+    "billingModel": "calendar-tier",
+    "pricingUrl": "https://www.zenoti.com/pricing"
+  }
+]

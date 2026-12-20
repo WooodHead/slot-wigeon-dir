@@ -1,0 +1,234 @@
+{
+  "title": "Appointment Scheduling Pricing Models Explained (2026)",
+  "summary": "A field-researched procurement breakdown of per-seat, flat calendar-bundle, booking-volume, and open-source scheduling software pricing using 27 vendor-verified commercial models checked on 2026-12-20.",
+  "published": "2026-12-20",
+  "readMinutes": 9,
+  "sections": [
+    {
+      "heading": "1. The 2026 Verified Dataset and Budget Scope",
+      "paragraphs": [
+        "Software buyers comparing appointment scheduling vendors face a wide mix of incompatible billing units. One vendor charges per staff login, another bundles dozens of calendars under a flat monthly subscription, a third meters active upcoming bookings, and several publish free open-source codebases with optional managed hosting. Comparing headline starting prices without normalizing the underlying unit regularly causes 2x to 5x budget surprises after rollout.",
+        "This guide analyzes the SlotWigeon directory as audited on 2026-12-20. Out of 137 indexed scheduling products, 27 publish verifiable rates or open-source license terms suitable for transparent cost modeling. The remaining 110 listings—including quote-only or variable-currency platforms such as SimplyBook.me, Doodle, and TimeTap, as well as Appointlet and Paperbell outside the verified numeric catalog—require checking vendor quotes directly before approval. We do not assign estimated USD prices to unpriced tools.",
+        "Notice one important classification detail in our 27 priced models: 15 follow seat-based or base-plus-seat formulas, 5 are grouped under calendar-tier (covering Acuity flat bundles, Square Appointments location pricing, Skedda space plans, TidyCal lifetime licenses, and Cronofy API bases), 2 bill by booking volume, and 5 are pure zero-license open-source projects. Cal.com sits in the seat-based group because of its managed Cloud pricing, while its self-hosted codebase carries a permissive MIT license (50,969 GitHub stars). All figures in this guide are strictly for internal budgeting reference and do not constitute clinical, medical, HIPAA compliance, legal, or tax advice."
+      ],
+      "bullets": [
+        "27 verified pricing models checked 2026-12-20 (USD unless otherwise noted on vendor checkout).",
+        "15 seat-based models spanning meeting links, service teams, AI calendar tools, and GTM inbound routers.",
+        "5 calendar-tier models spanning flat multi-calendar bundles, physical locations, reservable spaces, lifetime deals, and sync APIs.",
+        "2 booking-volume models (SuperSaaS and Bookwhen) and 5 pure open-source self-hosted platforms (plus Cal.com MIT)."
+      ]
+    },
+    {
+      "heading": "2. Model One: Per-Seat and Base-Plus-Seat Pricing",
+      "paragraphs": [
+        "Per-seat billing remains the dominant commercial format for knowledge-work and sales scheduling. Every active host, rep, or calendar owner consumes a paid seat, making total spend scale linearly with headcount—plus sudden jumps when a team crosses a plan threshold. For solo operators, generous free tiers hide this dynamic: Calendly, Cal.com, OnceHub, Zoho Bookings, Reclaim.ai, and DaySchedule all offer $0 single-user plans, while Setmore extends free access up to 4 users and NeetoCal keeps unlimited team members free with branding.",
+        "Once teams pass those free thresholds, per-seat costs diverge into three clear sub-tiers. Low-cost operational schedulers keep annual rates under $10/seat/mo: NeetoCal Pro runs $2.50/user/mo ($30/user/yr), Setmore Pro costs $5/user/mo billed annually, Zoho Bookings spans $6–$9/user/mo, and Koalendar sits at $6.99–$12.99/seat/mo. Mid-market meeting link platforms cluster between $10 and $20/seat/mo annual: Calendly charges $10 (Standard) to $16 (Teams, modeled from 3+ hosts), Cal.com Cloud bills $12 (Teams) to $28 (Orgs, modeled from 20+ hosts), SavvyCal publishes $10 (Basic, $120/yr) to $17 (Premium, $200/yr), and YouCanBookMe displays 2-year discounted rates of $7.20/$10.40/$14.40 (derived monthly list $9/$13/$18; SlotWigeon annual model uses $8.10/$16.20).",
+        "Two specialized categories push seat pricing sharply higher. First, AI calendar and focus tools bundle automatic time-blocking or task scheduling: Reclaim.ai bills $10–$22/seat/mo annual (Business $15 from 5+ hosts), Morgen Pro costs $15/user/mo annual ($30 monthly), and Motion bills $19–$29/seat/mo annual (Business AI from 10+ hosts). Second, revenue routing platforms introduce mandatory platform base fees on top of seats: RevenueHero Essentials charges $79/mo base plus $25/seat/mo billed annually with free admin seats ($329/mo for 10 reps, next tier $159 + $35/seat), while Chili Piper Growth starts at $1,250/mo including 15 seats plus $45/extra seat/mo (larger tier $3,500/mo incl. 30 seats + $50/extra). Calendly Enterprise similarly introduces a $15,000/yr floor for 50 seats."
+      ],
+      "bullets": [
+        "Budget-conscious SMB seats: NeetoCal ($2.50), Setmore ($5), Zoho Bookings ($6–$9), DaySchedule ($8–$15), Koalendar ($6.99–$12.99).",
+        "Core meeting-link seats: Calendly ($10–$16), Cal.com Cloud ($12–$28), SavvyCal ($10–$17), YouCanBookMe ($7.20–$14.40 2-yr promo).",
+        "GTM routing & AI tools: OnceHub ($10–$39), Reclaim.ai ($10–$22), Morgen ($15), Motion ($19–$29), RevenueHero ($79+$25/seat), Chili Piper ($1,250 incl. 15 seats).",
+        "Watch hidden admin vs host definitions: only RevenueHero explicitly confirms free admin seats in our verified notes."
+      ]
+    },
+    {
+      "heading": "3. Model Two: Flat Calendar Bundles, Locations, Spaces, Lifetime, and APIs",
+      "paragraphs": [
+        "Calendar-tier tools decouple monthly spend from individual staff headcount. Instead of multiplying fees by every hire, buyers pay for a container capacity: a bundle of calendars, a physical store location, a set of reservable rooms, or a software API base. For growing service studios and multi-provider offices, this creates dramatically flatter cost curves past 3 to 6 staff members.",
+        "Acuity Scheduling sets the benchmark for flat calendar bundles billed annually (saving 20% versus derived monthly rates): Starter is $16/mo for 1 calendar ($20 monthly), Standard is $27/mo for up to 6 calendars ($33.75 monthly), and Premium is $55/mo for up to 36 calendars ($68.75 monthly). Square Appointments takes a location-first approach: Free is $0/mo for 1 location with unlimited staff calendars, Plus is $49/mo/location, and Premium is $149/mo/location, though card processing fees apply separately. In SlotWigeon's multi-site estimator, unknown location counts are modeled at 8 hosts per location ($98/mo for 10 hosts), so single-roof teams with 12 staff pay only $49/mo if on Plus at one address.",
+        "Three additional commercial variants round out this category. Skedda prices physical real estate rather than employees: Plus costs $249/mo annually for up to 35 spaces and Premier costs $349/mo for up to 45 spaces, with unlimited users and bookings and no free tier. TidyCal sells one-time lifetime licenses—$29 Individual or $79 Agency covering up to 10 calendars—amortizing to just $2.42/mo or $6.58/mo in year one; teams exceeding 10 calendars transition to Pro at $8.25/mo annual ($99/yr) or $12/mo monthly. Finally, Cronofy serves engineering teams embedding calendar sync into their own SaaS: Growth API starts at $819/mo annual (10% off derived monthly), plus $1.39/user/mo metered sync and $0.06 per smart invite, with a high-volume tier at $2,399/mo."
+      ],
+      "bullets": [
+        "Acuity stays flat at $27/mo for 2–6 calendars and $55/mo for 7–36 calendars, eliminating linear headcount expansion.",
+        "Square Appointments charges per physical location, making large single-site teams far cheaper than per-seat tools—budget payment processing separately.",
+        "Skedda targets coworking offices, labs, and campuses where rooms and desks outnumber administrative staff.",
+        "TidyCal lifetime deals minimize early burn under 10 calendars; confirm feature roadmap risk before committing critical workflows.",
+        "Cronofy is infrastructure software, not a staff booking UI—compare its $819/mo base against internal engineering maintenance."
+      ]
+    },
+    {
+      "heading": "4. Model Three: Booking-Volume and Active-Capacity Tiers",
+      "paragraphs": [
+        "Volume-based scheduling flips the usual pricing axis. Rather than penalizing teams for adding seasonal instructors, volunteers, or part-time specialists, vendors meter reservation count—allowing dozens of calendars under one modest subscription as long as booking throughput stays inside the chosen ceiling.",
+        "SuperSaaS measures simultaneous upcoming active bookings (not total historical reservations) and grants unlimited staff, locations, and calendars on every paid tier. Verified USD tiers are $9/mo (up to 100 upcoming), $18/mo (300), $28/mo (600), $38/mo (1,500), $48/mo (3,000), and $70/mo (6,000), with a free non-commercial tier capped at 10 upcoming bookings. Because completed appointments drop off the active count automatically, high-turnover businesses booking short same-week visits often fit in lower tiers than expected, while firms scheduling six months ahead accumulate larger active queues.",
+        "Bookwhen combines monthly booking volume with staff-seat caps, serving classes, workshops, and course providers. Published monthly list rates are Free $0 (up to 50 bookings/mo, 1 staff), Lite $16/mo (300 bookings, 2 staff), Standard $29/mo (800 bookings, 5 staff), and Plus $59/mo (1,800 bookings, 10 staff). Annual prepay gives 2 months free (16.7% savings), lowering effective monthly costs to $13.33, $24.17, and $49.17. Buyers running high-frequency low-ticket events should test peak-month spikes: hitting 801 bookings on Bookwhen forces an upgrade from Standard to Plus, adding $30/mo list ($300/yr annual) even if staff count stays at 5."
+      ],
+      "bullets": [
+        "Active-booking caps (SuperSaaS) reward short lead times and penalize long advance reservation windows.",
+        "Dual caps (Bookwhen: bookings + staff) trigger upgrades whenever whichever ceiling is hit first.",
+        "At 5,000 bookings/mo and 5 staff, SuperSaaS costs $70/mo ($840/yr), beating Calendly Teams ($80/mo) while lagging Acuity Standard ($27/mo) on flat annual cost.",
+        "Verify vendor overage behavior before peak seasons: hard stop vs auto-upgrade vs grace period."
+      ]
+    },
+    {
+      "heading": "5. Model Four: Open-Source and Self-Hosted Licensing vs Real TCO",
+      "paragraphs": [
+        "Zero-license scheduling software appeals to engineering-led organizations seeking strict data residency, custom integrations, or escape from compounding SaaS seat fees. Six catalog products publish verified open-source codebases, but procurement teams must carefully separate license rights from total cost of ownership (TCO).",
+        "Cal.com leads the modern developer ecosystem with 50,969 GitHub stars and a permissive MIT license—not AGPLv3, a common misconception in older comparison blogs. Teams may self-host Cal.com's MIT repository at $0 license fee or opt into managed Cloud plans ($0 solo, $12/user/mo Teams, $28/user/mo Orgs annual). Indico (2,141 GitHub stars) also carries an MIT license, focusing on large conferences, academic campuses, and multi-track event schedules.",
+        "Copyleft projects carry stricter redistribution obligations if modified and offered externally as a hosted service. Rallly (5,411 GitHub stars) uses AGPL-3.0 for group meeting polls and offers optional managed Cloud Pro at $6/seat/mo billed yearly (up to 40% off). Easy!Appointments (4,557 GitHub stars) and LibreBooking (867 GitHub stars) both use GPL-3.0 on classic PHP stacks, targeting clinic/office bookings and room/lab checkout respectively. Framadate (103 GitHub stars) provides lightweight date polling maintained by Framasoft with both a free public instance and zero-fee PHP self-hosting. Remember that $0 license excludes cloud compute, PostgreSQL/MySQL backups, TLS certificates, OAuth app verification with Google/Microsoft, security patching, and on-call engineering time."
+      ],
+      "bullets": [
+        "Cal.com open-source repository is MIT licensed (50,969 GitHub stars), allowing broad commercial self-hosting under MIT terms.",
+        "Always check copyleft rules (GPL-3.0 on Easy!Appointments and LibreBooking; AGPL-3.0 on Rallly) with qualified legal counsel if modifying source code for external SaaS delivery.",
+        "Include internal infrastructure, database backups, email/SMS relay fees, and 2–6 hours/month of maintenance when comparing OSS against $27–$55/mo flat SaaS."
+      ]
+    },
+    {
+      "heading": "6. Annual Lock-In, Multi-Year Discounts, and Billing Cycle Traps",
+      "paragraphs": [
+        "Published pricing pages almost always showcase the lowest amortized monthly rate, hiding steep month-to-month surcharges. Across our 27 verified tools, annual prepay discounts range from 0% (fixed flat rates like Skedda, Square Appointments, SuperSaaS, and DaySchedule) to a full 50% off on Morgen Pro ($15 vs $30/user/mo) and NeetoCal Pro ($2.50 vs $5/user/mo). Mid-range spreads run 10% on Cronofy, 16.7% on Bookwhen (two months free), 17%–20% on Calendly and Acuity, 18% on OnceHub, 20% on Reclaim.ai, 25% on Cal.com Cloud and Zoho Bookings, 30% on Koalendar, 31% on TidyCal Pro, and 33% on Motion.",
+        "For a 10-host team, failing to commit to annual billing creates material budget drag: $1,800/yr extra on Morgen, $1,713.60/yr extra on Motion, $668.40/yr extra on Koalendar, $500.40/yr extra on OnceHub, and $480/yr extra on both Calendly and Cal.com Cloud Teams. Conversely, locking into annual billing prematurely with high staff turnover leaves stranded unused seats if the vendor does not credit mid-term downgrades.",
+        "Multi-year promotional toggles warrant extra caution. YouCanBookMe prominently displays 2-year rates (20% off: $7.20 Individual, $10.40 Pro, $14.40 Team) rather than standard 1-year billing; SlotWigeon conservatively lists derived monthly list rates ($9 / $13 / $18) and a 10% annual benchmark ($8.10 / $16.20) so renewal budgets remain protected if 2-year discounts do not repeat. Note also that several vendors (including Calendly, Cal.com, Acuity, Zoho Bookings, Koalendar, OnceHub, Reclaim.ai, Motion, Setmore, and Cronofy) do not publish every standalone monthly tier directly on their primary summary page, making derived monthly estimates essential for apples-to-apples review."
+      ],
+      "bullets": [
+        "Start on monthly billing for 30–60 days during pilot rollout to confirm real seat activation before annual prepay.",
+        "Audit renewal quotes 45–60 days before auto-renewal—untracked seats inflate annual bills more than list price hikes.",
+        "Verify whether annual seats allow mid-term reassignment when staff leave, plus refund terms for unused periods."
+      ]
+    },
+    {
+      "heading": "7. Procurement Playbook and Compliance Disclaimer",
+      "paragraphs": [
+        "Choosing the right billing model comes down to matching your primary cost driver—headcount, calendar count, physical rooms, booking frequency, or inbound lead velocity—to a vendor's pricing axis. A 1-person consultant should almost never pay $16–$19/mo unless needing paid intake forms (Acuity) or AI task planning (Motion); a 6-person service studio saves $828/yr switching from Calendly Teams ($96/mo) to Acuity Standard ($27/mo); and a 10-rep B2B sales pod routing high-value demos evaluates RevenueHero ($329/mo) or OnceHub Route ($190/mo) on speed-to-lead revenue rather than raw seat price.",
+        "Before finalizing any purchase order, run a quick four-step budget check: (1) confirm whether the tool publishes verifiable rates or requires a vendor quote (never extrapolate from unpriced directory listings), (2) forecast both current headcount and 12-month peak headcount across tier cliffs, (3) add separate line items for SMS reminders, payment card processing (such as Square's separate processing fees), and cloud hosting for OSS deployments, and (4) request written vendor documentation for security, privacy, and industry-specific requirements directly from the vendor.",
+        "Important Disclaimer: All prices, discounts, license notes, and modeled totals in this guide reflect publicly published vendor information checked on 2026-12-20 and are provided strictly for internal budgeting and comparison planning. Vendors may update plans, currencies, regional taxes, or terms without notice. Nothing in this guide constitutes clinical, medical, HIPAA compliance, legal, or tax advice. Regulated organizations—including healthcare, financial services, and public-sector teams—must verify vendor Business Associate Agreements, data-processing addenda, accessibility standards, and tax treatment directly with the software provider and qualified professional advisors."
+      ],
+      "bullets": [
+        "Solo (1 host): Calendly Free, Cal.com Free, Zoho Bookings Free, or TidyCal $29 one-time.",
+        "Service team (3–6 hosts): Setmore Free (≤4), NeetoCal ($2.50/user), or Acuity Standard ($27/mo flat).",
+        "Multi-staff / Multi-site (7–36 hosts): Acuity Premium ($55/mo flat) or Square Appointments Plus ($49/location/mo).",
+        "High-volume rooms or classes: SuperSaaS ($9–$70 by upcoming bookings), Bookwhen (≤1,800/mo), or Skedda ($249–$349/mo).",
+        "GTM inbound routing: OnceHub Route ($19/seat), RevenueHero ($79+$25/seat), or Chili Piper ($1,250 incl. 15 seats)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1: 2026 Scheduling Pricing Model Taxonomy (27 Verified Models)",
+      "headers": ["Billing Model", "Catalog Count", "Primary Billing Unit", "Representative Verified Tools", "Annual Effective Range", "Primary Budget Risk"],
+      "rows": [
+        ["Per-seat / Base + seat", "15", "Named host / sales rep seat", "Calendly, Cal.com, SavvyCal, Setmore, Zoho Bookings, Chili Piper, RevenueHero, Reclaim.ai, Motion", "$0 free tier; $2.50–$29/seat/mo ($79–$1,250 base)", "Linear headcount creep & sudden tier-threshold jumps"],
+        ["Calendar bundle / Location / Space / Lifetime / API", "5", "Calendar tier, store location, space, one-time license, or API base", "Acuity, Square Appointments, Skedda, TidyCal, Cronofy", "$2.42/mo amortized (TidyCal) to $819+/mo (Cronofy API)", "Step-up cliffs (e.g., 6 to 7 cal), separate POS fees, metered invites"],
+        ["Booking-volume tier", "2", "Active upcoming or monthly booking count (+ staff cap)", "SuperSaaS, Bookwhen", "$0 free tier; $9–$70/mo (USD)", "Seasonal spike forced upgrades or hard booking caps"],
+        ["Open-source self-hosted", "5 (+ Cal.com MIT)", "Infrastructure & ops effort ($0 license)", "Easy!Appointments, Rallly, LibreBooking, Indico, Framadate (+ Cal.com MIT)", "$0 license ($6/seat/mo optional Rallly Cloud Pro)", "Hidden server, backup, OAuth, patching, and engineering hours"]
+      ]
+    },
+    {
+      "title": "Table 2: Annual Monthly Cost Matrix Across Team Sizes (500 Bookings/mo, USD)",
+      "headers": ["Tool (Billing Model)", "1 Host", "3 Hosts", "6 Hosts", "10 Hosts", "20 Hosts", "Key Tier / Caveat"],
+      "rows": [
+        ["Calendly (Seat)", "$0.00", "$48.00", "$96.00", "$160.00", "$320.00", "Teams $16/seat from 3+ hosts; Enterprise $15k/yr (50 seats)"],
+        ["Cal.com Cloud (Seat / MIT OSS)", "$0.00", "$36.00", "$72.00", "$120.00", "$560.00", "Orgs $28/seat from 20+ hosts; self-host MIT $0"],
+        ["Acuity Scheduling (Calendar tier)", "$16.00", "$27.00", "$27.00", "$55.00", "$55.00", "Starter ≤1 cal, Standard ≤6 cal, Premium ≤36 cal"],
+        ["SavvyCal (Seat)", "$10.00", "$30.00", "$102.00", "$170.00", "$340.00", "Basic $10 ($120/yr); Premium $17 ($200/yr) from 5+ hosts"],
+        ["YouCanBookMe (Seat)", "$8.10", "$48.60", "$97.20", "$162.00", "$324.00", "Modeled 10% annual off; 2-yr promo $7.20/$10.40/$14.40"],
+        ["TidyCal (Calendar lifetime)", "$2.42*", "$6.58*", "$6.58*", "$6.58*", "$8.25", "*Yr-1 amortized ($29 / $79 1x ≤10 cal); >10 cal Pro $8.25/mo"],
+        ["NeetoCal Pro (Seat)", "$2.50", "$7.50", "$15.00", "$25.00", "$50.00", "Unlimited team free with branding; Pro $30/user/yr"],
+        ["Setmore (Seat)", "$0.00", "$0.00", "$30.00", "$50.00", "$100.00", "Free ≤4 users; Pro $5/user/mo billed annually from 5+"],
+        ["Zoho Bookings (Seat)", "$0.00", "$18.00", "$54.00", "$90.00", "$180.00", "Basic $6/user; Premium $9/user from 5+ hosts"],
+        ["Koalendar (Seat)", "$6.99", "$38.97", "$77.94", "$129.90", "$259.80", "Personal free; Pro $6.99; Teams $12.99 from 3+"],
+        ["DaySchedule (Seat)", "$0.00", "$24.00", "$90.00", "$150.00", "$300.00", "1:1 free; Pro $8; Business $15 from 5+ hosts"],
+        ["OnceHub (Seat)", "$0.00", "$57.00", "$114.00", "$190.00", "$380.00", "Schedule $10; Route $19 from 3+; Engage $39"],
+        ["RevenueHero (Base + seat)", "$104.00", "$154.00", "$229.00", "$329.00", "$579.00", "$79 base + $25/seat annual; admin seats free"],
+        ["Chili Piper (Base + seat)", "$1,250.00", "$1,250.00", "$1,250.00", "$1,250.00", "$1,475.00", "Growth $1,250 incl. 15 seats + $45/extra seat"],
+        ["Square Appt (Location model)", "$0.00", "$49.00", "$49.00", "$98.00", "$147.00", "Modeled 8 hosts/loc; vendor allows unlimited staff/loc"],
+        ["SuperSaaS (Volume tier)", "$28.00", "$28.00", "$28.00", "$28.00", "$28.00", "Flat ≤600 active upcoming bookings; unlimited staff"],
+        ["Bookwhen (Volume + staff)", "$24.17", "$24.17", "$49.17", "$49.17", "Custom", "Annual effective (2 mo free); Plus caps at 1,800/10 staff"],
+        ["Skedda (Space tier)", "$249.00", "$249.00", "$249.00", "$249.00", "$249.00", "Plus ≤35 spaces; Premier $349 ≤45 spaces"],
+        ["Reclaim.ai (Seat / AI)", "$0.00", "$30.00", "$90.00", "$150.00", "$300.00", "Starter $10; Business $15 from 5+ hosts"],
+        ["Motion (Seat / AI)", "$19.00", "$57.00", "$114.00", "$290.00", "$580.00", "Pro AI $19; Business AI $29 from 10+ hosts"],
+        ["Morgen Pro (Seat / AI)", "$15.00", "$45.00", "$90.00", "$150.00", "$300.00", "Annual $15 vs monthly $30 (50% off)"],
+        ["Cronofy (API base + sync)", "$820.39", "$823.17", "$827.34", "$832.90", "$846.80", "Growth $819 base + $1.39/user/mo + $0.06/invite"]
+      ]
+    },
+    {
+      "title": "Table 3: Annual vs Monthly Billing Spread (10-Host Team Example, USD)",
+      "headers": ["Tool", "Annual Discount %", "10-Host Annual / mo", "10-Host Monthly / mo", "Annual Dollar Gap (12 mo)", "Monthly Rate Status"],
+      "rows": [
+        ["Morgen Pro", "50%", "$150.00", "$300.00", "$1,800.00 / yr", "Published ($30/mo)"],
+        ["NeetoCal Pro", "50%", "$25.00", "$50.00", "$300.00 / yr", "Published ($5/mo)"],
+        ["Motion (Business AI)", "33%", "$290.00", "$432.80", "$1,713.60 / yr", "Derived from 33% discount"],
+        ["Koalendar (Teams)", "30%", "$129.90", "$185.60", "$668.40 / yr", "Derived from 30% discount"],
+        ["Cal.com (Cloud Teams)", "25%", "$120.00", "$160.00", "$480.00 / yr", "Derived from 25% discount"],
+        ["Zoho Bookings (Premium)", "25%", "$90.00", "$120.00", "$360.00 / yr", "Derived from 25% discount"],
+        ["Calendly (Teams)", "20%", "$160.00", "$200.00", "$480.00 / yr", "Derived ($20/seat/mo)"],
+        ["Acuity (Premium ≤36 cal)", "20%", "$55.00", "$68.75", "$165.00 / yr", "Derived from 20% discount"],
+        ["Reclaim.ai (Business)", "20%", "$150.00", "$187.50", "$450.00 / yr", "Derived from 20% discount"],
+        ["OnceHub (Route)", "18%", "$190.00", "$231.70", "$500.40 / yr", "Derived from 18% discount"],
+        ["Bookwhen (Plus ≤1,800/10)", "16.7%", "$49.17", "$59.00", "$118.00 / yr", "Published (2 months free)"],
+        ["SavvyCal (Premium)", "15%–17%", "$170.00", "$200.00", "$360.00 / yr", "Published ($20/mo; $200/yr exact)"],
+        ["Cronofy (Growth API + 10 sync)", "10%", "$832.90", "$925.44", "$1,110.53 / yr", "Derived from 10% discount"],
+        ["YouCanBookMe (Team)", "10%–20%", "$162.00", "$180.00", "$216.00 / yr", "Derived ($18 list; 2-yr promo $14.40)"]
+      ]
+    },
+    {
+      "title": "Table 4: Verified Open-Source Scheduling Options & Licensing",
+      "headers": ["Project", "OSS License", "GitHub Stars", "Self-Hosted License Fee", "Optional Managed Cloud", "Primary Use Case"],
+      "rows": [
+        ["Cal.com", "MIT", "50,969", "$0", "$0 solo; $12/user Teams; $28/user Orgs (annual)", "Modern extensible scheduling & API embeds"],
+        ["Rallly", "AGPL-3.0", "5,411", "$0", "Hobby free; $6/seat/mo Cloud Pro (annual)", "Group meeting availability polling"],
+        ["Easy!Appointments", "GPL-3.0", "4,557", "$0", "None listed (self-host PHP)", "Classic service & clinic-style appointment booking"],
+        ["Indico", "MIT", "2,141", "$0", "None listed (self-host)", "Conferences, campus events, & multi-room scheduling"],
+        ["LibreBooking", "GPL-3.0", "867", "$0", "None listed (self-host)", "Facility, lab, equipment, & room checkout"],
+        ["Framadate", "Open source", "103", "$0", "Free public hosted instance", "Simple lightweight group date polls"]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why are tools like SimplyBook.me, Doodle, TimeTap, Appointlet, and Paperbell missing USD rates in this guide?",
+      "answer": "SlotWigeon only publishes exact USD cost models for tools with verifiable, unambiguous rate structures checked directly on 2026-12-20. Out of 137 catalog entries, 110 listings—including SimplyBook.me, Doodle, and TimeTap—display 'Quote / check vendor' because tiers depend on add-ons, regional currencies, or dynamic packaging. Appointlet and Paperbell are also not part of the 27-tool verified numeric dataset. We never invent placeholder USD figures for unpriced platforms; buyers considering them should obtain written quotes directly from each vendor."
+    },
+    {
+      "question": "Is Cal.com open-source software licensed under AGPLv3 or MIT?",
+      "answer": "Cal.com's open-source repository is licensed under the permissive MIT license (50,969 GitHub stars as verified on 2026-12-20), NOT AGPLv3. Older third-party articles frequently confuse Cal.com's current licensing with earlier historical discussions. Organizations planning to modify or embed Cal.com should still review the exact repository LICENSE file and separate commercial add-ons with their own legal counsel."
+    },
+    {
+      "question": "Does Square Appointments really cost $0 or $49/mo with unlimited staff calendars?",
+      "answer": "Yes—per published pricing, Square Appointments bills per physical location rather than per staff seat: Free is $0/mo for 1 location, Plus is $49/mo/location, and Premium is $149/mo/location with unlimited staff calendars inside each location. However, card processing fees apply separately on every payment, and multi-site operations pay per address (SlotWigeon conservatively models 1 location per 8 hosts when site count is unspecified). Always budget processing fees alongside subscription cost."
+    },
+    {
+      "question": "Why is Chili Piper so much more expensive than Calendly or RevenueHero for a 5-person sales team?",
+      "answer": "Chili Piper targets larger enterprise inbound revenue teams and enforces a bundled minimum: Growth starts at $1,250/mo including 15 seats ($15,000/yr), then $45/extra seat/mo (larger tier $3,500/mo incl. 30 seats + $50/extra). Below 15 reps, teams effectively pay for unused included capacity. Smaller GTM teams often evaluate RevenueHero ($79 base + $25/seat/mo, e.g., $204/mo for 5 reps) or OnceHub Route ($19/seat/mo, $95/mo for 5 reps) instead."
+    },
+    {
+      "question": "What happens if a team outgrows TidyCal's $79 Agency Lifetime plan?",
+      "answer": "Both TidyCal Individual Lifetime ($29 one-time) and Agency Lifetime ($79 one-time) cover up to 10 calendars. When teams exceed 10 calendars or require white-label features, the catalog transitions to TidyCal Pro recurring pricing at $8.25/mo billed annually ($99/yr) or $12/mo billed monthly. Confirm directly with TidyCal whether existing lifetime seats keep legacy terms when adding Pro capabilities."
+    },
+    {
+      "question": "If open-source schedulers cost $0 in license fees, why don't all SMBs self-host them?",
+      "answer": "A $0 license fee does not equal $0 total cost of ownership. Self-hosting Easy!Appointments, Cal.com (MIT), LibreBooking, Rallly, or Indico requires cloud server hosting, automated database backups, TLS management, Google/Microsoft OAuth verification, SMTP/SMS delivery fees, and ongoing security patching. For a 6-person team comparing $27/mo flat Acuity Standard ($324/yr) against just 2 engineering hours per month, managed SaaS is frequently cheaper unless data residency or custom source code control is mandatory."
+    },
+    {
+      "question": "Are the prices in this guide suitable for healthcare compliance, tax filings, or legal contracts?",
+      "answer": "No. Every rate, discount, and calculation in this guide is strictly for internal budgeting and software comparison as checked on 2026-12-20. Nothing here constitutes clinical, medical, HIPAA compliance, legal, or tax advice. Organizations handling protected health information, regulated client records, or cross-border tax obligations must confirm formal vendor agreements (such as BAAs, DPAs, and tax invoices) with both the vendor and licensed professional advisors."
+    }
+  ],
+  "sources": [
+    { "label": "Calendly Pricing (checked 2026-12-20)", "url": "https://calendly.com/pricing" },
+    { "label": "Cal.com Pricing & MIT Cloud Plans (checked 2026-12-20)", "url": "https://cal.com/pricing" },
+    { "label": "Acuity Scheduling Plans (checked 2026-12-20)", "url": "https://acuityscheduling.com/signup.php" },
+    { "label": "SavvyCal Pricing (checked 2026-12-20)", "url": "https://savvycal.com/pricing" },
+    { "label": "YouCanBookMe Pricing (checked 2026-12-20)", "url": "https://youcanbook.me/pricing" },
+    { "label": "TidyCal Pricing (checked 2026-12-20)", "url": "https://tidycal.com/pricing" },
+    { "label": "NeetoCal Pricing (checked 2026-12-20)", "url": "https://www.neeto.com/neetocal/pricing" },
+    { "label": "Chili Piper Pricing (checked 2026-12-20)", "url": "https://www.chilipiper.com/pricing" },
+    { "label": "RevenueHero Pricing (checked 2026-12-20)", "url": "https://www.revenuehero.io/pricing" },
+    { "label": "SuperSaaS Pricing (checked 2026-12-20)", "url": "https://www.supersaas.com/info/pricing" },
+    { "label": "Bookwhen Pricing (checked 2026-12-20)", "url": "https://bookwhen.com/pricing" },
+    { "label": "Square Appointments Pricing (checked 2026-12-20)", "url": "https://squareup.com/us/en/appointments/pricing" },
+    { "label": "Skedda Pricing (checked 2026-12-20)", "url": "https://www.skedda.com/pricing" },
+    { "label": "Setmore Pricing (checked 2026-12-20)", "url": "https://www.setmore.com/pricing" },
+    { "label": "Zoho Bookings Pricing (checked 2026-12-20)", "url": "https://www.zoho.com/bookings/pricing.html" },
+    { "label": "Koalendar Pricing (checked 2026-12-20)", "url": "https://koalendar.com/pricing" },
+    { "label": "OnceHub Pricing (checked 2026-12-20)", "url": "https://www.oncehub.com/pricing" },
+    { "label": "Reclaim.ai Pricing (checked 2026-12-20)", "url": "https://reclaim.ai/pricing" },
+    { "label": "Motion Pricing (checked 2026-12-20)", "url": "https://www.usemotion.com/pricing" },
+    { "label": "Morgen Pricing (checked 2026-12-20)", "url": "https://www.morgen.so/pricing" },
+    { "label": "Cronofy API Pricing (checked 2026-12-20)", "url": "https://www.cronofy.com/pricing/" },
+    { "label": "Easy!Appointments GitHub (GPL-3.0)", "url": "https://github.com/alextselegidis/easyappointments" },
+    { "label": "Rallly Pricing (AGPL-3.0 / Cloud Pro)", "url": "https://rallly.co/pricing" },
+    { "label": "Indico GitHub (MIT)", "url": "https://github.com/indico/indico" }
+  ]
+}

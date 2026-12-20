@@ -1,0 +1,209 @@
+{
+  "title": "Per-Seat vs Per-Calendar Pricing: Finding Your Break-Even Headcount",
+  "summary": "Exact break-even math showing where flat calendar bundles (Acuity, Square Appointments, Skedda, TidyCal) overtake seat-based schedulers (Calendly, Cal.com, SavvyCal, Setmore, Zoho Bookings) based on verified 2026 rates.",
+  "published": "2026-12-20",
+  "readMinutes": 8,
+  "sections": [
+    {
+      "heading": "1. Why Solo Sticker Prices Mislead Growing Teams",
+      "paragraphs": [
+        "Most scheduling software shortlists begin when a founder or operations lead tests a single-person free account. Calendly, Cal.com, OnceHub, Zoho Bookings, Reclaim.ai, and DaySchedule all start at $0 for 1 host, making flat-bundle tools like Acuity Scheduling ($16/mo for 1 calendar) look expensive at day one. Twelve months later, after hiring five account managers, stylists, or consultants, the math completely reverses.",
+        "This analysis compares per-seat cost curves against flat calendar, location, space, and lifetime bundles using SlotWigeon's 27 live-verified pricing models checked on 2026-12-20. Unpriced or quote-only platforms such as SimplyBook.me, Doodle, and TimeTap (plus Appointlet and Paperbell outside the verified numeric catalog) are intentionally excluded from USD break-even equations—we do not fabricate placeholder prices. All calculations serve internal budgeting only and do not constitute clinical, medical, HIPAA compliance, legal, or tax advice."
+      ],
+      "bullets": [
+        "Per-seat formula: Total = N × P(N), where P(N) itself often jumps upward once N hits a team threshold.",
+        "Calendar-bundle formula: Total = B(N), a step function that stays completely flat across wide bands of headcount (such as 7–36 calendars at $55/mo on Acuity).",
+        "Cal.com self-hosted open-source repository carries an MIT license (50,969 GitHub stars), offering a $0-license escape hatch above Cloud seat tiers."
+      ]
+    },
+    {
+      "heading": "2. Anatomy of Per-Seat Thresholds and Hidden Step-Up Cliffs",
+      "paragraphs": [
+        "A common budgeting error assumes per-seat plans multiply smoothly by a single static rate. In practice, nearly every major seat-based scheduler applies retroactive tier jumps when teams cross a headcount threshold—re-pricing every existing host onto the higher plan, not just the newly hired person.",
+        "Look at three prominent annual cliffs verified on 2026-12-20. First, Calendly Standard costs $10/seat/mo for 2 hosts ($20/mo), then jumps to Teams at $16/seat/mo starting at 3 hosts in our model ($48/mo)—a 140% jump for adding one person. Second, Setmore stays $0 for up to 4 staff members, then bills all 5 users at $5/user/mo ($25/mo, $300/yr) on the 5th hire. Third, Cal.com Cloud Teams runs $12/user/mo up to 19 hosts ($228/mo), then steps up to Cloud Orgs at $28/user/mo at 20 hosts ($560/mo)—an extra $332/mo (+145.6%) on a single additional seat.",
+        "The same cliff mechanics hit mid-market and AI platforms. Koalendar jumps from $13.98/mo (2 hosts × $6.99) to $38.97/mo (3 hosts × $12.99, +178.8%). OnceHub jumps from $20/mo (2 hosts) to $57/mo (3 hosts on Route at $19, +185%). SavvyCal jumps from $40/mo (4 hosts × $10) to $85/mo (5 hosts × $17, +112.5%; annual exact $200/yr per Premium user). Zoho Bookings climbs from $24/mo (4 hosts) to $45/mo (5 hosts, +87.5%), DaySchedule jumps from $32/mo (4 hosts) to $75/mo (5 hosts, +134.4%), Reclaim.ai climbs from $40/mo (4 hosts) to $75/mo (5 hosts, +87.5%), and Motion leaps from $171/mo (9 hosts × $19) to $290/mo (10 hosts × $29, +69.6%)."
+      ],
+      "bullets": [
+        "Retroactive seat repricing means hiring 1 person at a threshold can double the entire department's invoice overnight.",
+        "OnceHub (+185% at host 3), Koalendar (+178.8% at host 3), and Cal.com Cloud (+145.6% at host 20) exhibit the steepest percentage cliffs in our verified catalog.",
+        "Exceptions with flat linear per-seat rates include NeetoCal Pro ($2.50/user/mo annual regardless of size) and Morgen Pro ($15/user/mo annual regardless of size)."
+      ]
+    },
+    {
+      "heading": "3. Anatomy of Calendar Bundles, Locations, Spaces, and Lifetime Plans",
+      "paragraphs": [
+        "Flat-capacity schedulers absorb hiring inside wide headcount bands. Acuity Scheduling offers three annual-billed flat bands (saving 20% versus derived monthly rates): Starter at $16/mo (1 calendar), Standard at $27/mo (2–6 calendars), and Premium at $55/mo (7–36 calendars). Moving from 6 to 7 calendars adds $28/mo ($336/yr), yet hosts 8 through 36 carry zero marginal license cost—averaging just $1.53/calendar/mo at full 36-calendar utilization.",
+        "Square Appointments prices physical sites rather than seats: Free is $0/mo for 1 location with unlimited staff calendars, Plus is $49/mo/location, and Premium is $149/mo/location (card processing fees apply separately). Be careful distinguishing vendor rules from modeling assumptions: SlotWigeon estimates 1 location per 8 hosts when site count is unknown ($49 at 2–8 hosts, $98 at 9–16, $147 at 17–24). A single 20-person salon operating under one roof pays only $49/mo on Plus, whereas 20 solo mobile sites would pay $980/mo.",
+        "Two specialty variants complete the flat-bundle side. Skedda locks facility bookings into space tiers with unlimited users and bookings: Plus $249/mo annual (up to 35 spaces) and Premier $349/mo annual (up to 45 spaces). TidyCal offers one-time lifetime access up to 10 calendars ($29 Individual, $79 Agency)—just $6.58/mo amortized over year one—before transitioning to recurring Pro ($8.25/mo annual, $12/mo monthly) above 10 calendars. Note that volume-based tools like SuperSaaS ($28/mo for up to 600 active upcoming bookings, unlimited staff) also mimic flat calendar pricing whenever booking frequency stays bounded."
+      ],
+      "bullets": [
+        "At 36 calendars, Acuity Premium costs $55/mo ($1.53/calendar/mo) versus Calendly Teams at $576/mo ($16/seat/mo)—a $6,252/yr gap.",
+        "Always check whether 'unlimited staff' includes separate paid add-ons such as SMS packs or separate card processing rates (Square).",
+        "Beyond 36 calendars on Acuity or 45 spaces on Skedda, custom enterprise quotes apply—confirm expansion caps before committing."
+      ]
+    },
+    {
+      "heading": "4. Exact Break-Even Headcounts (Annual Billing)",
+      "paragraphs": [
+        "Setting Acuity Scheduling's flat annual curve ($16 at 1, $27 for 2–6, $55 for 7–36) directly against seat-based peers reveals crisp, verifiable crossover numbers—often far smaller than operations teams assume.",
+        "Against mainstream meeting-link tools, Acuity wins almost immediately. YouCanBookMe (modeled 10% annual at $8.10/$16.20) crosses above Acuity at just 2 hosts ($32.40 vs $27.00). Calendly ($0 / $20 / $48), Cal.com Cloud ($0 / $24 / $36), SavvyCal ($10 / $20 / $30), and Koalendar ($6.99 / $13.98 / $38.97) all overtake Acuity Standard at exactly 3 hosts. At 6 hosts, Acuity Standard ($27/mo) saves $45/mo versus Cal.com Cloud ($72), $69/mo versus Calendly ($96), and $75/mo versus SavvyCal ($102).",
+        "Against budget per-seat schedulers, break-even pushes higher—but flat bundles still prevail as organizations scale. DaySchedule crosses above Acuity at 4 hosts ($32 vs $27). Zoho Bookings crosses at 5 hosts ($45 vs $27). Setmore stays free up to 4 users and costs $25/mo at 5 users (cheaper than Acuity's $27), then overtakes Acuity at 6 hosts ($30 vs $27); after Acuity steps up to $55 at 7 calendars, Setmore stays lower from 7–10 hosts ($35–$50), ties exactly at 11 hosts ($55 vs $55), and loses from 12 hosts onward ($60+ vs $55). Only NeetoCal Pro ($2.50/user/mo) holds out until 22 users (exact tie at $55/mo), crossing above Acuity Premium at host 23 ($57.50 vs $55)."
+      ],
+      "bullets": [
+        "Break-even at 2 hosts: YouCanBookMe ($32.40 vs Acuity $27.00).",
+        "Break-even at 3 hosts: Calendly ($48), Cal.com Cloud ($36), SavvyCal ($30), Koalendar ($38.97) vs Acuity ($27).",
+        "Break-even at 4–6 hosts: DaySchedule (4 hosts), Zoho Bookings (5 hosts), Setmore (first flip at 6 hosts; second permanent flip at 12 hosts).",
+        "Break-even at 23 hosts: NeetoCal Pro ($57.50 vs Acuity Premium $55.00)."
+      ]
+    },
+    {
+      "heading": "5. How Monthly Billing Shifts Break-Even Points Even Earlier",
+      "paragraphs": [
+        "Teams that decline annual prepay face steeper seat multipliers—making flat calendar bundles pull ahead even faster or widen their monthly dollar lead dramatically. Comparing Acuity's derived monthly rates ($20 for 1, $33.75 for 2–6, $68.75 for 7–36) against seat-based monthly rates highlights two critical shifts.",
+        "First, absolute dollar gaps explode. At 6 hosts monthly, Acuity costs $33.75/mo, compared to Cal.com Cloud Teams at $96/mo (gap $62.25/mo), Calendly Teams at $120/mo (gap $86.25/mo), and SavvyCal Premium at $120/mo (gap $86.25/mo). At 15 hosts monthly, Acuity costs $68.75/mo versus Calendly $300/mo ($231.25/mo saved), SavvyCal $300/mo ($231.25/mo saved), and Cal.com Cloud $240/mo ($171.25/mo saved). At 20 hosts monthly, Cal.com Orgs ($746.60 derived) exceeds Acuity ($68.75) by $677.85/mo—over $8,134/yr.",
+        "Second, remember the transparency caveat on unpublished monthly rates: Setmore does not separately publish a standalone monthly fee on its summary page, so SlotWigeon compares its $5/user annual rate directly against Acuity's derived $68.75/mo monthly rate (yielding a break-even of 14 hosts, where 14 × $5 = $70). Likewise, DaySchedule publishes flat rates ($8/$15) with 0% annual discount, shifting its crossover from 4 hosts (annual) to 5 hosts (monthly, since 4 × $8 = $32 < $33.75). Always verify live monthly checkout screens before approving short-term pilot budgets."
+      ],
+      "bullets": [
+        "10-host monthly savings using Acuity ($68.75) vs Calendly ($200) or SavvyCal ($200): $131.25/mo ($1,575/yr).",
+        "NeetoCal Pro doubles from $2.50 to $5/user/mo on monthly billing, cutting its Acuity break-even from 23 hosts down to 14 hosts.",
+        "Verify vendor monthly billing availability: some tiers (e.g., Skedda annual space tiers) do not publish discounted monthly alternatives."
+      ]
+    },
+    {
+      "heading": "6. Beyond Sticker Price: Operational Trade-Offs That Override Break-Even",
+      "paragraphs": [
+        "Lowest software invoice does not always equal highest operational return. Smart procurement teams inspect five functional trade-offs before switching purely to chase a break-even crossover.",
+        "First, consider revenue attribution and lead routing. B2B inbound sales pods booking enterprise demos rely on CRM ownership matching, instant form qualification, and round-robin fairness rules. Paying $329/mo for 10 seats on RevenueHero (with free admin seats) or $190/mo on OnceHub Route can outperform a $55/mo service scheduler if faster demo handoff rescues even one extra deal per quarter. Second, evaluate admin and viewer roles: seat-based vendors that charge for non-host managers inflate seat counts silently, while flat calendar bundles let front-desk staff manage 20 calendars without buying extra logins.",
+        "Third, weigh client UX and intake depth. Acuity excels at paid packages, memberships, waitlists, and intake questionnaires tied to Stripe, Square, or PayPal. SavvyCal focuses on invitee calendar overlays for busy executives. Fourth, consider physical vs remote topology: Square Appointments rewards single-address salons and studios, whereas remote multi-city teams gain less per-location leverage. Fifth, evaluate engineering leverage: teams with strong DevOps already running Kubernetes can self-host Cal.com's MIT codebase ($0 license, 50,969 GitHub stars) to bypass the 20-host $560/mo Cloud Orgs jump entirely—provided internal maintenance time stays below the $6,720/yr Cloud bill."
+      ],
+      "bullets": [
+        "Sales routing (RevenueHero, Chili Piper, OnceHub): optimize for speed-to-lead and CRM sync, not minimum seat fee.",
+        "Appointment services (Acuity, Square, Setmore): optimize for deposits, intake forms, waitlists, and flat staff scaling.",
+        "Developer-embedded / high-seat engineering teams: benchmark Cal.com MIT self-host TCO against $28/user/mo Cloud Orgs.",
+        "Executive external meetings (SavvyCal, Morgen, Reclaim.ai): weigh overlay convenience and focus-time defense per person."
+      ]
+    },
+    {
+      "heading": "7. Step-by-Step Break-Even Audit & Disclaimer",
+      "paragraphs": [
+        "Before every annual renewal or new software RFP, run a four-step audit worksheet in 20 minutes: (1) Export active host counts and last-90-day booking counts from your current calendar tool, separating active hosts from view-only admins and departed staff. (2) Map expected 12-month and 36-month hiring against Table 3's cliff thresholds—a team sitting at 4 hosts on Zoho Bookings or 19 hosts on Cal.com Cloud is one hire away from a sharp repricing shock. (3) Compute 3-year cumulative software spend (Table 4), including separate payment-processing, SMS, and hosting line items. (4) Request written quotes for any unpriced contender so apples-to-apples totals rely on verified numbers.",
+        "Important Disclaimer: Every rate, crossover calculation, and 3-year projection in this guide uses publicly published pricing checked on 2026-12-20 and is provided solely for internal budgeting and planning. Vendors change pricing, plan limits, and regional tax rules periodically. Nothing in this guide constitutes clinical, medical, HIPAA compliance, legal, or tax advice. Verify BAAs, privacy addenda, accessibility standards, and tax invoices directly with the chosen vendor and qualified professional advisors."
+      ],
+      "bullets": [
+        "Check seat utilization quarterly: removing 3 dormant Calendly Teams seats saves $576/yr automatically.",
+        "Flag hiring plans crossing cliffs (host 3, 5, 7, 10, or 20) 60 days prior to renewal negotiations.",
+        "Document non-license costs (card processing, SMS bundles, self-host cloud instances) on a separate budget line."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1: Annual Monthly Cost by Headcount — Flat Bundles vs Per-Seat Tools (USD)",
+      "headers": ["Tool", "Model", "1", "2", "3", "4", "5", "6", "7", "10", "15", "20", "30", "36"],
+      "rows": [
+        ["Acuity Scheduling", "Calendar", "$16", "$27", "$27", "$27", "$27", "$27", "$55", "$55", "$55", "$55", "$55", "$55"],
+        ["Square Appt (8/loc)", "Location", "$0", "$49", "$49", "$49", "$49", "$49", "$49", "$98", "$98", "$147", "$196", "$245"],
+        ["Skedda (Spaces)", "Space", "$249", "$249", "$249", "$249", "$249", "$249", "$249", "$249", "$249", "$249", "$249", "$349"],
+        ["TidyCal (Yr-1 amort.)", "Lifetime", "$2.42", "$6.58", "$6.58", "$6.58", "$6.58", "$6.58", "$6.58", "$6.58", "$8.25", "$8.25", "$8.25", "$8.25"],
+        ["NeetoCal Pro", "Seat", "$2.50", "$5.00", "$7.50", "$10.00", "$12.50", "$15.00", "$17.50", "$25.00", "$37.50", "$50.00", "$75.00", "$90.00"],
+        ["Setmore", "Seat", "$0", "$0", "$0", "$0", "$25", "$30", "$35", "$50", "$75", "$100", "$150", "$180"],
+        ["Zoho Bookings", "Seat", "$0", "$12", "$18", "$24", "$45", "$54", "$63", "$90", "$135", "$180", "$270", "$324"],
+        ["Cal.com Cloud", "Seat / MIT", "$0", "$24", "$36", "$48", "$60", "$72", "$84", "$120", "$180", "$560", "$840", "$1,008"],
+        ["Calendly", "Seat", "$0", "$20", "$48", "$64", "$80", "$96", "$112", "$160", "$240", "$320", "$480", "$576"],
+        ["SavvyCal", "Seat", "$10", "$20", "$30", "$40", "$85", "$102", "$119", "$170", "$255", "$340", "$510", "$612"]
+      ]
+    },
+    {
+      "title": "Table 2: Exact Break-Even Headcount — Acuity Flat Bundles vs 9 Seat-Based Tools",
+      "headers": ["Seat-Based Competitor", "Annual Break-Even (Acuity Cheaper From)", "Monthly Break-Even (Derived Rates)", "6-Host Annual Gap (Seat − Acuity)", "15-Host Annual Gap (Seat − Acuity)", "Exact Tie / Notes"],
+      "rows": [
+        ["YouCanBookMe", "2 hosts", "2 hosts", "+$70.20 / mo", "+$188.00 / mo", "10% annual model; 2-yr promo cheaper under 2–3 hosts"],
+        ["Calendly", "3 hosts", "3 hosts", "+$69.00 / mo", "+$185.00 / mo", "Teams $16/seat triggers at 3+ hosts"],
+        ["Cal.com Cloud", "3 hosts", "3 hosts", "+$45.00 / mo", "+$125.00 / mo", "Self-hosted MIT ($0 license) bypasses Cloud fee"],
+        ["SavvyCal", "3 hosts", "3 hosts", "+$75.00 / mo", "+$200.00 / mo", "Premium $17/user ($200/yr exact) from 5+"],
+        ["Koalendar", "3 hosts", "3 hosts", "+$50.94 / mo", "+$139.85 / mo", "Teams $12.99 triggers at 3+ hosts"],
+        ["DaySchedule", "4 hosts", "5 hosts", "+$63.00 / mo", "+$170.00 / mo", "0% annual discount ($8/$15 flat)"],
+        ["Zoho Bookings", "5 hosts", "5 hosts", "+$27.00 / mo", "+$80.00 / mo", "Premium $9 triggers at 5+ hosts"],
+        ["Setmore", "6 hosts (12+ permanent)", "14 hosts*", "+$3.00 / mo", "+$20.00 / mo", "Ties at 11 hosts ($55); *monthly unpublished"],
+        ["NeetoCal Pro", "23 hosts", "14 hosts", "−$12.00 / mo", "−$17.50 / mo", "Exact annual tie at 22 hosts ($55 vs $55)"]
+      ]
+    },
+    {
+      "title": "Table 3: Retroactive Tier-Jump Cliffs Across Verified Seat-Based Tools (Annual Billing)",
+      "headers": ["Tool", "Pre-Cliff Tier (Rate/Seat)", "Post-Cliff Tier (Rate/Seat)", "Cliff Headcount", "Pre → Post Monthly Bill", "One-Hire Jump ($ / %)"],
+      "rows": [
+        ["OnceHub", "Schedule ($10)", "Route ($19)", "2 → 3 hosts", "$20.00 → $57.00", "+$37.00 (+185.0%)"],
+        ["Koalendar", "Pro ($6.99)", "Teams ($12.99)", "2 → 3 hosts", "$13.98 → $38.97", "+$24.99 (+178.8%)"],
+        ["Cal.com Cloud", "Teams ($12)", "Orgs ($28)", "19 → 20 hosts", "$228.00 → $560.00", "+$332.00 (+145.6%)"],
+        ["Calendly", "Standard ($10)", "Teams ($16)", "2 → 3 hosts", "$20.00 → $48.00", "+$28.00 (+140.0%)"],
+        ["DaySchedule", "Professional ($8)", "Business ($15)", "4 → 5 hosts", "$32.00 → $75.00", "+$43.00 (+134.4%)"],
+        ["SavvyCal", "Basic ($10)", "Premium ($17)", "4 → 5 hosts", "$40.00 → $85.00", "+$45.00 (+112.5%)"],
+        ["Zoho Bookings", "Basic ($6)", "Premium ($9)", "4 → 5 hosts", "$24.00 → $45.00", "+$21.00 (+87.5%)"],
+        ["Reclaim.ai", "Starter ($10)", "Business ($15)", "4 → 5 hosts", "$40.00 → $75.00", "+$35.00 (+87.5%)"],
+        ["Motion", "Pro AI ($19)", "Business AI ($29)", "9 → 10 hosts", "$171.00 → $290.00", "+$119.00 (+69.6%)"],
+        ["Setmore", "Free ($0)", "Pro ($5)", "4 → 5 hosts", "$0.00 → $25.00", "+$25.00 (Free → Paid)"]
+      ]
+    },
+    {
+      "title": "Table 4: 3-Year (36-Month) Cumulative License Spend by Team Scenario (Annual USD)",
+      "headers": ["Team Profile", "Lowest Verified Commercial", "Flat Calendar Bundle", "Mid-Market Seat (Cal.com / Calendly)", "Specialty / Alternative Note"],
+      "rows": [
+        ["Solo (1 host)", "$0 (Calendly / Cal.com / Setmore Free)", "$576 (Acuity Starter)", "$0 (Free solo tiers)", "$29 one-time (TidyCal Individual)"],
+        ["4-host studio", "$0 (Setmore Free ≤4)", "$972 (Acuity Standard)", "$1,728 (Cal.com) / $2,304 (Calendly)", "$79 one-time (TidyCal Agency ≤10 cal)"],
+        ["6-host team", "$540 (NeetoCal Pro)", "$972 (Acuity Standard)", "$2,592 (Cal.com) / $3,456 (Calendly)", "$1,080 (Setmore) / $1,944 (Zoho)"],
+        ["12-host multi-site", "$1,080 (NeetoCal Pro)", "$1,980 (Acuity Premium)", "$5,184 (Cal.com) / $6,912 (Calendly)", "$3,528 (Square 2 loc model; $1,764 if 1 loc)"],
+        ["20-host ops team", "$1,800 (NeetoCal Pro)", "$1,980 (Acuity Premium)", "$20,160 (Cal.com Orgs) / $11,520 (Calendly)", "$3,600 (Setmore) / $5,292 (Square 3 loc model)"],
+        ["25-room facility", "$0 license (LibreBooking GPL-3.0*)", "$8,964 (Skedda Plus ≤35 spaces)", "N/A (user-seat models unfit for rooms)", "*Server/DevOps ops excluded; SuperSaaS $1,008–$2,520"]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "At what headcount is Calendly cheaper than Acuity Scheduling?",
+      "answer": "On annual billing, Calendly is cheaper at 1 host ($0 Free vs $16 Acuity Starter) and 2 hosts ($20 Standard vs $27 Acuity Standard). Starting at 3 hosts, Calendly moves to Teams ($48/mo modeled) while Acuity stays flat at $27/mo through 6 calendars—saving $252/yr at 3 hosts and $828/yr at 6 hosts."
+    },
+    {
+      "question": "What happens when a team grows from 6 to 7 calendars on Acuity Scheduling?",
+      "answer": "Acuity steps up from Standard ($27/mo annual for up to 6 calendars) to Premium ($55/mo annual for up to 36 calendars). That single additional calendar raises the bill by $28/mo ($336/yr). However, calendars 8 through 36 carry zero additional subscription cost, dropping effective cost per calendar down to $1.53/mo at 36 calendars."
+    },
+    {
+      "question": "Does Square Appointments charge per staff member or per location?",
+      "answer": "Per published Square Appointments pricing, subscriptions charge per physical location with unlimited staff calendars included inside each location: $0/mo Free (1 location), $49/mo/location Plus, and $149/mo/location Premium (card processing fees separate). SlotWigeon's estimator conservatively assumes 1 location per 8 hosts when site count is unknown—if all 20 staff work at one location, Plus stays $49/mo."
+    },
+    {
+      "question": "Should view-only admins, receptionists, and inactive staff count in break-even headcount?",
+      "answer": "Audit vendor rules carefully before calculating break-even. Most seat-based tools charge for any connected user or active host login, meaning part-time staff and dormant former employees push your bill upward. Only RevenueHero explicitly confirms free admin seats in our verified notes, while flat bundles like Acuity, Square (per location), and Skedda avoid counting administrative viewers as separate paid seats."
+    },
+    {
+      "question": "Why does Cal.com Cloud jump so sharply at 20 hosts, and how can teams avoid it?",
+      "answer": "In SlotWigeon's verified pricing model, Cal.com Cloud moves from Teams ($12/user/mo annual) to Orgs ($28/user/mo annual) at 20+ hosts, taking the monthly bill from $228 (19 hosts) to $560 (20 hosts). Teams with DevOps capacity can avoid Cloud seat fees entirely by self-hosting Cal.com's MIT-licensed open-source codebase (50,969 GitHub stars, $0 license)—though hosting, backups, and patching costs must be budgeted separately."
+    },
+    {
+      "question": "Is TidyCal's $79 Agency Lifetime deal cheaper than Acuity even after growing past 10 calendars?",
+      "answer": "Under 10 calendars, TidyCal Agency Lifetime ($79 one-time) easily beats Acuity on raw cost ($79 vs $972 over 3 years at 6 hosts). Above 10 calendars, SlotWigeon switches to TidyCal Pro recurring pricing ($8.25/mo annual, $99/yr), which still remains lower than Acuity Premium ($55/mo). Buyers should compare feature needs—such as complex intake forms, packages, waitlists, and memberships—before choosing solely on sticker price."
+    },
+    {
+      "question": "Should we include unpriced tools like SimplyBook.me, Doodle, or TimeTap in our break-even sheet?",
+      "answer": "Not using invented numbers. SimplyBook.me, Doodle, and TimeTap are marked 'Quote / check vendor' in SlotWigeon because final rates depend on regional packaging or add-ons (Appointlet and Paperbell are likewise outside the 27-tool verified numeric catalog). Obtain formal written quotes for those vendors, then compare against the exact published annual and monthly benchmarks in Tables 1–4. All figures here are for internal budgeting only and do not constitute clinical, medical, HIPAA compliance, legal, or tax advice."
+    }
+  ],
+  "sources": [
+    { "label": "Acuity Scheduling Plans (checked 2026-12-20)", "url": "https://acuityscheduling.com/signup.php" },
+    { "label": "Calendly Pricing (checked 2026-12-20)", "url": "https://calendly.com/pricing" },
+    { "label": "Cal.com Pricing & MIT Cloud Plans (checked 2026-12-20)", "url": "https://cal.com/pricing" },
+    { "label": "SavvyCal Pricing (checked 2026-12-20)", "url": "https://savvycal.com/pricing" },
+    { "label": "YouCanBookMe Pricing (checked 2026-12-20)", "url": "https://youcanbook.me/pricing" },
+    { "label": "TidyCal Pricing (checked 2026-12-20)", "url": "https://tidycal.com/pricing" },
+    { "label": "NeetoCal Pricing (checked 2026-12-20)", "url": "https://www.neeto.com/neetocal/pricing" },
+    { "label": "Setmore Pricing (checked 2026-12-20)", "url": "https://www.setmore.com/pricing" },
+    { "label": "Zoho Bookings Pricing (checked 2026-12-20)", "url": "https://www.zoho.com/bookings/pricing.html" },
+    { "label": "Koalendar Pricing (checked 2026-12-20)", "url": "https://koalendar.com/pricing" },
+    { "label": "DaySchedule Pricing (checked 2026-12-20)", "url": "https://dayschedule.com/pricing" },
+    { "label": "OnceHub Pricing (checked 2026-12-20)", "url": "https://www.oncehub.com/pricing" },
+    { "label": "Square Appointments Pricing (checked 2026-12-20)", "url": "https://squareup.com/us/en/appointments/pricing" },
+    { "label": "Skedda Pricing (checked 2026-12-20)", "url": "https://www.skedda.com/pricing" },
+    { "label": "SuperSaaS Pricing (checked 2026-12-20)", "url": "https://www.supersaas.com/info/pricing" },
+    { "label": "RevenueHero Pricing (checked 2026-12-20)", "url": "https://www.revenuehero.io/pricing" },
+    { "label": "LibreBooking GitHub (GPL-3.0)", "url": "https://github.com/LibreBooking/librebooking" }
+  ]
+}

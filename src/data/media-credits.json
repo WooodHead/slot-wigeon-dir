@@ -1,0 +1,961 @@
+{
+  "calendly": {
+    "logo": "/media/items/logos/calendly.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/calendly.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "cal-com": {
+    "logo": "/media/items/logos/cal-com.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cal-com.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "savvycal": {
+    "logo": "/media/items/logos/savvycal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/savvycal.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "youcanbookme": {
+    "logo": "/media/items/logos/youcanbookme.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/youcanbookme.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "doodle": {
+    "logo": "/media/items/logos/doodle.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/doodle.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "koalendar": {
+    "logo": "/media/items/logos/koalendar.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/koalendar.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "tidycal": {
+    "logo": "/media/items/logos/tidycal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tidycal.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "neetocal": {
+    "logo": "/media/items/logos/neetocal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/neetocal.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "reclaim": {
+    "logo": "/media/items/logos/reclaim.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/reclaim.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "motion": {
+    "logo": "/media/items/logos/motion.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/motion.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "morgen": {
+    "logo": "/media/items/logos/morgen.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/morgen.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "vimcal": {
+    "logo": "/media/items/logos/vimcal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vimcal.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "akiflow": {
+    "logo": "/media/items/logos/akiflow.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/akiflow.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "sunsama": {
+    "logo": "/media/items/logos/sunsama.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sunsama.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "chili-piper": {
+    "logo": "/media/items/logos/chili-piper.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/chili-piper.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "revenuehero": {
+    "logo": "/media/items/logos/revenuehero.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/revenuehero.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "default": {
+    "logo": "/media/items/logos/default.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/default.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "knock2": {
+    "logo": "/media/items/logos/knock2.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/knock2.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "lean-data": {
+    "logo": "/media/items/logos/lean-data.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lean-data.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "cronofy": {
+    "logo": "/media/items/logos/cronofy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cronofy.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "nylas": {
+    "logo": "/media/items/logos/nylas.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nylas.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "unipile": {
+    "logo": "/media/items/logos/unipile.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/unipile.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "aurinko": {
+    "logo": "/media/items/logos/aurinko.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/aurinko.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "caldav-timekit": {
+    "logo": "/media/items/logos/caldav-timekit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/caldav-timekit.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "oncehub": {
+    "logo": "/media/items/logos/oncehub.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/oncehub.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "mixmax": {
+    "logo": "/media/items/logos/mixmax.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mixmax.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "outreach": {
+    "logo": "/media/items/logos/outreach.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/outreach.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "zcal": {
+    "logo": "/media/items/logos/zcal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zcal.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "cal-tidy": {
+    "logo": "/media/items/logos/cal-tidy.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/cal-tidy.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "meetingbird": {
+    "logo": "/media/items/logos/meetingbird.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/meetingbird.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "lemcal": {
+    "logo": "/media/items/logos/lemcal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lemcal.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "zeeg": {
+    "logo": "/media/items/logos/zeeg.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zeeg.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "calget": {
+    "logo": "/media/items/logos/calget.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/calget.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "lunacal": {
+    "logo": "/media/items/logos/lunacal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lunacal.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "acuity": {
+    "logo": "/media/items/logos/acuity.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/acuity.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "setmore": {
+    "logo": "/media/items/logos/setmore.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/setmore.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "simplybook": {
+    "logo": "/media/items/logos/simplybook.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/simplybook.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "square-appt": {
+    "logo": "/media/items/logos/square-appt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/square-appt.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "zoho-bookings": {
+    "logo": "/media/items/logos/zoho-bookings.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zoho-bookings.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "timetap": {
+    "logo": "/media/items/logos/timetap.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/timetap.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "bookedin": {
+    "logo": "/media/items/logos/bookedin.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bookedin.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "10to8": {
+    "logo": "/media/items/logos/10to8.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/10to8.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "vagaro": {
+    "logo": "/media/items/logos/vagaro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vagaro.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "glossgenius": {
+    "logo": "/media/items/logos/glossgenius.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/glossgenius.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "mangomint": {
+    "logo": "/media/items/logos/mangomint.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mangomint.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "zenoti": {
+    "logo": "/media/items/logos/zenoti.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/zenoti.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "mindbody": {
+    "logo": "/media/items/logos/mindbody.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/mindbody.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "momence": {
+    "logo": "/media/items/logos/momence.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/momence.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "arketa": {
+    "logo": "/media/items/logos/arketa.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/arketa.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "offeringtree": {
+    "logo": "/media/items/logos/offeringtree.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/offeringtree.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "pike13": {
+    "logo": "/media/items/logos/pike13.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/pike13.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "booksteam": {
+    "logo": "/media/items/logos/booksteam.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/booksteam.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "phorest": {
+    "logo": "/media/items/logos/phorest.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/phorest.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "timely": {
+    "logo": "/media/items/logos/timely.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/timely.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "booksy": {
+    "logo": "/media/items/logos/booksy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/booksy.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "supersaas": {
+    "logo": "/media/items/logos/supersaas.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/supersaas.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "skedda": {
+    "logo": "/media/items/logos/skedda.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/skedda.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "robin": {
+    "logo": "/media/items/logos/robin.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/robin.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "envoy": {
+    "logo": "/media/items/logos/envoy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/envoy.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "kadence": {
+    "logo": "/media/items/logos/kadence.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kadence.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "officernd": {
+    "logo": "/media/items/logos/officernd.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/officernd.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "cobot": {
+    "logo": "/media/items/logos/cobot.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cobot.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "optix": {
+    "logo": "/media/items/logos/optix.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/optix.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "nexudus": {
+    "logo": "/media/items/logos/nexudus.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nexudus.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "bookwhen": {
+    "logo": "/media/items/logos/bookwhen.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bookwhen.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "fareharbor": {
+    "logo": "/media/items/logos/fareharbor.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fareharbor.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "rezdy": {
+    "logo": "/media/items/logos/rezdy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rezdy.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "peek-pro": {
+    "logo": "/media/items/logos/peek-pro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/peek-pro.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "bokun": {
+    "logo": "/media/items/logos/bokun.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bokun.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "checkfront": {
+    "logo": "/media/items/logos/checkfront.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/checkfront.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "booqable": {
+    "logo": "/media/items/logos/booqable.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/booqable.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "eventbrite": {
+    "logo": "/media/items/logos/eventbrite.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/eventbrite.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "luma": {
+    "logo": "/media/items/logos/luma.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/luma.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "partiful": {
+    "logo": "/media/items/logos/partiful.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/partiful.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "humanitix": {
+    "logo": "/media/items/logos/humanitix.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/humanitix.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "pretix": {
+    "logo": "/media/items/logos/pretix.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pretix.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "easy-appointments": {
+    "logo": "/media/items/logos/easy-appointments.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easy-appointments.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "rallly": {
+    "logo": "/media/items/logos/rallly.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/rallly.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "booked-scheduler": {
+    "logo": "/media/items/logos/booked-scheduler.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/booked-scheduler.jpg",
+    "previewSource": "github-og",
+    "checkedAt": "2026-12-20"
+  },
+  "indico": {
+    "logo": "/media/items/logos/indico.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/indico.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "framadate": {
+    "logo": "/media/items/logos/framadate.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/framadate.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "bookly": {
+    "logo": "/media/items/logos/bookly.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bookly.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "amelia": {
+    "logo": "/media/items/logos/amelia.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/amelia.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "latepoint": {
+    "logo": "/media/items/logos/latepoint.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/latepoint.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "simply-schedule": {
+    "logo": "/media/items/logos/simply-schedule.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/simply-schedule.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "fluentbooking": {
+    "logo": "/media/items/logos/fluentbooking.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fluentbooking.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "woo-bookings": {
+    "logo": "/media/items/logos/woo-bookings.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/woo-bookings.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "gravity-bookings": {
+    "logo": "/media/items/logos/gravity-bookings.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/gravity-bookings.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "events-calendar": {
+    "logo": "/media/items/logos/events-calendar.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/events-calendar.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "satori": {
+    "logo": "/media/items/logos/satori.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/satori.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "coachaccountable": {
+    "logo": "/media/items/logos/coachaccountable.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/coachaccountable.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "honeybook": {
+    "logo": "/media/items/logos/honeybook.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/honeybook.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "dubsado": {
+    "logo": "/media/items/logos/dubsado.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dubsado.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "bonsai-sched": {
+    "logo": "/media/items/logos/bonsai-sched.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bonsai-sched.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "moxie": {
+    "logo": "/media/items/logos/moxie.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/moxie.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "plutio": {
+    "logo": "/media/items/logos/plutio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/plutio.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "intro-co": {
+    "logo": "/media/items/logos/intro-co.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/intro-co.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "sesami": {
+    "logo": "/media/items/logos/sesami.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sesami.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "meety": {
+    "logo": "/media/items/logos/meety.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/meety.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "housecall": {
+    "logo": "/media/items/logos/housecall.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/housecall.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "servicetitan": {
+    "logo": "/media/items/logos/servicetitan.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/servicetitan.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "workiz": {
+    "logo": "/media/items/logos/workiz.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/workiz.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "fieldpulse": {
+    "logo": "/media/items/logos/fieldpulse.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fieldpulse.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "gorilladesk": {
+    "logo": "/media/items/logos/gorilladesk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gorilladesk.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "kickserv": {
+    "logo": "/media/items/logos/kickserv.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kickserv.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "workever": {
+    "logo": "/media/items/logos/workever.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/workever.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "service-fusion": {
+    "logo": "/media/items/logos/service-fusion.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/service-fusion.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "bookingkoala": {
+    "logo": "/media/items/logos/bookingkoala.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bookingkoala.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "launch27": {
+    "logo": "/media/items/logos/launch27.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/launch27.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "google-cal-sched": {
+    "logo": "/media/items/logos/google-cal-sched.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/google-cal-sched.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "ms-bookings": {
+    "logo": "/media/items/logos/ms-bookings.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ms-bookings.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "cron-cal": {
+    "logo": "/media/items/logos/cron-cal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cron-cal.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "calendesk": {
+    "logo": "/media/items/logos/calendesk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/calendesk.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "timify": {
+    "logo": "/media/items/logos/timify.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/timify.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "agendize": {
+    "logo": "/media/items/logos/agendize.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/agendize.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "booxi": {
+    "logo": "/media/items/logos/booxi.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/booxi.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "waitwhile": {
+    "logo": "/media/items/logos/waitwhile.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/waitwhile.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "qliq": {
+    "logo": "/media/items/logos/qliq.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/qliq.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "sevenrooms": {
+    "logo": "/media/items/logos/sevenrooms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sevenrooms.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "resdiary": {
+    "logo": "/media/items/logos/resdiary.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/resdiary.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "eat-app": {
+    "logo": "/media/items/logos/eat-app.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/eat-app.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "calendly-routing": {
+    "logo": "/media/items/logos/calendly-routing.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/calendly-routing.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "kronologic": {
+    "logo": "/media/items/logos/kronologic.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kronologic.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "scheduler-ai": {
+    "logo": "/media/items/logos/scheduler-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/scheduler-ai.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "cal-ai": {
+    "logo": "/media/items/logos/cal-ai.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/cal-ai.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "mayday": {
+    "logo": "/media/items/logos/mayday.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/mayday.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "routine": {
+    "logo": "/media/items/logos/routine.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/routine.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "when2meet": {
+    "logo": "/media/items/logos/when2meet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/when2meet.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "crabfit": {
+    "logo": "/media/items/logos/crabfit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/crabfit.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "lettucemeet": {
+    "logo": "/media/items/logos/lettucemeet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lettucemeet.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "schej": {
+    "logo": "/media/items/logos/schej.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/schej.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "tidy-cal-alt": {
+    "logo": "/media/items/logos/tidy-cal-alt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tidy-cal-alt.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "dayschedule": {
+    "logo": "/media/items/logos/dayschedule.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dayschedule.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "appointo": {
+    "logo": "/media/items/logos/appointo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/appointo.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "klimb": {
+    "logo": "/media/items/logos/klimb.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/klimb.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "modernloop": {
+    "logo": "/media/items/logos/modernloop.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/modernloop.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  },
+  "gem-sched": {
+    "logo": "/media/items/logos/gem-sched.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gem-sched.jpg",
+    "previewSource": "live-screenshot",
+    "checkedAt": "2026-12-20"
+  }
+}

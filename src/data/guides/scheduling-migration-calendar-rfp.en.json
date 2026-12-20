@@ -1,0 +1,192 @@
+{
+  "title": "Scheduling Software Migration & Calendar RFP Checklist for Ops Teams (2026)",
+  "summary": "An operational procurement checklist covering RFP scoring, O365 and Google calendar sync testing, round-robin fairness, webhook exports, monthly-versus-annual pricing uplifts (11% to 100%), open-source license checks (Cal.com MIT vs GPL-3.0/AGPL-3.0), and a 6-week migration schedule built on 27 verified pricing models.",
+  "published": "2026-12-20",
+  "readMinutes": 9,
+  "sections": [
+    {
+      "heading": "Executive Takeaway: Run Your Scheduling RFP Around Total Renewal Cost, Not Starter Seats",
+      "paragraphs": [
+        "Most scheduling software migrations happen for one of three reasons: renewal quotes jump when a team crosses a hidden seat threshold, monthly billing carries a 25% to 100% list-price penalty over annual lock-in, or calendar-sync glitches cause double bookings across Microsoft 365 and Google Workspace. Across 27 priced commercial and open-source tools checked on 2026-12-20, annual published rates for a 15-host team range from $0 license (self-hosted MIT or GPL-3.0) and $660/yr (Acuity Scheduling Premium, up to 36 calendars) to $2,160/yr (Cal.com Cloud Teams), $2,880/yr (Calendly Teams), $5,448/yr (RevenueHero Essentials), and $15,000/yr (Chili Piper Growth).",
+        "A disciplined RFP prevents buying the wrong pricing model for your next 24 months of hiring. Before issuing vendor questionnaires, lock down four mandatory specs: the exact calendar providers every host connects, whether you need CRM-coupled inbound lead routing or pure appointment scheduling, your 24-month headcount forecast around threshold cliffs (such as 3, 5, 10, 15, and 20 hosts), and your legal team's open-source license policy.",
+        "Important budgeting disclaimer: every published price, seat threshold, license reference, and illustrative migration reserve in this guide is compiled solely for internal budgeting and RFP preparation as verified on 2026-12-20. Nothing here constitutes clinical, medical, HIPAA compliance, legal, or tax advice. Always verify current contracts, regional taxes, data-processing addenda, and live quotes with each vendor prior to approval."
+      ],
+      "bullets": [
+        "Check seat-tier cliffs before signing: Calendly switches to Teams ($16/seat annual) at 3+ hosts; OnceHub switches to Route ($19/seat) at 3+ hosts; Cal.com Cloud jumps from Teams ($12/seat) to Orgs ($28/seat) at 20+ hosts.",
+        "Watch monthly-billing uplifts: Morgen Pro and NeetoCal Pro double (+100%) on monthly billing versus annual; Motion Business AI adds ~49.2% and Koalendar Teams adds ~42.9%.",
+        "Correct license assumptions in security review: Cal.com's open-source repository is MIT-licensed (50,969 GitHub stars), NOT AGPLv3. By contrast, Rallly uses AGPL-3.0 (5,411 stars) while Easy!Appointments (4,557 stars) and LibreBooking (867 stars) use GPL-3.0.",
+        "Flag unverified vendors explicitly: SimplyBook.me returned BRL regional pricing and Doodle/TimeTap returned HTTP 404 on 2026-12-20, and neither Appointlet nor Paperbell carries a verified USD rate in our dataset—require written quotes before scoring price."
+      ]
+    },
+    {
+      "heading": "Phase 1: Scope Requirements & Build a 100-Point RFP Scorecard",
+      "paragraphs": [
+        "Too many ops teams buy scheduling tools by demo polish instead of failure modes. A clean RFP scorecard weights calendar reliability and renewal predictability above cosmetic booking-page themes. Give 25 points to real-time O365, Google, and iCloud conflict detection, 20 points to pricing predictability and contract exit terms, 20 points to routing/round-robin controls, 15 points to webhooks, APIs, and historical data export, 10 points to license/compliance clarity, and 10 points to migration effort and admin controls.",
+        "Separate true inbound sales routers from general-purpose schedulers before shortlisting. Platforms like Chili Piper Growth ($1,250/mo including 15 seats, then $45/extra seat/mo; larger tier $3,500/mo incl. 30 seats + $50/extra) and RevenueHero Essentials ($79/mo base + $25/seat/mo billed yearly, admin seats free) justify their higher floor only when web-form qualification, instant CRM ownership lookup, and SLA-backed sales handoffs measurably lift demo-to-close rates. If your team simply shares booking links for consulting calls, onboarding, or client service reviews, spending $5,448 to $15,000/yr instead of $660 to $2,880/yr rarely pays back.",
+        "At the opposite end, developers embedding scheduling inside a proprietary SaaS product should price managed APIs against permissive open source. Cronofy's Growth API starts at $819/mo annual (10% off monthly) plus $1.39/user/mo for calendar sync and $0.06 per smart invite (with a high-volume tier at $2,399/mo). At 500 synced user calendars (excluding invites), Cronofy equals $1,514/mo ($18,168/yr)—providing a concrete build-versus-buy ceiling for your internal engineering estimate."
+      ]
+    },
+    {
+      "heading": "Phase 2: Technical Sync, Round-Robin Fairness & Data Export Tests",
+      "paragraphs": [
+        "Never trust a vendor's marketing checklist claiming 'two-way calendar sync.' Run every RFP finalist through a live 5-day sandbox using real test accounts across Google Workspace, Microsoft 365 (Exchange Online), and Apple iCloud if executives use iOS calendars. Test four edge cases that cause 80% of post-migration support tickets.",
+        "First, test all-day 'Out of Office' vs 'Free' events and secondary shared calendars. Many schedulers check only the primary calendar unless an admin manually activates conflict scanning on secondary calendars, causing accidental bookings during company offsites or dentist appointments. Second, test Daylight Saving Time transitions for cross-region pairs (for example, US Eastern to UK or Central Europe in late March and early November). Verify both the confirmation email ICS file and the recipient calendar event carry matching UTC offsets.",
+        "Third, test round-robin fairness when one host takes a sudden vacation or disconnects OAuth permissions. Confirm whether the queue skips expired tokens automatically, sends an admin alert, and rebalances weights without starving junior reps once the senior rep returns. Fourth, test complete data exit before signing: export sample bookings, intake form answers, consent timestamps, and webhook payloads to CSV/JSON. Ensure there is no proprietary lock-in holding historical appointment records hostage if you switch again in 24 months."
+      ],
+      "bullets": [
+        "Buffer and minimum-notice enforcement: confirm 15-minute buffers apply across back-to-back bookings from DIFFERENT event types, not only duplicates of the same link.",
+        "OAuth token expiry monitoring: ask vendors how quickly hosts are notified when Google or Microsoft revokes a calendar refresh token, and whether bookings pause automatically during outages.",
+        "Webhook idempotency and retry logs: confirm your team can inspect failed booking-created, rescheduled, and canceled webhook deliveries and replay missed payloads cleanly.",
+        "Brand-domain and email deliverability: check custom sender domains (SPF/DKIM/DMARC) so reminders do not land in spam folders during the first week post-cutover."
+      ]
+    },
+    {
+      "heading": "Phase 3: Auditing Annual Lock-Ins, Monthly Uplifts & Renewal Clauses",
+      "paragraphs": [
+        "Comparing one vendor's annual promo rate against another vendor's monthly list rate routinely distorts RFP scoring by 25% to 50%. In our 2026-12-20 audit, the monthly-billing penalty spans a dramatic range: YouCanBookMe's annual reference ($8.10 Individual / $16.20 Team) sits 11.1% below derived monthly list ($9 / $18), though its homepage displays 2-year discounted rates ($7.20 / $10.40 / $14.40) requiring longer commitment. SavvyCal Premium bills $17/user/mo displayed annual ($200/yr exact invoice) versus $20/mo monthly (+17.6% monthly uplift on the rounded display). Calendly Teams adds +25.0% monthly ($20 vs $16 annual); Cal.com Cloud Teams adds +33.3% ($16 vs $12 annual); and Morgen Pro ($30 vs $15) and NeetoCal Pro ($5 vs $2.50) both charge +100% more if you avoid annual billing.",
+        "Also scrutinize minimum notice windows, true-up rules, and auto-renewal escalators before legal signs. Enterprise plans such as Calendly Enterprise (starting at $15,000/yr for 50 seats) frequently bundle annual true-ups where adding temporary seats mid-term locks those seats into the renewal floor. Confirm in writing whether unused seats can be reassigned immediately when an employee leaves, whether downgraded seat counts take effect at renewal with a 30-day notice window, and whether annual list-price increases are capped.",
+        "One-time lifetime plans deserve a specific risk note. TidyCal publishes Individual Lifetime at $29 one-time (10 calendars) and Agency Lifetime at $79 one-time (team round-robin, 10 calendars), while deployments exceeding 10 calendars move to Pro ($8.25/mo annual / $99/yr or $12/mo monthly). Lifetime deals deliver unmatched Year 1 ROI for tiny teams, but ops leaders should budget a realistic migration contingency because lifetime vendors depend on ongoing add-on sales and offer shallower enterprise SLAs."
+      ]
+    },
+    {
+      "heading": "Worked Calculation Case: 15-Host Team Migrating Off Monthly Calendly",
+      "paragraphs": [
+        "Consider a 15-host operations and customer-facing team currently paying Calendly Teams monthly ($20/seat/mo derived list = $300/mo or $3,600/yr) for roughly 1,000 bookings per month. The team plans to grow to 20 hosts within 18 months and wants to evaluate seven concrete RFP finalists alongside a self-hosted option.",
+        "Direct license totals at 15 hosts (annual billing, 2026-12-20 rates): Switching Calendly Teams from monthly to annual drops spend from $3,600/yr to $2,880/yr ($240/mo)—saving $720/yr with zero migration effort. Moving to Cal.com Cloud Teams drops Year 1 to $2,160/yr ($180/mo at $12/seat), saving $1,440/yr versus monthly Calendly. However, watch the 20-host cliff in Year 2: hitting 20 Cloud seats triggers Cal.com Orgs pricing at $28/seat/mo ($560/mo = $6,720/yr), more than triple the 15-seat spend and 75% higher than 20 seats on Calendly Teams ($320/mo = $3,840/yr)!",
+        "Evaluating alternative models at 15 hosts: Zoho Bookings Premium ($9/user/mo annual) totals $1,620/yr; OnceHub Route ($19/seat/mo annual) totals $3,420/yr; Square Appointments Plus (2 modeled locations at $49/mo/location for 15 hosts) totals $1,176/yr plus separate card-processing fees; and Acuity Scheduling Premium (flat ≤36 calendars) totals just $660/yr ($55/mo annual)—saving $2,940/yr versus monthly Calendly if your team does not need CRM lead-routing rules. For revenue teams that DO require deep inbound CRM routing, RevenueHero Essentials totals $79 + (15 × $25) = $454/mo ($5,448/yr, admin seats free), while Chili Piper Growth starts at $1,250/mo ($15,000/yr including 15 seats).",
+        "Now test Cal.com self-hosted (MIT license, $0 software fee): software licensing saves $2,880 to $3,600/yr, but do not treat self-hosting as free. Add an illustrative internal budget reserve for managed VPS/database/backups/email relay ($60 to $150/mo = $720 to $1,800/yr) plus realistic engineering setup (say 12 to 24 hours once) and quarterly patching/monitoring (2 to 4 hours/month). If internal engineering time is budgeted at $75/hr, just 3 hours/month of upkeep equals $2,700/yr—plus $1,200/yr hosting = $3,900/yr total cost of ownership, exceeding Calendly Teams annual ($2,880/yr). Self-hosting MIT Cal.com or GPL-3.0 Easy!Appointments typically achieves clean financial payback starting around 25 to 40+ active hosts, or when strict data residency and custom product embedding justify internal engineering ownership."
+      ]
+    },
+    {
+      "heading": "Open-Source License Due Diligence: MIT vs GPL-3.0 vs AGPL-3.0",
+      "paragraphs": [
+        "When ops teams shortlist open-source scheduling tools, legal review hinges on the exact repository license—not rumors in forum threads. Always verify the live LICENSE file on GitHub before circulating an internal recommendation memo.",
+        "Specifically, Cal.com's open-source codebase is MIT-licensed (50,969 GitHub stars as checked on 2026-12-20)—NOT AGPLv3. MIT allows internal deployment, modification, and integration into commercial workflows with minimal copyleft restriction beyond keeping the copyright and license notice. Indico (2,141 stars), built for high-volume conferences and room scheduling, is likewise MIT-licensed. By contrast, Easy!Appointments (4,557 stars, PHP appointment scheduler) and LibreBooking (867 stars, room and lab equipment fork) use GPL-3.0, while Rallly (5,411 stars, group meeting polls with optional $6/seat/mo annual Cloud Pro) uses AGPL-3.0, which can trigger source-disclosure obligations if you modify and expose the software over a network. Framadate (103 stars) offers a free open-source PHP polling stack maintained by Framasoft. None of these tools charge license fees when self-hosted, yet legal teams must assess each license against how the product will be modified or redistributed."
+      ]
+    },
+    {
+      "heading": "6-Week Parallel Migration Playbook (Zero Double-Bookings)",
+      "paragraphs": [
+        "Cutting over scheduling links overnight breaks bookmarked email signatures, sales sequences, and confirmation emails for future meetings already on the calendar. Run a low-risk 6-week dual-system migration so existing appointments finish cleanly while new traffic moves smoothly to the winning platform.",
+        "Keep both systems connected to the exact same source calendars during Weeks 4 and 5 so busy blocks created in the old platform immediately hide availability in the new platform, and vice versa. Schedule legacy cancellation at least 35 days before any annual auto-renewal date, and archive a complete CSV/JSON export of historical bookings, intake forms, and invoice receipts before closing the account."
+      ],
+      "bullets": [
+        "Week 1 — Inventory & Contract Audit: catalog every live booking link, active embed snippet, CRM workflow, payment gateway hook, and legacy cancellation notice deadline; confirm fresh written quotes for any unverified vendors.",
+        "Week 2 — Sandbox & Edge-Case QA: connect Google/O365/iCloud test calendars; verify secondary conflict scanning, DST offsets, cross-type buffers, and OAuth-disconnect alerts.",
+        "Week 3 — Routing, Branding & Export Wiring: rebuild round-robin pools, intake questions, custom sender DKIM/SPF records, Stripe/Square connections, and webhook endpoints; test CSV/JSON export fidelity.",
+        "Week 4 — Pilot Cutover (1 Pod / 20% of Traffic): swap links for one pilot team while keeping dual calendar sync active; track reminder open/delivery rates, client friction, and calendar write latency.",
+        "Week 5 — Full Link Swap & Redirects: update website embeds, email signatures, sales cadences, and paid-ad landing pages; leave existing future meetings intact on the old tool until they conclude.",
+        "Week 6 — Audit & Legacy Decommission: verify zero double bookings, reconcile final invoices, export full historical archives, revoke old OAuth tokens, and submit written cancellation ahead of auto-renewal."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1: 100-Point Scheduling RFP Weighted Evaluation Scorecard",
+      "headers": ["Evaluation Category", "Weight", "Mandatory Proof / Test Artifact", "Disqualifying Red Flag"],
+      "rows": [
+        ["Calendar Sync & Conflict Accuracy", "25 pts", "5-day sandbox on Google/O365/iCloud incl. secondary cal & DST", "Primary-only scanning or silent OAuth token drop"],
+        ["Pricing Predictability & Exit Terms", "20 pts", "Written 24-mo forecast incl. next headcount cliff & renewal cap", "Refusal to disclose annual uplift or over-seat pricing"],
+        ["Routing, Buffers & Round-Robin", "20 pts", "Vacation skip, cross-type buffer, and CRM owner lookup demo", "Manual rebalancing required when host goes OOO"],
+        ["API, Webhooks & Data Portability", "15 pts", "Live webhook retry log + full CSV/JSON export incl. intake notes", "No structured export or locked historical records"],
+        ["License & Compliance Boundary", "10 pts", "Verified OSS license (MIT/GPL/AGPL) or signed vendor DPA/BAA", "Unverified license claims or unclear data residency"],
+        ["Migration Effort & Admin Controls", "10 pts", "SSO/SCIM check, role permissions, custom DKIM/SPF email test", "Shared admin logins or mandatory 6-mo consulting fee"]
+      ]
+    },
+    {
+      "title": "Table 2: Annual Discount vs Monthly-Billing Uplift Audit (10-Host Reference, 2026-12-20)",
+      "headers": ["Vendor & Plan", "Annual Rate (/seat or flat)", "Monthly Rate (pub. or derived)", "Monthly Uplift %", "10-Host Annual Total", "10-Host Monthly Total", "Annual Savings ($)"],
+      "rows": [
+        ["Morgen Pro", "$15/user/mo", "$30/user/mo (pub.)", "+100.0%", "$1,800/yr", "$3,600/yr", "$1,800/yr"],
+        ["NeetoCal Pro", "$2.50/user/mo", "$5/user/mo (pub.)", "+100.0%", "$300/yr", "$600/yr", "$300/yr"],
+        ["Motion Business AI (10+)", "$29/seat/mo", "$43.28/seat/mo (der.)", "+49.2%", "$3,480/yr", "$5,193.60/yr", "$1,713.60/yr"],
+        ["Koalendar Teams (3+)", "$12.99/seat/mo", "$18.56/seat/mo (der.)", "+42.9%", "$1,558.80/yr", "$2,227.20/yr", "$668.40/yr"],
+        ["Cal.com Cloud Teams", "$12/user/mo", "$16/user/mo (der.)", "+33.3%", "$1,440/yr", "$1,920/yr", "$480/yr"],
+        ["Zoho Bookings Premium (5+)", "$9/user/mo", "$12/user/mo (der.)", "+33.3%", "$1,080/yr", "$1,440/yr", "$360/yr"],
+        ["Calendly Teams (3+)", "$16/seat/mo", "$20/seat/mo (der.)", "+25.0%", "$1,920/yr", "$2,400/yr", "$480/yr"],
+        ["Reclaim.ai Business (5+)", "$15/seat/mo", "$18.75/seat/mo (der.)", "+25.0%", "$1,800/yr", "$2,250/yr", "$450/yr"],
+        ["Acuity Premium (≤36 cal)", "$55/mo flat", "$68.75/mo flat (der.)", "+25.0%", "$660/yr", "$825/yr", "$165/yr"],
+        ["OnceHub Route (3+)", "$19/seat/mo", "$23.17/seat/mo (der.)", "+21.9%", "$2,280/yr", "$2,780.40/yr", "$500.40/yr"],
+        ["Bookwhen Plus (≤1,800/mo)", "$49.17/mo eff. (2 mo free)", "$59/mo flat (pub.)", "+20.0%", "$590/yr", "$708/yr", "$118/yr"],
+        ["SavvyCal Premium (5+)*", "$17/user/mo ($200/yr)", "$20/user/mo (pub.)", "+17.6%", "$2,040/yr ($2,000 exact)", "$2,400/yr", "$360–$400/yr"],
+        ["YouCanBookMe Team (2+)", "$16.20/mo (1-yr ref.)", "$18/mo (der.)", "+11.1%", "$1,944/yr", "$2,160/yr", "$216/yr"],
+        ["TidyCal Pro (>10 cal)", "$8.25/mo ($99/yr)", "$12/mo (pub.)", "+45.5%", "$99/yr (base)", "$144/yr (base)", "$45/yr"]
+      ]
+    },
+    {
+      "title": "Table 3: 15-Host RFP Finalist Budget Comparison (Annualized, 1,000 Bookings/Mo)",
+      "headers": ["Finalist Option", "Billing Formula", "15-Host Monthly", "15-Host Annual", "Delta vs Monthly Calendly", "20-Host Threshold Alert"],
+      "rows": [
+        ["Calendly Teams (current mo.)", "15 × $20.00 (der.)", "$300.00/mo", "$3,600/yr", "Baseline ($0)", "20 seats mo. = $4,800/yr"],
+        ["Calendly Teams (switch annual)", "15 × $16.00", "$240.00/mo", "$2,880/yr", "−$720/yr (−20.0%)", "20 seats ann. = $3,840/yr"],
+        ["Acuity Scheduling Premium", "Flat ≤36 calendars", "$55.00/mo", "$660/yr", "−$2,940/yr (−81.7%)", "Stays $660/yr up to 36 cal"],
+        ["Square Appts Plus (2 loc.)", "2 loc × $49.00", "$98.00/mo", "$1,176/yr", "−$2,424/yr (−67.3%)", "Card fees billed separately"],
+        ["Zoho Bookings Premium", "15 × $9.00", "$135.00/mo", "$1,620/yr", "−$1,980/yr (−55.0%)", "20 seats ann. = $2,160/yr"],
+        ["Cal.com Cloud Teams", "15 × $12.00", "$180.00/mo", "$2,160/yr", "−$1,440/yr (−40.0%)", "20+ hits Orgs $28 = $6,720/yr"],
+        ["OnceHub Route", "15 × $19.00", "$285.00/mo", "$3,420/yr", "−$180/yr (−5.0%)", "20 seats ann. = $4,560/yr"],
+        ["RevenueHero Essentials", "$79 + (15 × $25)", "$454.00/mo", "$5,448/yr", "+$1,848/yr (+51.3%)", "Admin seats free; CRM router"],
+        ["Chili Piper Growth", "Base incl. 15 seats", "$1,250.00/mo", "$15,000/yr", "+$11,400/yr (+316.7%)", "Extra seats +$45/seat/mo"],
+        ["Cal.com Self-Host (MIT OSS)", "$0 lic. + est. ops*", "$0 lic. (+$325 est.)", "$0 lic. (+$3,900 est.)", "Illustrative TCO +$300/yr", "Payback improves at 25–40+ hosts"]
+      ]
+    },
+    {
+      "title": "Table 4: Open-Source & Managed Scheduling API License / Build-vs-Buy Matrix",
+      "headers": ["Platform / Repo", "License", "GitHub Stars", "Published Cloud / API Price", "Self-Host License Fee", "Legal & Ops Review Focus"],
+      "rows": [
+        ["Cal.com", "MIT", "50,969", "$0 solo / $12 Teams / $28 Orgs (20+)", "$0 license", "Permissive MIT (NOT AGPLv3); budget VPS & ops"],
+        ["Indico", "MIT", "2,141", "Self-hosted focus", "$0 license", "Strong for conferences, campuses & rooms"],
+        ["Easy!Appointments", "GPL-3.0", "4,557", "Self-hosted PHP stack", "$0 license", "Verify GPL-3.0 obligations if modifying code"],
+        ["LibreBooking", "GPL-3.0", "867", "Self-hosted PHP fork", "$0 license", "Best for rooms, labs & shared equipment"],
+        ["Rallly", "AGPL-3.0", "5,411", "Cloud Pro $6/seat/mo (annual)", "$0 license", "AGPL-3.0 network disclosure if modified"],
+        ["Framadate", "Open source", "103", "Free public Framasoft host", "$0 license", "Simple date polling; not full CRM routing"],
+        ["Cronofy Growth API", "Commercial API", "N/A (SaaS)", "$819/mo base + $1.39/user + $0.06/inv", "N/A (managed)", "500 users = $1,514/mo ($18,168/yr) ex-invites"]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Cal.com open-source software licensed under AGPLv3 or MIT?",
+      "answer": "Cal.com's open-source repository is MIT-licensed (50,969 GitHub stars as verified on 2026-12-20)—NOT AGPLv3. That makes legal clearance simpler than copyleft options such as Rallly (AGPL-3.0, 5,411 stars), Easy!Appointments (GPL-3.0, 4,557 stars), or LibreBooking (GPL-3.0, 867 stars). Always inspect the live repository LICENSE file at procurement time."
+    },
+    {
+      "question": "Why does a 15-host Cal.com Cloud team need to model Year 2 hiring before signing?",
+      "answer": "At 15 hosts, Cal.com Cloud Teams runs $12/user/mo annual ($180/mo or $2,160/yr)—cheaper than Calendly Teams ($16/seat = $240/mo or $2,880/yr). However, Cal.com's pricing rules move teams of 20+ hosts to Orgs at $28/user/mo annual ($560/mo or $6,720/yr), whereas 20 hosts on Calendly Teams annual stays $320/mo ($3,840/yr). Confirm custom enterprise pricing directly with Cal.com before crossing 20 seats."
+    },
+    {
+      "question": "When do high-floor platforms like Chili Piper or RevenueHero make sense in an RFP?",
+      "answer": "RevenueHero Essentials ($79/mo base + $25/seat/mo annual, admin seats free) and Chili Piper Growth ($1,250/mo including 15 seats + $45/extra seat/mo) target inbound GTM workflows that need instant web-form qualification, live CRM routing, and SLA handoffs. Pure service or consulting teams that only share meeting links can usually stay between $660/yr (Acuity Premium) and $2,880/yr (Calendly Teams annual) for 15 hosts."
+    },
+    {
+      "question": "How were the illustrative self-hosting costs ($3,900/yr) in Table 3 calculated?",
+      "answer": "They are an illustrative internal assumption—not a vendor fee—combining $100/mo ($1,200/yr) in cloud hosting, database backups, monitoring, and transactional email relay with 3 hours/month of engineering upkeep budgeted at $75/hr ($2,700/yr). Actual internal total cost of ownership depends on your existing cloud stack, uptime SLA, and internal labor rates."
+    },
+    {
+      "question": "What is the safest way to avoid double bookings while migrating 15+ calendars?",
+      "answer": "Run both the legacy and replacement scheduling tools connected to the same underlying Google Workspace or Microsoft 365 calendars during Weeks 4 and 5. Existing future appointments stay on the old tool until they occur while blocking availability in real time on the new tool. Only redirect booking links and cancel auto-renewal after confirming zero sync gaps in a pilot team."
+    },
+    {
+      "question": "Why are SimplyBook.me, Doodle, TimeTap, Appointlet, and Paperbell excluded from priced RFP tables?",
+      "answer": "During our 2026-12-20 live capture, SimplyBook.me displayed regional currency (BRL) rather than USD, Doodle and TimeTap pricing pages returned HTTP 404, and Appointlet and Paperbell were not priced in our verified dataset. Never fabricate USD placeholders in an RFP scorecard; request current dated quotes directly from each vendor."
+    },
+    {
+      "question": "Does this migration RFP checklist replace legal, tax, medical, or HIPAA compliance review?",
+      "answer": "No. All rates, license summaries, and RFP templates in this guide are strictly for internal software budgeting and operational evaluation. Nothing here constitutes clinical, medical, HIPAA compliance, legal, or tax advice. Regulated organizations must obtain independent legal review of vendor agreements, BAAs, regional data-residency terms, and statutory obligations."
+    }
+  ],
+  "sources": [
+    { "label": "Calendly Official Pricing (Standard, Teams & Enterprise)", "url": "https://calendly.com/pricing" },
+    { "label": "Cal.com Official Pricing (Cloud Teams, Orgs & MIT OSS)", "url": "https://cal.com/pricing" },
+    { "label": "Acuity Scheduling Signup & Calendar Bundles", "url": "https://acuityscheduling.com/signup.php" },
+    { "label": "Chili Piper Official Pricing (Growth & Larger Tier)", "url": "https://www.chilipiper.com/pricing" },
+    { "label": "RevenueHero Official Pricing (Base + Seat Formula)", "url": "https://www.revenuehero.io/pricing" },
+    { "label": "OnceHub Official Pricing (Schedule, Route & Engage)", "url": "https://www.oncehub.com/pricing" },
+    { "label": "SavvyCal Official Pricing (Basic & Premium)", "url": "https://savvycal.com/pricing" },
+    { "label": "Morgen Official Pricing (Annual vs Monthly 50% Gap)", "url": "https://www.morgen.so/pricing" },
+    { "label": "Motion Official Pricing (Pro AI & Business AI)", "url": "https://www.usemotion.com/pricing" },
+    { "label": "Reclaim.ai Official Pricing (Starter, Business & Ent.)", "url": "https://reclaim.ai/pricing" },
+    { "label": "Cronofy Official Pricing (Managed Calendar Sync API)", "url": "https://www.cronofy.com/pricing/" },
+    { "label": "Koalendar Official Pricing (Pro & Teams)", "url": "https://koalendar.com/pricing" },
+    { "label": "Rallly Official Pricing & AGPL-3.0 Cloud Pro", "url": "https://rallly.co/pricing" },
+    { "label": "Indico Open-Source Repository (MIT License)", "url": "https://github.com/indico/indico" }
+  ]
+}
