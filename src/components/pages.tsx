@@ -18,23 +18,23 @@ export function PricingView({ locale, t }: { locale: SiteLocale; t: Messages }) 
     trackEvent("pricing_view");
   }, []);
 
+  // 免前置登录直接发起结账
   async function buyPro() {
-    if (!account.loggedIn) {
-      startGoogleSignIn(`${window.location.origin}${localizePath("/pricing", locale)}`);
-      return;
-    }
     trackEvent("checkout_started", "pro");
     const r = await startCheckout("pro");
     if (!r.ok && r.error) setMsg(r.error);
   }
 
+  const zh = locale === "zh" || locale === "zh-tw";
+
   return (
     <main className="sw-wrap sw-page">
       <h1>{t.pricingTitle}</h1>
       <p className="sw-lead">{t.pricingLead}</p>
+      {/* 未登录用户保留次级 Google 登录入口，便于已购用户恢复权限 */}
       {!account.loggedIn && (
         <div className="sw-notice" style={{ marginBottom: 20, maxWidth: 640, display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
-          <span>{t.submitSignInFirst}</span>
+          <span>{zh ? "已有 Pro？使用 Google 登录恢复权限。" : "Already own Pro? Sign in with Google to restore access."}</span>
           <button
             type="button"
             className="sw-btn sw-btn-ghost sw-btn-sm"
@@ -95,11 +95,8 @@ export function ExportView({ locale, t }: { locale: SiteLocale; t: Messages }) {
   const [cycle, setCycle] = useState<"annual" | "monthly">("annual");
   const [msg, setMsg] = useState("");
 
+  // 导出页免前置登录直接发起结账
   async function unlock() {
-    if (!account.loggedIn) {
-      startGoogleSignIn(`${window.location.origin}${localizePath("/export", locale)}`);
-      return;
-    }
     trackEvent("checkout_started", "pro");
     const r = await startCheckout("pro");
     if (!r.ok && r.error) setMsg(r.error);
@@ -149,9 +146,20 @@ export function ExportView({ locale, t }: { locale: SiteLocale; t: Messages }) {
             {t.exportFullCta}
           </a>
         ) : (
-          <button type="button" className="sw-btn sw-btn-primary" onClick={unlock}>
-            {t.exportUnlockCta}
-          </button>
+          <>
+            <button type="button" className="sw-btn sw-btn-primary" onClick={unlock}>
+              {t.exportUnlockCta}
+            </button>
+            {!account.loggedIn && (
+              <button
+                type="button"
+                className="sw-btn sw-btn-ghost"
+                onClick={() => startGoogleSignIn(`${window.location.origin}${localizePath("/export", locale)}`)}
+              >
+                {t.accountSignIn}
+              </button>
+            )}
+          </>
         )}
       </div>
 
