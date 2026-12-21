@@ -13,16 +13,29 @@ const FeedbackFormLazy = lazy(() => import("./feedback").then((m) => ({ default:
 export function PricingView({ locale, t }: { locale: SiteLocale; t: Messages }) {
   const { account, startGoogleSignIn, startCheckout } = useAccount();
   const [msg, setMsg] = useState("");
+  const [busyPlan, setBusyPlan] = useState<"pro" | "featured" | null>(null);
+
+  // 与线上账户目录精确一致：Pro $12 享 75 折 -> $9；Featured $29 享 7 折 -> $20.30
+  const proRegular = 12;
+  const proSale = "9";
+  const featuredRegular = 29;
+  const featuredSale = "20.30";
+  const allAccessUrl = `https://windseed.app/pricing?from=${PRODUCT_ID}`;
 
   useEffect(() => {
     trackEvent("pricing_view");
   }, []);
 
-  // 免前置登录直接发起结账
-  async function buyPro() {
-    trackEvent("checkout_started", "pro");
-    const r = await startCheckout("pro");
-    if (!r.ok && r.error) setMsg(r.error);
+  // 免前置登录直接发起收银台结账
+  async function handleBuy(plan: "pro" | "featured") {
+    setMsg("");
+    setBusyPlan(plan);
+    trackEvent("checkout_started", plan);
+    const r = await startCheckout(plan);
+    if (!r.ok && r.error) {
+      setMsg(r.error);
+      setBusyPlan(null);
+    }
   }
 
   const zh = locale === "zh" || locale === "zh-tw";
@@ -33,8 +46,12 @@ export function PricingView({ locale, t }: { locale: SiteLocale; t: Messages }) 
       <p className="sw-lead">{t.pricingLead}</p>
       {/* 未登录用户保留次级 Google 登录入口，便于已购用户恢复权限 */}
       {!account.loggedIn && (
-        <div className="sw-notice" style={{ marginBottom: 20, maxWidth: 640, display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
-          <span>{zh ? "已有 Pro？使用 Google 登录恢复权限。" : "Already own Pro? Sign in with Google to restore access."}</span>
+        <section className="sw-signin-strip">
+          <span>
+            {zh
+              ? "已有 Pro？使用 Google 登录恢复下载权限；新买家可直接免登录结账。"
+              : "Already own Pro? Sign in with Google to restore access. New buyers can check out directly below."}
+          </span>
           <button
             type="button"
             className="sw-btn sw-btn-ghost sw-btn-sm"
@@ -42,46 +59,133 @@ export function PricingView({ locale, t }: { locale: SiteLocale; t: Messages }) 
           >
             {t.accountSignIn}
           </button>
-        </div>
+        </section>
       )}
       {msg && <p className="sw-notice" style={{ marginBottom: 18 }}>{msg}</p>}
 
       <div className="sw-pricing-grid">
         <div className="sw-card">
-          <h3>{t.freePlanTitle}</h3>
-          <div className="sw-price-val" style={{ fontSize: 32 }}>{t.freePlanPrice}</div>
+          <div className="sw-tier-head">
+            <h3>{t.freePlanTitle}</h3>
+          </div>
+          <div className="sw-price-row">
+            <div className="sw-price-val" style={{ fontSize: 34 }}>$0</div>
+          </div>
           <p>{t.freePlanDesc}</p>
-          <div style={{ marginTop: "auto", paddingTop: 10 }}>
+          <ul className="sw-plan-bullets">
+            <li>{zh ? "在线筛选全部 137 款排期软件与 27 套实测计价模型" : "Browse all 137 scheduling tools & 27 verified pricing models"}</li>
+            <li>{zh ? "免费下载 10 款热门工具对比示例工作簿 (.xlsx)" : "10-tool editable Excel sample workbook (.xlsx)"}</li>
+            <li>{zh ? "免费提交标准厂商收录队列" : "Standard editorial directory submission queue"}</li>
+          </ul>
+          <div className="sw-plan-foot">
             <a className="sw-btn sw-btn-ghost" href="/api/export/sample">{t.exportSampleCta}</a>
           </div>
         </div>
 
-        <div className="sw-card">
-          <h3>{t.proPlanTitle}</h3>
-          <div className="sw-price-val" style={{ fontSize: 32 }}>{t.proPlanPrice}</div>
-          <p>{t.proPlanDesc}</p>
-          <div style={{ marginTop: "auto", paddingTop: 10 }}>
+        {/* Pro 套餐：$12 划线 -> $9（WELCOME25 自动套用 75 折） */}
+        <div className="sw-card sw-card-pro">
+          <div className="sw-tier-head">
+            <h3>{t.proPlanTitle}</h3>
+            <span className="sw-promo-pill">WELCOME25 · 25% OFF</span>
+          </div>
+          <div className="sw-price-row">
+            <div className="sw-price-val" style={{ fontSize: 34 }}>${proSale}</div>
+            <span className="sw-price-strike">${proRegular}</span>
+          </div>
+          <p>
+            {zh
+              ? "一次买断 · 自动套用 WELCOME25 · 免登录直达收银台"
+              : "One-time · WELCOME25 auto-applied · No sign-in needed before checkout"}
+          </p>
+          <ul className="sw-plan-bullets">
+            <li>{zh ? "完整 5 页可编辑 Excel 工作簿，内置 27 套实时计价公式" : "Full 5-sheet editable Excel workbook with 27 live IF pricing formulas"}</li>
+            <li>{zh ? "1 / 3 / 5 / 10 / 20 主持席位与月预约量扩展成本矩阵" : "Team & booking-volume cost matrix across 1 to 20 hosts"}</li>
+            <li>{zh ? "全库 137 款排期与预约软件数据与路由评分表" : "All 137 scheduling platforms plus weighted routing scorecard"}</li>
+            <li>{zh ? "支持云端保存自定义团队预算方案" : "Cloud-saved custom team & booking budget presets"}</li>
+          </ul>
+          <div className="sw-plan-foot">
             {account.active ? (
               <a className="sw-btn sw-btn-primary" href="/api/export/workbook">{t.exportFullCta}</a>
             ) : (
-              <button type="button" className="sw-btn sw-btn-primary" onClick={buyPro}>
-                {t.proPlanCta}
+              <button type="button" className="sw-btn sw-btn-primary" disabled={busyPlan === "pro"} onClick={() => handleBuy("pro")}>
+                {busyPlan === "pro"
+                  ? (zh ? "正在前往结账..." : "Opening checkout...")
+                  : (zh ? `买断 Pro 工作簿 ($${proSale})` : `Unlock Pro — $${proSale}`)}
               </button>
             )}
+            <p className="sw-plan-guarantee">
+              {zh
+                ? "14 天全额退款保障 · 免登录直达结账"
+                : "14-day refund guarantee · No sign-in needed before checkout"}
+            </p>
           </div>
         </div>
 
+        {/* Featured 套餐：$29 划线 -> $20.30（FOUNDER30 自动套用 7 折） */}
         <div className="sw-card">
-          <h3>{t.featuredPlanTitle}</h3>
-          <div className="sw-price-val" style={{ fontSize: 32 }}>{t.featuredPlanPrice}</div>
-          <p>{t.featuredPlanDesc}</p>
-          <div style={{ marginTop: "auto", paddingTop: 10 }}>
-            <a className="sw-btn sw-btn-ghost" href={localizePath("/submit", locale)}>
-              {t.featuredPlanCta}
-            </a>
+          <div className="sw-tier-head">
+            <h3>{t.featuredPlanTitle}</h3>
+            <span className="sw-promo-pill">FOUNDER30 · 30% OFF</span>
+          </div>
+          <div className="sw-price-row">
+            <div className="sw-price-val" style={{ fontSize: 34 }}>${featuredSale}</div>
+            <span className="sw-price-strike">${featuredRegular}</span>
+          </div>
+          <p>
+            {zh
+              ? "一次买断 · 自动套用 FOUNDER30 · 免登录直接付款"
+              : "One-time · FOUNDER30 auto-applied · No sign-in needed before checkout"}
+          </p>
+          <ul className="sw-plan-bullets">
+            <li>{zh ? "48 小时人工加急审核并颁发官方核验标记" : "48-hour priority editorial review & verified vendor badge"}</li>
+            <li>{zh ? "目录与分类页优先精选曝光，面向高意向采购团队" : "Featured directory & category placement for B2B buyers"}</li>
+            <li>{zh ? "永久 DoFollow 官网直链与价格变更优先复核" : "Permanent official vendor link & priority pricing refresh"}</li>
+          </ul>
+          <div className="sw-plan-foot">
+            {account.featuredActive ? (
+              <a className="sw-btn sw-btn-ghost" href={localizePath("/submit", locale)}>
+                {zh ? "已购优先精选 · 提交产品" : "Featured Active · Submit Tool"}
+              </a>
+            ) : (
+              <button type="button" className="sw-btn sw-btn-ghost" disabled={busyPlan === "featured"} onClick={() => handleBuy("featured")}>
+                {busyPlan === "featured"
+                  ? (zh ? "正在前往结账..." : "Opening checkout...")
+                  : (zh ? `开通优先精选 ($${featuredSale})` : `Get Featured — $${featuredSale}`)}
+              </button>
+            )}
+            <p className="sw-plan-guarantee">
+              {zh
+                ? "14 天全额退款保障 · 48 小时 B2B 加急审核"
+                : "14-day refund guarantee · 48-hour priority B2B review"}
+            </p>
           </div>
         </div>
       </div>
+
+      {/* 无边框纯底色 WindSeed 全站会员横幅 */}
+      <section className="sw-allaccess">
+        <div className="sw-allaccess-copy">
+          <div className="sw-tier-head" style={{ justifyContent: "flex-start" }}>
+            <span style={{ fontSize: 12, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "var(--sw-teal)" }}>
+              {zh ? "WindSeed 全站通用会员" : "WindSeed All-Access Membership"}
+            </span>
+            <span className="sw-promo-pill">{zh ? "省 57% · WELCOME25" : "Save 57% · WELCOME25"}</span>
+          </div>
+          <h2>
+            {zh
+              ? "WindSeed All-Access Membership — $6.19/mo（年付结账套用 WELCOME25）"
+              : "WindSeed All-Access Membership — $6.19/mo billed yearly with WELCOME25"}
+          </h2>
+          <p>
+            {zh
+              ? "原价 $99/yr · 省 57% · 一次解锁 128 款总价值 $2,548 的 Pro 产品，包含 SlotWigeon Pro 及全线比价目录与商务工具。"
+              : "$99/yr regular · Save 57% · unlocks 128 Pro products worth $2,548, including SlotWigeon Pro and every WindSeed research directory."}
+          </p>
+        </div>
+        <a className="sw-btn sw-btn-primary" href={allAccessUrl} target="_blank" rel="noopener noreferrer">
+          {zh ? "查看全站会员 ($6.19/mo)" : "Get All-Access — $6.19/mo"}
+        </a>
+      </section>
 
       <p className="sw-notice" style={{ marginTop: 28 }}>{t.legalDisclaimer}</p>
     </main>
@@ -94,12 +198,20 @@ export function ExportView({ locale, t }: { locale: SiteLocale; t: Messages }) {
   const [bookings, setBookings] = useState(500);
   const [cycle, setCycle] = useState<"annual" | "monthly">("annual");
   const [msg, setMsg] = useState("");
+  const [busy, setBusy] = useState(false);
+  const zh = locale === "zh" || locale === "zh-tw";
+  const allAccessUrl = `https://windseed.app/pricing?from=${PRODUCT_ID}`;
 
   // 导出页免前置登录直接发起结账
   async function unlock() {
+    setMsg("");
+    setBusy(true);
     trackEvent("checkout_started", "pro");
     const r = await startCheckout("pro");
-    if (!r.ok && r.error) setMsg(r.error);
+    if (!r.ok && r.error) {
+      setMsg(r.error);
+      setBusy(false);
+    }
   }
 
   return (
@@ -129,6 +241,20 @@ export function ExportView({ locale, t }: { locale: SiteLocale; t: Messages }) {
         </label>
       </div>
 
+      {/* 导出页解锁区展示准确折后价 $12 -> $9、WELCOME25 与 14 天退款保障 */}
+      {!account.active && (
+        <div className="sw-price-row" style={{ marginBottom: 14 }}>
+          <span className="sw-promo-pill">WELCOME25 · 25% OFF</span>
+          <strong className="sw-price-val" style={{ fontSize: 26 }}>$9</strong>
+          <span className="sw-price-strike">$12</span>
+          <span style={{ fontSize: 13, color: "var(--sw-muted)" }}>
+            {zh
+              ? "一次买断 · 免登录直达结账 · 14 天全额退款保障"
+              : "One-time · No sign-in needed before checkout · 14-day refund guarantee"}
+          </span>
+        </div>
+      )}
+
       <div className="sw-hero-ctas" style={{ marginBottom: 24 }}>
         <a
           className="sw-btn sw-btn-ghost"
@@ -147,8 +273,10 @@ export function ExportView({ locale, t }: { locale: SiteLocale; t: Messages }) {
           </a>
         ) : (
           <>
-            <button type="button" className="sw-btn sw-btn-primary" onClick={unlock}>
-              {t.exportUnlockCta}
+            <button type="button" className="sw-btn sw-btn-primary" disabled={busy} onClick={unlock}>
+              {busy
+                ? (zh ? "正在前往结账..." : "Opening checkout...")
+                : (zh ? "解锁完整工作簿 ($9)" : "Unlock Full Workbook — $9")}
             </button>
             {!account.loggedIn && (
               <button
@@ -175,6 +303,31 @@ export function ExportView({ locale, t }: { locale: SiteLocale; t: Messages }) {
           <li><strong>Routing &amp; Calendar Scorecard</strong> — Weighted procurement sheet for vendor finalists.</li>
         </ul>
       </div>
+
+      {/* 导出页同配无边框全站会员横幅 */}
+      <section className="sw-allaccess">
+        <div className="sw-allaccess-copy">
+          <div className="sw-tier-head" style={{ justifyContent: "flex-start" }}>
+            <span style={{ fontSize: 12, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "var(--sw-teal)" }}>
+              {zh ? "WindSeed 全站通用会员" : "WindSeed All-Access Membership"}
+            </span>
+            <span className="sw-promo-pill">{zh ? "省 57% · WELCOME25" : "Save 57% · WELCOME25"}</span>
+          </div>
+          <h2>
+            {zh
+              ? "WindSeed All-Access Membership — $6.19/mo（年付结账套用 WELCOME25）"
+              : "WindSeed All-Access Membership — $6.19/mo billed yearly with WELCOME25"}
+          </h2>
+          <p>
+            {zh
+              ? "原价 $99/yr · 省 57% · 一次解锁 128 款总价值 $2,548 的 Pro 产品，包含 SlotWigeon Pro。"
+              : "$99/yr regular · Save 57% · unlocks 128 Pro products worth $2,548, including SlotWigeon Pro."}
+          </p>
+        </div>
+        <a className="sw-btn sw-btn-primary" href={allAccessUrl} target="_blank" rel="noopener noreferrer">
+          {zh ? "查看全站会员 ($6.19/mo)" : "Get All-Access — $6.19/mo"}
+        </a>
+      </section>
     </main>
   );
 }
@@ -433,7 +586,7 @@ export function LegalView({ kind, locale, t }: { kind: "privacy" | "terms" | "re
         )}
         {kind === "refund" && (
           <>
-            <p>Digital Excel workbook purchases ($12 one-time) and featured listing submissions ($29 one-time) are processed through Dodo Payments.</p>
+            <p>Digital Excel workbook purchases ($12 regular, $9 with WELCOME25) and featured listing submissions ($29 regular, $20.30 with FOUNDER30) are processed through Dodo Payments.</p>
             <p>If a downloaded workbook fails to open or a billing error occurs, contact us through the feedback form within 14 days for prompt review and refund assistance.</p>
           </>
         )}

@@ -686,8 +686,114 @@ button, input, select, textarea { font-family: inherit; font-size: 14px; }
   min-width: 0;
 }
 
+.sw-card-pro {
+  border-color: var(--sw-teal);
+  background: #fbfdfd;
+}
+
 .sw-card h3 { font-size: 19px; font-weight: 600; }
 .sw-card p { margin: 0; color: var(--sw-muted); font-size: 14px; }
+
+/* 定价卡抬头、优惠码胶囊与划线价样式 */
+.sw-tier-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.sw-promo-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--sw-radius-pill);
+  font-family: var(--sw-font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  background: var(--sw-teal-soft);
+  color: var(--sw-teal);
+}
+
+.sw-price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.sw-price-strike {
+  font-family: var(--sw-font-mono);
+  font-size: 17px;
+  color: var(--sw-muted);
+  text-decoration: line-through;
+}
+
+.sw-plan-bullets {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 14px;
+  color: var(--sw-muted);
+  flex: 1;
+}
+
+.sw-plan-bullets li::before {
+  content: "· ";
+  color: var(--sw-teal);
+  font-weight: 700;
+}
+
+.sw-plan-foot {
+  margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sw-plan-foot .sw-btn { width: 100%; }
+
+.sw-plan-guarantee {
+  margin: 0;
+  font-size: 12px;
+  color: var(--sw-muted);
+  text-align: center;
+}
+
+/* 无边框纯底色登录恢复栏与 WindSeed 全站会员横幅 */
+.sw-signin-strip {
+  margin-bottom: 22px;
+  padding: 14px 18px;
+  border-radius: var(--sw-radius-md);
+  background: var(--sw-tint);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.sw-allaccess {
+  margin-top: 28px;
+  padding: 24px 26px;
+  border-radius: var(--sw-radius-md);
+  background: var(--sw-teal-soft);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.sw-allaccess-copy { max-width: 680px; display: flex; flex-direction: column; gap: 6px; }
+.sw-allaccess-copy h2 { margin: 0; font-size: 20px; color: var(--sw-plum); }
+.sw-allaccess-copy p { margin: 0; font-size: 14px; color: var(--sw-muted); }
 
 .sw-card-flat {
   background: var(--sw-surface);
